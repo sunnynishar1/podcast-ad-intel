@@ -2,6 +2,7 @@
 
 Run:
     python extract.py --provider gemini
+    python extract.py --provider gemini --data data/gold --skip-existing --delay 7
     python extract.py --provider ollama --data data/public
 
 Writes one JSON per input file to outputs/<provider>/ (gitignored).
@@ -93,6 +94,10 @@ def main() -> None:
     ap.add_argument("--provider", choices=PROVIDERS, default="gemini")
     ap.add_argument("--model", help="override the provider's default model")
     ap.add_argument("--data", default="data/public")
+    ap.add_argument("--skip-existing", action="store_true",
+                    help="skip files that already have an output JSON (resume after 429s)")
+    ap.add_argument("--delay", type=float, default=0.0,
+                    help="seconds to wait between calls (free-tier rate limits)")
     args = ap.parse_args()
 
     client, model = get_client(args.provider, args.model)
@@ -108,6 +113,10 @@ def main() -> None:
     total_dropped = 0  # of those, how many failed the grounding check
 
     for f in files:
+        out_path = out_dir / f"{f.stem}.json"
+        if args.skip_existing and out_path.exists():
+            continue  # already done in an earlier run
+        time.sleep(args.delay)  # stay under the provider's requests-per-minute limit
         text = f.read_text(encoding="utf-8")  # kept in a variable: extract AND ground need it
         result, diag = extract(client, model, text)
         print(f"== {f.name}")
@@ -132,7 +141,7 @@ def main() -> None:
         for s in result.sponsors:
             print(f"   - {s.name} | code={s.promo_code} | url={s.url} | {s.ad_type}")
             print(f"     \"{s.evidence_quote}\"")
-        (out_dir / f"{f.stem}.json").write_text(
+        out_path.write_text(
             json.dumps({"file": f.name, **result.model_dump(), "diag": diag}, indent=2),
             encoding="utf-8",
         )
