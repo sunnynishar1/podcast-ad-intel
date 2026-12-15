@@ -1,0 +1,17 @@
+Title: Building Safer AI Agents: Zero Trust & Risk Management
+
+How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the challenges of integrating agentic AI into enterprise software. They explore zero-trust principles, least-privilege access, observability, software supply chain risks, and the importance of making risk management an enabler rather than a roadblock. They also look ahead to how AI agents could automate mundane work while helping preserve organizational knowledge and support the next generation of professionals.
+
+Featuring:
+Brendon Ford – [https://www.linkedin.com/in/brendonford/] LinkedIn, 
+Chris Benson – [https://chrisbenson.com/] Website, [https://www.linkedin.com/in/chrisbenson] LinkedIn, [https://bsky.app/profile/chrisbenson.bsky.social] Bluesky, [https://github.com/chrisbenson] GitHub, [https://x.com/chrisbenson] X
+Links:
+ [https://www.suitefiles.com/] SuiteFiles
+Sponsors:
+Framer: Learn how you can get more out of your site from a Framer specialist or get started building for free today at [https://framer.com/practicalai] https://framer.com/practicalai for 30% off a Framer Pro annual plan 
+SerpAPI: Start free with 250 searches a month, and as a Practical AI listener, get 1,000 bonus search credits at [https://serpapi.com/practicalai] https://serpapi.com/practicalai. 
+Perplexity: Head to [https://pplx.ai/practical] https://pplx.ai/practical to try Computer today. Most AI tools are still answering questions, while Perplexity Computer is completing full projects. 
+Resources and Events:
+Register for [https://practicalai.fm/webinars] upcoming webinars here!
+Prior [https://www.youtube.com/playlist?list=PLRpRdFmBfdF6boDgAD3nNaLm8Yx4KN2Vt] Webinars from our partner Prediction Guard
+Chris’s new book The Art of Swarming will be published soon, written to be the seminal foundational book for the fledgling swarming industry, defining the principles and architecture that enable autonomous agentic UxS swarms with emergent distributed embodied intelligence.  You can find out more at his [https://chrisbenson.com/] website:  [https://chrisbenson.com/] https://chrisbenson.com

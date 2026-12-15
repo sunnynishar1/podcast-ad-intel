@@ -1,0 +1,83 @@
+Title: Risky Business #862 -- I love the smell of ARTEX in the morning
+
+On this week’s show Patrick Gray and James Wilson are joined by former DARPA official and defence tech startup CEO Perri Adams, to talk through the week’s cybersecurity news, including:
+
+Anthropic’s cryptography papers are as disappointing as socks as a Christmas present
+
+Governments worldwide shutter online service in wake of agentic attacks
+
+Salt Typhoon has gone agentic
+
+Amazon’s open-weight model Ergo has us all pretty interested
+
+Much, much more!
+
+This week’s show is brought to you by PortSwigger. Researcher Tom Stacey joins Patrick Gray to chat about how Tom and fellow PortSwigger researcher James Kettle managed to turn fairly low-risk HTTP header injections into something far more critical. HTTP header injections are far more prevalent than you might think, too, thanks to a common nginx misconfiguration.
+
+This episode is also available on [https://youtu.be/75tYB2gvn8Y] YouTube
+
+Show notes
+
+ [https://x.com/anthropicai/status/2127538548119339339?a=bMg9yTw7APpY_EY4TXM&s=46] Anthropic (@AnthropicAI) on X
+
+ [https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors] Cryptographers form review group in the midst of rumors over encryption discoveries
+
+ [https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html] Will AI Break Cryptography This Week?
+
+ [https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations] AI-powered React2Keys campaign steals secrets from 400 organizations
+
+ [https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37?taid=6b0e3084eacbd00001935be9] Canadian government detects suspected AI-assisted cyberattack; warns some services may go offline
+
+ [https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559] Hackers penetrate US Air Force cloud computing platform
+
+ [https://therecord.media/ghana-cyberattack-financial-system] Ghana warns of cyberattacks on financial system amid banking disruptions
+
+ [https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected] Japan's largest power company JERA confirms breach
+
+ [https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site] Government systems in Illinois, Alabama taken down after cybersecurity incidents
+
+ [https://wirtschaft-tv.com/nachrichten/hinweise-auf-sicherheitsvorfall-bei-ionos-cloud.html] Hinweise auf Sicherheitsvorfall bei IONOS Cloud
+
+ [https://therecord.media/czechia-cyberattack-europe-hackers] Czechia suspends government portals, digital ID service after cyberattack
+
+ [https://therecord.media/uk-department-work-pensions-cyber-incident] Cyber incident hits British government, services taken offline
+
+ [https://dysruptionhub.com/fincen-cyber-incident-filing-delays] FinCEN systems intrusion
+
+ [https://therecord.media/france-afp-hit-by-cyberattack] Cyberattack disrupts global news distribution platform at France’s AFP
+
+ [https://therecord.media/guadeloupe-ransomware-hospital-cyber] Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital 
+
+ [https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach] Rackspace shuts down Spot cloud platform after security breach
+
+ [https://www.polskieradio.pl/395/7785/Artykul/3757892,ai-agents-breach-swiss-firms-in-countrys-first-confirmed-attacks] Switzerland confirms first AI-agent cyberattacks against companies and critical infrastructure 
+
+ [https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool] Microsoft: China’s Salt Typhoon hackers are using Artex
+
+ [https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996] FBI Countershift campaign
+
+ [https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks] CISA agentic AI offensive frameworks alert
+
+ [https://x.com/jeffbezos/status/2127828099622695164?a=2wWLdWyN6mqMazanREM&s=46] Jeff Bezos (@JeffBezos) on X
+
+ [https://x.com/hdmoore/status/2127152124240806280?a=ES-osSrkEK1x61gVExg&s=46] HD Moore (@hdmoore) on X
+
+ [https://www.cybersecuritydive.com/news/microsoft-remediates-azure-flaw-following-attacks-against-norwegian-energy/875755] Microsoft remediates Azure flaw following attacks against Norwegian energy giants
+
+ [https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign] New Inception extortion gang launches large-scale vishing campaign
+
+ [https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins] Fake paid expert interviews impersonate brands to steal Google and Okta logins
+
+ [https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension] Remus malware steals Gmail messages via fake Google Sheets extension
+
+ [https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook] SYS01 malware abuses browser management to spy on Gmail and Outlook
+
+ [https://therecord.media/sap-germany-cyberattack-github] SAP GitHub source code incident
+
+ [https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks] Mitel MiCollab zero-days exploited in suspected AI-assisted attacks | securityweek.com
+
+ [https://risky.biz/risky-bulletin-bgp-attack-hijacks-bitcoin-mining] BGP attack hijacks Bitcoin mining
+
+ [https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me] The bug bounty website that tried to hack me
+
+ [https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt] Making HTTP header injection critical with one prompt

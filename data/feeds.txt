@@ -1,0 +1,34 @@
+# One RSS feed per line. Lines starting with # are ignored.
+# Picked 2026-12-15 via the iTunes Search API. Mix on purpose:
+# shows that list sponsors in their notes + shows whose notes have none
+# (ads only in the audio) -> the correct answer for those is an empty list.
+
+# --- sponsors listed in show notes ---
+https://lexfridman.com/feed/podcast/
+https://podcast.darknetdiaries.com
+https://feeds.megaphone.fm/hubermanlab
+https://rss.art19.com/tim-ferriss-show
+https://feeds.transistor.fm/acquired
+https://feeds.megaphone.fm/FSI1483080183
+https://changelog.com/podcast/feed
+https://feeds.megaphone.fm/modernwisdom
+https://feeds.megaphone.fm/HS2300184645
+https://api.substack.com/feed/podcast/10845.rss
+https://feeds.megaphone.fm/FSMI7575968096
+https://apple.dwarkesh-podcast.workers.dev/feed.rss
+https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm
+https://softwareengineeringdaily.com/feed/podcast/
+https://talkpython.fm/episodes/rss
+https://pythonbytes.fm/episodes/rss
+https://risky.biz/feeds/risky-business/
+https://rss.pdrl.fm/f84ea4/feeds.twit.tv/sn.xml
+https://feeds.redcircle.com/c478d684-038f-4b13-8507-bc32af486a2c
+https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn
+https://feed.20k.org
+
+# --- no sponsors in show notes (expected answer: empty list) ---
+https://feeds.simplecast.com/6HKOhNgS
+https://feeds.simplecast.com/Y8lFbOT4
+https://feeds.simplecast.com/BqbsxVfO
+https://podcasts.files.bbci.co.uk/p02nq0gn.rss
+https://podcasts.files.bbci.co.uk/b006qykl.rss

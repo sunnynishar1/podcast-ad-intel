@@ -1,0 +1,40 @@
+Title: Did a router maker just burgle its own customers?
+
+Your house is burgled, so you call a locksmith. They fix the lock, and everything seems fine. Two weeks later, your video doorbell shows someone letting themselves in again. It's the locksmith, and they've only just got round to mentioning it. That's basically what a router maker did to its own customers.
+Meanwhile, we ask: when is a bit not a bit? Why does cryptography's alphabet soup of numbers have everyone panicking about the wrong things?
+All this and more in episode 496 of the "Smashing Security" podcast with cybersecurity expert and keynote speaker Graham Cluley, and special guest Paul Ducklin.
+
+EPISODE LINKS:
+ [https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html] WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved - The Hacker News.
+ [https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html] U.S. State Department payment system hacked, shut down - CNBC.
+ [https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m] KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’ - The Guardian.
+ [https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/] Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices - Bleeping Computer.
+ [https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/] GL.iNet admits using reverse shells on routers during breach response - Bleeping Computer.
+ [https://www.gl-inet.com/en-gb/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04?country=GB] GoodCloud Security Incident: Timeline and Update - GL.iNet.
+ [https://github.com/RemoteToHome-io/gl-security-incident-2026] Coordinated findings on the GL.iNet cloud remote-management incident of November 2026: what is known, how to check a device, how to recover - RemoteToHome on Github.
+ [https://blog.google/security/keeping-https-connections-safe-in-chrome/] Keeping HTTPS Connections Safe in Chrome - Google.
+ [https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/] Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings - Bleeping Computer.
+ [https://bsky.app/profile/ceefaux.bsky.social] CEEFAUX - Bluesky.
+ [https://en.wikipedia.org/wiki/Samsung_GT-E1200] Samsung GT-E1200 - Wikipedia.
+ [https://www.tiktok.com/@gcluley/video/7348487590196088097] Graham Cluley’s TikTok dance - TikTok.
+ [https://www.smashingsecurity.com/store/] Smashing Security merchandise (t-shirts, mugs, stickers and stuff)
+
+SPONSORS:
+ [https://www.vanta.com/smashing] Vanta - Expand the scope of your security program with market-leading compliance automation… while saving time and money. Smashing Security listeners get $1000 off!
+ [https://www.smashingsecurity.com/coreview] CoreView - Free! Tenant Observer for Microsoft 365: know what’s happening in your tenant
+
+SUPPORT THE SHOW:
+Tell your friends and colleagues about Smashing Security, and leave us a review on [https://www.smashingsecurity.com/applepodcasts] Apple Podcasts or [https://www.podchaser.com/podcasts/smashing-security-244729] Podchaser.
+Become a supporter! Join Smashing Security PLUS via [https://www.patreon.com/smashingsecurity] Patreon or [https://www.smashingsecurity.com/applepodcasts] Apple Podcasts for ad-free episodes on our early-release feed!
+
+NEWSLETTER:
+Sign-up for the free [https://www.smashingsecurity.com/newsletter] Smashing Security Weekly newsletter. The week's biggest hacks, scams and security blunders, plus links to everything we talked about on the podcast. Free, every week, in your email inbox.
+
+FOLLOW THE SHOW:
+Follow us on [https://bsky.app/profile/smashingsecurity.com] Bluesky or [https://www.smashingsecurity.com/mastodon] Mastodon, or on the [https://www.reddit.com/r/smashingsecurity] Smashing Security subreddit, and [https://www.smashingsecurity.com/] visit our website for more episodes.
+
+THANKS:
+Theme tune: 'Vinyl Memories' by Mikael Manvelyan.
+Assorted sound effects: AudioBlocks.
+
+Privacy & Opt-Out: [https://redcircle.com/privacy] https://redcircle.com/privacy

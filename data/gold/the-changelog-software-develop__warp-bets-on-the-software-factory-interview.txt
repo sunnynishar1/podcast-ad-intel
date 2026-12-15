@@ -1,0 +1,46 @@
+Title: Warp bets on the software factory (Interview)
+
+Zach Lloyd, founder and CEO of Warp, is back to talk about what he calls the company’s primary bet: Warp Factories, open infrastructure for running a cloud software factory, which he calls the new version of CI/CD. He explains factory as code, what’s inside an agent trace, why self-improving systems drift, and how his senior engineers went from guardians of the code to the biggest adopters once the models got good enough. Then he and Adam get into whether this is a pivot, why the best interface might be no new interface at all, coding as a team in Slack, and Adam’s case for continuous flow.
+
+ [https://changelog.zulipchat.com/#narrow/stream/456187-interviews] Join the discussion
+ [https://changelog.com/++] Changelog++ members save 11 minutes on this episode because they made the ads disappear. Join today!
+Sponsors:
+
+ [https://clickhouse.com/observability] ClickHouse Observability – Fully managed observability for SREs and their agents. Send OpenTelemetry to a managed OTLP endpoint; ClickHouse runs ingestion, schema, scaling. Full-fidelity logs, metrics and traces (no sampling), no separate cardinality charge. Public beta: $0.10/GB logs and traces, $0.05 per million metric points (half of standard), 30-day retention.
+
+ [https://deepgram.com] Deepgram – Speech-to-text, text-to-speech, and voice agent APIs for developers building voice AI applications.
+
+ [https://fingerprint.com/] Fingerprint – Detect threats, AI agents, and bots with device intelligence.
+
+ [https://coder.com/] Coder.com – Secure environments where devs and agents work in parallel. Open by design. Secure by default.
+
+ [https://fly.io/] Fly.io – The home of Changelog.com — Computers for agents, from sandboxes to production. Give your agent its own hardware-isolated Linux computer. Deploy what it builds without changing platforms.
+
+Featuring:
+Zach Lloyd – [https://github.com/zachlloyd] GitHub, [https://x.com/zachlloydtweets] X
+Adam Stacoviak – [https://adamstacoviak.com/] Website, [https://github.com/adamstac] GitHub, [https://www.linkedin.com/in/adamstacoviak] LinkedIn, [https://changelog.social/@adam] Mastodon, [https://x.com/adamstac] X
+Show Notes:
+
+ [https://www.warp.dev] Warp
+
+ [https://www.warp.dev/blog/open-infrastructure-for-building-a-software-factory] Introducing Warp Factories
+
+ [https://www.warp.dev/blog/warp-is-now-open-source] Warp is now open-source
+
+ [https://code.storage/] code.storage
+
+ [https://cursor.com/blog/git-at-any-scale] Git at any scale (Cursor)
+
+ [https://entire.com] Entire
+
+ [https://zed.dev/blog/introducing-deltadb] Software Is Made Between Commits (Zed’s DeltaDB)
+
+ [https://www.warp.dev/blog/why-is-it-taking-so-long-for-cloud-dev-environments-to-catch-on] Why is it taking so long for cloud dev environments to catch on?
+
+ [https://changelog.com/podcast/678] Opus 4.5 changed everything (Changelog Interviews #678)
+
+ [https://changelog.com/podcast/555] Back to the terminal of the future (Changelog Interviews #555)
+
+ [https://changelog.com/podcast/487] Warp wants to be the terminal of the future (Changelog Interviews #487)
+
+Something missing or broken? [https://github.com/thechangelog/show-notes/blob/master/podcast/the-changelog-693.md] PRs welcome!

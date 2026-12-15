@@ -1,0 +1,131 @@
+Title: #508 It's not theft
+
+Topics covered in this episode:
+
+ [https://mariatta.ca/posts/pyladiescon-2026-speaker-portal/?featured_on=pythonbytes] The PyLadiesCon Speaker Portal
+
+ [https://astral.sh/blog/ty-1.0?featured_on=pythonbytes] ty 1.0 is ready for production, with smarter inference and migration tools
+
+ [https://hackernoon.com/the-last-human-release-of-sqlite?featured_on=pythonbytes] The Last Human Release of SQLite
+
+Extras
+
+Joke
+
+ [https://www.youtube.com/watch?v=ePzz6xOOqtA] Watch on YouTube
+
+Sponsored by us! Support our work through:
+
+Our [https://training.talkpython.fm/?featured_on=pythonbytes] courses at Talk Python
+
+Consulting from [https://sixfeetup.com/?featured_on=pythonbytes] Six Feet Up
+Connect with the hosts
+
+Michael: [https://fosstodon.org/@mkennedy] Mastodon / [https://bsky.app/profile/mkennedy.codes?featured_on=pythonbytes] BlueSky / [https://x.com/mkennedy?featured_on=pythonbytes] X / [https://www.linkedin.com/in/mkennedy/?featured_on=pythonbytes] LinkedIn
+
+Calvin: [https://sixfeetup.social/@calvin?featured_on=pythonbytes] Mastodon / [https://bsky.app/profile/calvinhp.com?featured_on=pythonbytes] BlueSky / [https://x.com/calvinhp?featured_on=pythonbytes] X / [https://www.linkedin.com/in/calvinhp/?featured_on=pythonbytes] LinkedIn
+
+Show: [https://fosstodon.org/@pythonbytes] Mastodon / [https://bsky.app/profile/pythonbytes.fm] BlueSky / [https://x.com/PythonBytes?featured_on=pythonbytes] X
+Join us on YouTube at [https://pythonbytes.fm/stream/live] pythonbytes.fm/live to be part of the audience. Usually Tuesday at 7am PT. Older video versions available there too.
+Finally, if you want an artisanal, hand-crafted digest of every week of the show notes in email form? Add your name and email to [https://pythonbytes.fm/friends-of-the-show] our friends of the show list, we'll never share it.
+
+Calvin #1: [https://mariatta.ca/posts/pyladiescon-2026-speaker-portal/?featured_on=pythonbytes] The PyLadiesCon Speaker Portal
+
+PyLadiesCon replaced its spreadsheet-and-Drive workflow with a community-owned Django app running Python 3.14 on the PSF’s
+Cabotage infrastructure.
+
+Sending an invitation also logs it. Organizers can see who opened or answered it without updating a spreadsheet.
+
+Speakers upload recordings to their session and get a duration check within seconds. Organizers can preview videos
+in-browser and see which version is current.
+
+A worker runs faster-whisper on CPU to produce draft WebVTT transcripts for human review, without sending recordings to a
+transcription API.
+
+One published schedule feeds a read-only JSON API, embeddable widgets, and .ics calendar subscriptions.
+
+Session and speaker URLs use readable slugs that don’t change automatically when a title or name is edited.
+
+At publication, the portal tracked 30 published sessions and 48 presenters with public pages; 16 sessions came in as
+recordings.
+
+Michael #2: [https://astral.sh/blog/ty-1.0?featured_on=pythonbytes] ty 1.0 is ready for production, with smarter inference and migration tools
+
+Thanks Sky Kasko and Jeff Triplett
+Astral released ty 1.0, its Rust-based Python type checker and language server, and now recommends it for production use by all users. Astral says ty is OpenAI's default checker, with a median 24x speedup and 73% lower peak memory after migration internally.
+
+If you skipped the beta, this is worth another look: framework support and migration tools make a trial on an existing codebase more practical.
+
+Astral's uncached CLI benchmarks on an M3 Max put ty first on 16 of 18 projects. Vendor benchmarks, not a guaranteed speedup for your code.
+
+Better inference: the examples catch a misspelled TypedDict key inside sorted() and infer combined predicate requirements. Return-type inference is opt-in.
+
+Built-in support includes Pydantic, Django, pytest and attrs. The Pydantic demo understands aliases, coercion and strict fields, and warns about discarded arguments.
+
+Migration: --add-ignore inserts suppressions; a diagnostic baseline lets CI reject new errors while existing ones remain. ty check --fix can apply suggested fixes.
+
+Try uv tool install ty@latest or the VS Code extension. PEP 723 script integration with uv remains preview, rather than becoming stable with 1.0.
+
+Calvin #3: [https://hackernoon.com/the-last-human-release-of-sqlite?featured_on=pythonbytes] The Last Human Release of SQLite
+
+SQLite powers Python’s standard-library sqlite3 module: a database in a file, with no separate server to run.
+
+Its makers estimate that more than a trillion SQLite databases are in active use.
+
+SQLite creator D. Richard Hipp says 3.54.1 was entirely human-written and expects it to be the last such release.
+
+AI-generated bug reports sometimes topped 40 a day. Many weren’t bugs, but maintainers still had to triage them.
+
+AI now proposes patches and tests, but maintainers review and revise them. Hipp says unsupervised agents didn’t work out, and the core’s full-coverage regression run takes about 30 seconds on the team’s hardware.
+
+SQLite aims to support the database through 2050 and keep its file format backward compatible. A .db file your Python
+script writes today is meant to stay readable decades from now.
+Their fix process is a supervised loop. An AI agent gets the report and drafts a patch with tests. Hipp challenges the draft, often over several rounds, until it's right. A typical fix is a line or two of code plus thirty or forty lines of new tests. In one case Claude solved a report in about two minutes, and Hipp committed the fix. No other model or tool is named. [https://hackernoon.com/the-last-human-release-of-sqlite?featured_on=pythonbytes] hackernoon.com
+Some guardrails and lessons:
+
+Isolation: agents only run on throwaway cloud VMs that hold no passwords, customer data or proprietary material.
+
+Supervision is required: letting agents run unsupervised failed and produced what Hipp called "a ball of mud." Kept on a short leash, he finds them very helpful.
+
+Same review as human code: every agent patch goes through the normal checks, including counting how many bytes of machine code it adds. The aim is that nobody can tell human code from agent code.
+
+The title's claim: Hipp calls 3.54.1, the latest public release, fully human-written and says later releases won't be. The article gives no version where agent code will first ship.
+Why MC/DC testing matters
+MC/DC (Modified Condition/Decision Coverage) is stricter than branch coverage. Every condition inside a decision has to be shown to change the outcome on its own.
+Hipp credits it with making this workflow possible:
+
+Confidence: he says it has helped enormously. A fix that passes the whole suite at full MC/DC coverage very likely hasn't added new bugs.
+
+Speed: a full regression run takes about thirty seconds on big multi-core machines. Without that, twenty reports a day would be impossible. A thirty-second check fits a loop where you go back and forth with an agent several times on each fix.
+
+Payoff from old work: the 60-hour weeks spent building this coverage years ago are now paying off. Hipp says this is his impression, not a study.
+
+Michael #4: [https://red.anthropic.com/oss-scanner/?featured_on=pythonbytes] Anthropic offers free security scans for open-source maintainers
+
+Anthropic's OSS Scanner gives eligible open-source projects free, recurring security scans with its strongest models. For Python maintainers, the catch is triage: this opt-in fast track emails findings before human review, leaving the project to check which reports deserve attention.
+
+Free scans could help established Python projects find bugs sooner. Would your project trade human-reviewed reports for earlier findings and more triage?
+
+Core maintainers enroll through a PR with a project config, security contact, and Dockerfile. Eligibility favors established, security-critical projects; brand-new projects typically do not qualify.
+
+The Docker build has network access; scanning then runs without internet access on Anthropic's infrastructure. An optional threat model can define scope, severity, and useful proof-of-concept formats.
+
+Agents double-check findings, propose patches, and analyze root causes. That is automated validation, not human review; false positives remain possible.
+
+Unreviewed findings have no mandatory 90-day disclosure clock. A later human-validated report can enter Anthropic's standard disclosure process; maintainers can pause or opt out.
+
+Extras
+
+Calvin:
+
+uv 0.13.13 adds a 2026 WebAssembly target
+
+PyPy 8.1.1 improves C-extension compatibility and drops Python 3.11
+
+Michael:
+
+Recent tech talk: [https://talkpython.fm/meetups/sqlite-might-actually-be-all-you-need?featured_on=pythonbytes] SQLite Might Actually Be All You Need
+
+My first presentation authored [https://getartcraft.com/apps/deckcraft?featured_on=pythonbytes] in DeckCraft
+
+Joke: [https://x.com/pr0grammerhum0r/status/1956476034548707418?s=12&featured_on=pythonbytes] Not theft

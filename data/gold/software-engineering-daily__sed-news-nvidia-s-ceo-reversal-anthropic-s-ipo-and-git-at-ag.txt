@@ -1,0 +1,14 @@
+Title: SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale
+
+SED News is a monthly podcast from Software Engineering Daily where hosts Gregor Vand and Sean Falconer break down the biggest stories shaping software engineering, Silicon Valley, and the broader tech industry.
+
+In this episode, Gregor and Sean discuss Jensen Huang’s brief resignation and rapid reinstatement as CEO of NVIDIA, and what it says about succession planning and governance at one of tech’s most important companies. They also cover Anthropic’s IPO and its early pop and slide below the offer price, a major Microsoft outage where responders traded more than 11,000 messages while diagnostic data sat scattered across fragmented internal systems, and a run of big acquisitions.
+
+The main topic examines Git at agent scale. As AI agents commit code around the clock, the tools built for human-speed development are starting to buckle. Gregor and Sean compare Anthropic’s decision to replace Git entirely with an internal system called Scion against OpenAI’s approach of keeping the Git protocol and rebuilding the server side with a system called Pando, and consider what other human-scale infrastructure, from databases to CI to API rate limits, will need rethinking next.
+
+As always, the episode wraps up with a few standout Hacker News threads, including an AI model that beat Google’s code golf record, a site of professionally recorded button sounds, Doom running on a 3D printer, and a workaround for iOS Safari’s 60 frames per second limit.
+
+Sponsorship inquiries:
+ [mailto:sponsor@softwareengineeringdaily.com] sponsor@softwareengineeringdaily.com
+
+The post [https://softwareengineeringdaily.com/podcasts/sed-news-nvidias-ceo-reversal-anthropics-ipo-and-git-at-agent-scale/] SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale appeared first on [https://softwareengineeringdaily.com] Software Engineering Daily.

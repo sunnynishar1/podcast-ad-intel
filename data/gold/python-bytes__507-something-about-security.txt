@@ -1,0 +1,96 @@
+Title: #507 Something about security
+
+Topics covered in this episode:
+
+ [https://broyojo.com/python-formalization?featured_on=pythonbytes] AI agents model CPython in Lean and produce 415 bug reports
+
+ [https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb?featured_on=pythonbytes] Amazon Athena powered by DuckDB, now available in preview
+
+ [https://citry.dev/blog/citry-1-0-0/?featured_on=pythonbytes] Citry
+
+ [https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html?featured_on=pythonbytes] PSF announces a Security Roadmap
+
+Extras
+
+Joke
+
+ [https://www.youtube.com/watch?v=Zwxjaw9WU2M] Watch on YouTube
+
+Michael #1: [https://broyojo.com/python-formalization?featured_on=pythonbytes] AI agents model CPython in Lean and produce 415 bug reports
+
+David Andrews and Chao Zhang used AI agents to translate CPython 3.15.2 functions into Lean and check proofs about their behavior. Their November 13 post reports 4,067 accepted functions, 614,384 lines of Lean, and 415 bug reports, including about 55 involving crashes or memory corruption.
+
+Coverage is 14.3% of functions worth checking, not a fully verified interpreter. Multithreading is out of scope.
+
+Each model faces at least 50,000 differential test inputs, proofs, and review by a second agent before acceptance.
+
+A valid Lean proof can still describe the wrong model. Early reviews rejected weak properties that even broken functions could satisfy.
+
+415 reports does not mean 415 newly confirmed upstream bugs: some were already known, and remaining reports are being submitted.
+
+I asked what involvement the core team and CPython had with Project Glasswing. I think it was zero. It should be far more involved. Open someone reaches out to [https://red.anthropic.com/oss-scanner/?featured_on=pythonbytes] OSS Scanner.
+
+Calvin #2: [https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb?featured_on=pythonbytes] Amazon Athena powered by DuckDB, now available in preview
+
+Remember when AWS bought DuckLabs? Here's what they built.
+
+Announced Dec 1, 2026 at re:Invent and in preview in 5 regions: us-east-1, us-east-2, us-west-2, eu-west-1 and ap-northeast-1.
+
+Athena's serverless query service now runs on DuckDB and splits a single query across many workers when the data outgrows one machine.
+
+AWS claims queries are up to 2x faster and up to 50% cheaper than Athena engine v3 on large datasets.
+
+Queries use DuckDB's SQL dialect and run against your existing Glue Data Catalog tables, so there's nothing to redefine and no data to move.
+
+Results can come back as Apache Arrow through a new streaming API and an ADBC driver, landing in data science tools with no conversion step.
+
+A new open-source Athena extension for DuckDB lets you prototype a query in local DuckDB and then run the same SQL on Athena at scale.
+
+Supports Apache Iceberg v3 and Parquet tables. To turn it on, create a workgroup or switch an existing one to DuckDB.
+
+Related: a separate Redshift extension for DuckDB (Apache 2.0, DuckDB v2.0.1) lets you query Redshift from a local DuckDB session and join the results with local Parquet or CSV files.
+
+Michael #3: [https://citry.dev/blog/citry-1-0-0/?featured_on=pythonbytes] Citry
+
+Citry's first stable release puts HTML templates, CSS, browser behavior and Python event handlers in one component class. Built by django-components maintainer Juro Oravec, it aims to give Python web developers Vue-style tooling without maintaining a separate frontend project. Clicks can call Python and replace the component's HTML.
+
+The editor catches template typos and wrong component inputs before someone opens the page. Run the checks in CI with citry check; useful feedback for humans and coding agents alike.
+
+Uses Vue for browser behavior, rather than eliminating JavaScript. Works with Django, FastAPI, Flask and other ASGI/WSGI apps.
+
+Author's [https://citry.dev/about/benchmarks/?featured_on=pythonbytes] error benchmark reports 56 of 61 applicable mistakes before runtime, including nine warnings. Four go undetected, including a secret sent to the browser.
+
+Author's speed test: 257 ms until usable for 1,400 entries on the second server load, empty browser cache, local M4 Mac/Chromium. Single-measurement charts, not a general speed ranking.
+
+1.x promises SemVer compatibility; citry-ui remains pre-1.0. django-components enters maintenance mode. Try the browser playground at https://citry.dev/playground/.
+
+Calvin #4: [https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html?featured_on=pythonbytes] PSF announces a Security Roadmap
+
+The PSF's security plan for the coming year (posted Nov 30, 2026) has four focus areas: PyPI malware remediation, "compromise resilience" for PyPI and [http://python.org/?featured_on=pythonbytes] python.org, more capacity for vulnerability advisories, and post-quantum crypto readiness. Alpha-Omega and Anthropic fund the security staff.
+
+Malware: PyPI will lean more on automatic quarantine. Today it fires only when several trusted reporters flag the same project. It handled the Telnyx attack in April, about 2 hours after the first report and 3h 42m after upload. A new "Malware Triager" role will be able to handle reports without full PyPI admin access.
+
+Compromise resilience: the goal is for installers to reject tampered artifacts. How that works hasn't been decided, and several proposals are being evaluated. The PSF will also write a "Compromise Recovery Runbook" and test it regularly. A "Secure Python Distributions" program would check that redistributors verify [http://python.org/?featured_on=pythonbytes] python.org's Sigstore signatures.
+
+Vulnerabilities: the PSF says LLMs and agents are driving a sharp rise in known open-source vulnerabilities. The Python Security Response Team is handling about 4x more than a year ago. The PSF will evaluate making the PyPA advisory database the authoritative source, with maintainers able to correct entries.
+
+Post-quantum: a draft PEP targets the Python 3.16 feature window (May 2027) and will set a schedule for quantum-safe algorithms in the standard library. It's by Emma Smith, Bénédikt Tran, and Seth Larson and hasn't been published for review yet. PyPI and [http://python.org/?featured_on=pythonbytes] python.org get post-quantum TLS first. A schedule for retiring quantum-vulnerable key exchange will come later.
+
+Extras
+
+Calvin:
+
+More interesting AWS announcements this week
+
+ [https://github.com/aws/credential-daemon?featured_on=pythonbytes] credential-daemon
+
+ [https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/?featured_on=pythonbytes] AWS Continuum for software supply chain
+
+Michael:
+
+ [https://buttondown.com/ladybird/archive/ladybird-alpha?featured_on=pythonbytes] Ladybird's alpha is ready to download for macOS and Linux
+
+ [https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/?featured_on=pythonbytes] Django Software Foundation's has its first Executive Director
+
+Joke:
+ [https://www.instagram.com/reels/DdLU2aYO-3n/?featured_on=pythonbytes] Fewer wishes

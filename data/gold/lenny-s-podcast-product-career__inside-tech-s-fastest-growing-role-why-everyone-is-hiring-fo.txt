@@ -1,0 +1,66 @@
+Title: Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)
+
+Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, yet few people understand what an FDE actually does. Jack Gaul is the Lead Deployed Software Engineer at Serval, the AI-native ServiceNow challenger now valued at over $3 billion. He joined as employee number eight and helped build the FDE org. Interestingly, Serval has never hired a product manager.
+
+We discuss:
+1. What a forward deployed engineer actually does
+2. Why FDE is the fastest-growing role in tech right now
+3. The three core skills every great FDE needs
+4. How to say no
+5. Why moving into deployment may be the best career move for PMs right now
+—
+Brought to you by:
+ [https://workos.com/lenny] WorkOS—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more
+ [https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026] DX—Engineering intelligence for the AI era
+—
+Episode recorded on November 19th, 2026
+—
+Episode transcript: [https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role] https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role
+MCP of all Lenny’s Podcast transcripts: [https://lennysdata.com/] https://lennysdata.com/
+Highlights: [https://lennyspodcast.com/mostreplayedmoments] https://lennyspodcast.com/mostreplayedmoments
+—
+Where to find Jack Gaul:
+• LinkedIn: [https://www.linkedin.com/in/jack-tone-gaul] https://www.linkedin.com/in/jack-tone-gaul
+• X: [https://x.com/tone_it_downn] https://x.com/tone_it_downn
+—
+Where to find Lenny:
+• Newsletter: [https://www.lennysnewsletter.com] https://www.lennysnewsletter.com
+• X: [https://twitter.com/lennysan] https://twitter.com/lennysan
+• LinkedIn: [https://www.linkedin.com/in/lennyrachitsky/] https://www.linkedin.com/in/lennyrachitsky/
+—
+In this episode, we cover:
+(00:00) Teaser
+(01:17) The fastest-growing role in tech
+(03:53) What a forward deployed engineer is
+(07:41) Why demand for FDEs is exploding
+(14:02) Easy to build, hard to build the right thing
+(17:01) What it takes to be a great FDE
+(20:14) Inside Serval’s deployment org
+(22:32) Deployment strategists vs. PMs
+(27:09) Engineering through the AI shift
+(30:13) Which companies this model fits
+(31:58) Are PMs cooked?
+(37:29) How to break into the role
+(40:45) A day in the life
+(44:02) Building with no central PM
+(53:33) Who this model is right for
+(56:47) Jake Stauch’s question: build or push back?
+(01:04:49) The hardest part to hire for
+(01:10:06) Counter-excavation
+(01:13:31) Pilots as proof
+(01:16:36) Match the rigor to the work
+(01:23:35) The future of jobs
+(01:25:16) Lightning round and final thoughts
+—
+References: [https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role] https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role
+—
+Recommended books:
+• The Mythical Man-Month: Essays on Software Engineering: [https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959] https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959
+• Sapiens: A Brief History of Humankind: [https://www.amazon.com/dp/B0741F3M7C] https://www.amazon.com/dp/B0741F3M7C
+• The Mathematical Theory of Communication: [https://www.amazon.com/dp/0252725484] https://www.amazon.com/dp/0252725484
+—
+Production and marketing by [https://penname.co/] https://penname.co/. For inquiries about sponsoring the podcast, email [mailto:podcast@lennyrachitsky.com] podcast@lennyrachitsky.com.
+—
+Lenny may be an investor in the companies discussed. 
+
+To hear more, visit [https://www.lennysnewsletter.com?utm_medium=podcast&utm_campaign=show-notes-no-free-preview-language] www.lennysnewsletter.com

@@ -1,0 +1,31 @@
+Title: SN 1108: P-256: An Obituary - Elliptic Curve Exposed
+
+The world has been rocked by maneuverings, loose lips, egos, U.S. government agencies, and the general mishandling of a secret that was too important to keep and also too important to reveal. The result has been a godawful mess that appears to have finally settled and passed. This week we will fully analyze and immortalize exactly what transpired. 
+
+We have a few interesting pieces of listener feedback to share. 
+
+We share a brilliantly written obituary to recognize the passing of a beloved workhorse cryptographic algorithm that gave us 29 years of faithful service. 
+
+Show Notes - https://www.grc.com/sn/sn-1108-notes.pdf 
+
+Hosts: [https://twit.tv/people/steve-gibson] Steve Gibson and [https://twit.tv/people/leo-laporte] Leo Laporte 
+
+Download or subscribe to Security Now at [https://twit.tv/shows/security-now] https://twit.tv/shows/security-now. 
+
+You can submit a question to Security Now at the [https://www.grc.com/feedback.htm] GRC Feedback Page. 
+
+For 16kbps versions, transcripts, and notes (including fixes), visit Steve's site: [https://www.grc.com/securitynow.htm] grc.com, also the home of the best disk maintenance and recovery utility ever written [https://www.grc.com/sr/spinrite.htm] Spinrite 6. 
+
+Join Club TWiT for Ad-Free Podcasts!
+
+Support what you love and get ad-free audio and video feeds, a members-only Discord, and exclusive content. Join today: [https://twit.tv/clubtwit] https://twit.tv/clubtwit
+
+Sponsors:
+
+ [http://hoxhunt.com/securitynow] hoxhunt.com/securitynow
+
+ [http://guardsquare.com] guardsquare.com
+
+ [http://trustedtech.team/twit] trustedtech.team/twit
+
+ [http://threatlocker.com/twit] threatlocker.com/twit

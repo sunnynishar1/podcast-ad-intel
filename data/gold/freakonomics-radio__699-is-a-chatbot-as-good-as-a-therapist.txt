@@ -1,0 +1,22 @@
+Title: 699. Is a Chatbot as Good as a Therapist?
+
+More Americans than ever are getting mental health care. But there aren’t nearly enough therapists to go around. So researchers built a chatbot to take up the slack — and the early results are surprisingly good. (Part two of a [https://freakonomics.com/managing-misery/] two-part series.)
+
+SOURCES:
+ [https://www.pimcuijpers.com/blog/] Pim Cuijpers, professor emeritus of clinical psychology at Vrije Universiteit Amsterdam.
+ [https://wagner.nyu.edu/community/faculty/sherry-glied] Sherry Glied, economist and professor at the Robert F. Wagner Graduate School of Public Service at New York University.
+ [https://geiselmed.dartmouth.edu/jacobsonlab/people/] Nick Jacobson, associate professor of biomedical data science, psychiatry, and computer science at Dartmouth College.
+
+RESOURCES:
+" [https://www.cnn.com/2026/05/21/health/mental-disorder-rate-worldwide-study-wellness] Nearly 1.2 billion people worldwide are living with mental disorders. The number has been growing," by Kristen Rogers (CNN, 2026).
+" [https://pmc.ncbi.nlm.nih.gov/articles/PMC12805075/] Innovations to improve outcomes and uptakes of psychotherapies for mental disorders: a state-of-the-art review," by Pim Cuijpers, Mathias Harrer, and Toshi A. Furukawa (World Psychiatry, 2026).
+" [https://www.nber.org/papers/w32354] Macroeconomics of Mental Health," by Boaz Abramson, Job Boerma, and Aleh Tsyvinski (NBER, 2025).
+" [https://ai.nejm.org/doi/10.1056/AIoa2400802] Randomized Trial of a Generative AI Chatbot for Mental Health Treatment," by Michael V. Heinz, Daniel M. Mackin, Brianna M. Trudeau, Sukanya Bhattacharya, Yinzhou Wang, Haley A. Banta, Abi D. Jewett, Abigail J. Salzhauer, Tess Z. Griffin, and Nicholas C. Jacobson (New England Journal of Medicine, 2025).
+ [https://link.amazon/B0dOB1aqV] Better But Not Well: Mental Health Policy in the United States since 1950, by Richard G. Frank and Sherry A. Glied (2006).
+
+EXTRAS:
+" [https://freakonomics.com/podcast/can-a-i-save-your-life/] Can A.I. Save Your Life?" by Freakonomics Radio (2026).
+" [https://freakonomics.com/podcast/the-doctor-wont-see-you-now/] The Doctor Won't See You Now," by Freakonomics Radio (2025).
+ [https://link.amazon/B0g4irA9N] A Game of Thrones, by George R. R. Martin (1996).
+
+Hosted by Simplecast, an AdsWizz company. See [https://pcm.adswizz.com] pcm.adswizz.com for information about our collection and use of personal data for advertising.

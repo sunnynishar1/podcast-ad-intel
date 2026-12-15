@@ -1,0 +1,65 @@
+Title: A grounding conversation on what AI is not changing | Jeff Patton
+
+Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB software firms. Instead of what’s changing, this conversation is about what isn’t. Jeff makes the case that the fundamentals of building great products remain the same, and that AI often just lets teams do dumb things faster.
+
+We discuss:
+1. Why most product teams live in a “third-world product culture”
+2. The difference between output, outcome, and impact
+3. The two things Jeff looks for in great product teams
+4. Why so many AI products are “dancing bearware”
+5. The real story behind the Agile Manifesto and the original waterfall paper
+6. Why you should stop using the “As a user, I want ...” format
+—
+Brought to you by:
+ [https://workos.com/lenny] WorkOS—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more
+ [https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026] DX—Engineering intelligence for the AI era
+—
+Episode transcript: [https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what] https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what
+MCP of all Lenny’s Podcast transcripts: [https://lennysdata.com/] https://lennysdata.com/
+Highlights: [https://lennyspodcast.com/mostreplayedmoments] https://lennyspodcast.com/mostreplayedmoments
+—
+Where to find Jeff Patton:
+• X: [https://x.com/jeffpatton] https://x.com/jeffpatton
+• LinkedIn: [https://www.linkedin.com/in/productdesigncoach] https://www.linkedin.com/in/productdesigncoach
+• Website: [https://jpattonassociates.com] https://jpattonassociates.com
+—
+Where to find Lenny:
+• Newsletter: [https://www.lennysnewsletter.com] https://www.lennysnewsletter.com
+• X: [https://twitter.com/lennysan] https://twitter.com/lennysan
+• LinkedIn: [https://www.linkedin.com/in/lennyrachitsky/] https://www.linkedin.com/in/lennyrachitsky/
+—
+In this episode, we cover:
+(00:00) Teaser
+(01:31) Introduction
+(02:30) What is not changing in product development
+(05:40) “Third-world product culture” and the feature factory reality
+(11:57) Real product thinking: output, outcome, and impact
+(14:41) The two things Jeff looks for in a good product team
+(20:06) AI tools that synthesize customer data: useful or dangerous?
+(23:05) The most common mistakes people make building with AI
+(27:08) What Jeff looks for in a strong product person
+(30:44) The Makers Manifesto and the tension between mission and revenue
+(33:57) Agile vs. waterfall: what people get wrong about both
+(45:46) User story mapping explained
+(55:18) Community Q&A
+(1:07:29) Lightning round
+—
+References: [https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what] https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what
+—
+Recommended books:
+• User Story Mapping: Discover the Whole Story, Build the Right Product on Amazon: [https://www.amazon.com/dp/1491904909/] https://www.amazon.com/dp/1491904909/
+• User Story Mapping: Discover the Whole Story, Build the Right Product from [http://Bookshop.org] Bookshop.org: [https://bookshop.org/p/books/user-story-mapping-jeff-patton/86a3dd8105319ca9?ean=9781491904909] https://bookshop.org/p/books/user-story-mapping-jeff-patton/86a3dd8105319ca9?ean=9781491904909
+• The Inmates Are Running the Asylum: [https://www.informit.com/store/inmates-are-running-the-asylum-9780672316494] https://www.informit.com/store/inmates-are-running-the-asylum-9780672316494
+• Incorruptible: Why Good Companies Go Bad ... and How Great Companies Stay Great: [https://www.amazon.com/Incorruptible-Good-Companies-Great-Stay/dp/B0FWZZBPZB] https://www.amazon.com/Incorruptible-Good-Companies-Great-Stay/dp/B0FWZZBPZB
+• The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers—Straight Talk on the Challenges of Entrepreneurship: [https://www.amazon.com/Hard-Thing-About-Things-Building/dp/0062273205] https://www.amazon.com/Hard-Thing-About-Things-Building/dp/0062273205
+• Project Hail Mary: [https://www.amazon.com/dp/0593395565] https://www.amazon.com/dp/0593395565
+• Mal Goes to War: [https://www.amazon.com/Mal-Goes-War-Edward-Ashton/dp/1250885760] https://www.amazon.com/Mal-Goes-War-Edward-Ashton/dp/1250885760
+• Mickey7: [https://www.amazon.com/Mickey7-Novel-1-Edward-Ashton/dp/1250875285] https://www.amazon.com/Mickey7-Novel-1-Edward-Ashton/dp/1250875285
+• Dungeon Crawler Carl: [https://www.amazon.com/Dungeon-Crawler-Carl-Matt-Dinniman/dp/0593820258] https://www.amazon.com/Dungeon-Crawler-Carl-Matt-Dinniman/dp/0593820258
+• Breath: The New Science of a Lost Art: [https://www.amazon.com/dp/0735213615?utm_source=chatgpt.com] [https://www.amazon.com/dp/0735213615] https://www.amazon.com/dp/0735213615
+—
+Production and marketing by [https://penname.co/] https://penname.co/. For inquiries about sponsoring the podcast, email [mailto:podcast@lennyrachitsky.com] podcast@lennyrachitsky.com.
+—
+Lenny may be an investor in the companies discussed. 
+
+To hear more, visit [https://www.lennysnewsletter.com?utm_medium=podcast&utm_campaign=show-notes-no-free-preview-language] www.lennysnewsletter.com

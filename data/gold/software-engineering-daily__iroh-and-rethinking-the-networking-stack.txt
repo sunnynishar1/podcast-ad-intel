@@ -1,0 +1,12 @@
+Title: Iroh and Rethinking the Networking Stack
+
+Getting software to communicate across a network is a persistent frustration of building applications. Even a simple app is often hard to make reachable, requiring you to deal with IP addresses, DNS, certificates, and servers that must stay online indefinitely. Anyone who has built a web app knows the feeling of getting it working on localhost, then facing the real work of assigning a public address, keeping a server running, and wiring together the infrastructure that lets anyone else connect. As AI tools let more people build more software faster, the gap between building something and connecting it has only grown more glaring.
+
+ [https://www.iroh.computer/] Iroh is an open source networking library that aims to close that gap by letting applications dial public keys instead of IP addresses. Each endpoint declares its own cryptographic identity, and Iroh handles the messy realities underneath. It’s built on QUIC and written in Rust, and it’s designed to run on both low and high performance hardware. The networking intelligence lives directly in the app, so software can talk to another device anywhere in the world without a server sitting in the middle.
+
+ [https://x.com/b_fiive] Brendan O’Brien is the co-founder of Number Zero, which develops Iroh, and he’s a longtime builder in peer-to-peer networking. In this episode, Brendan joins Kevin Ball to talk about Iroh, why today’s networking model forces so much manual coordination, how dialing public keys changes the mental model for developers, and much more.
+
+Sponsorship inquiries:
+ [mailto:sponsor@softwareengineeringdaily.com] sponsor@softwareengineeringdaily.com
+
+The post [https://softwareengineeringdaily.com/podcasts/iroh-and-rethinking-the-networking-stack/] Iroh and Rethinking the Networking Stack appeared first on [https://softwareengineeringdaily.com] Software Engineering Daily.

@@ -1,0 +1,105 @@
+Title: #571: Hello Python 3.15, now we can use 3.11
+
+When a new Python ships, which what’s new doc do you read? For library maintainers, it’s two. Python 3.15 just landed. That pushed 3.10 out of support. So 3.11 is finally the floor. Simon Willison is back to cover both. He co-created Django and built Datasette and LLM. His rule is simple. If the core team supports a Python version, so do his libraries. We catch up on Datasette first. Then both releases. From 3.15, lazy imports and the new sampling profiler. From 3.11, tomllib and task groups. And 3.11 runs 10 to 60 percent faster than 3.10.
+
+Episode sponsors
+
+ [https://talkpython.fm/talk-python-membership-inner-circle] Talk Python Membership
+
+ [https://talkpython.fm/talk-python-membership-continue-conversation] Talk Python Membership
+
+ [https://talkpython.fm/training] Talk Python Courses
+
+Links from the show
+
+Datasette and Dogsheep: [https://talkpython.fm/episodes/show/299/personal-search-engine-with-datasette-and-dogsheep] talkpython.fm
+
+Django 20th birthday panel: [https://talkpython.fm/episodes/show/518/celebrating-djangos-20th-birthday-with-its-creators] talkpython.fm
+
+Donate here: [https://donate.python.org?featured_on=talkpython] donate.python.org
+
+supported version: [https://devguide.python.org/versions/?featured_on=talkpython] devguide.python.org
+
+PEP 810: [https://peps.python.org/pep-0810/?featured_on=talkpython] peps.python.org
+
+LLM: [https://llm.datasette.io/?featured_on=talkpython] llm.datasette.io
+
+told plugin authors to lazy load by hand: [https://llm.datasette.io/en/stable/plugins/advanced-model-plugins.html#tip-lazily-load-expensive-dependencies] llm.datasette.io
+
+PEP 798: [https://peps.python.org/pep-0798/?featured_on=talkpython] peps.python.org
+
+a whole episode on it: [https://talkpython.fm/episodes/show/565/tachyon-python-3.15s-built-in-sampling-profiler] talkpython.fm
+
+py-spy: [https://github.com/benfred/py-spy?featured_on=talkpython] github.com
+
+profiling.tracing: [https://docs.python.org/3.15/library/profiling.tracing.html?featured_on=talkpython] docs.python.org
+
+Flame graphs: [https://simonw.github.io/research/python-3-15-web-edit-profiling/artifacts/flamegraph.html?featured_on=talkpython] simonw.github.io
+
+heat maps: [https://simonw.github.io/research/python-3-15-web-edit-profiling/artifacts/heatmap/index.html?featured_on=talkpython] simonw.github.io
+
+Miguel Grinbergs numbers: [https://blog.miguelgrinberg.com/post/how-fast-is-python-3-15?featured_on=talkpython] blog.miguelgrinberg.com
+
+3.11: [https://docs.python.org/3/whatsnew/3.11.html?featured_on=talkpython] docs.python.org
+
+tomllib: [https://docs.python.org/3/library/tomllib.html?featured_on=talkpython] docs.python.org
+
+TaskGroup: [https://docs.python.org/3/library/asyncio-task.html#asyncio.TaskGroup] docs.python.org
+
+timeout(): [https://docs.python.org/3/library/asyncio-task.html#asyncio.timeout] docs.python.org
+
+cookiecutter templates: [https://github.com/simonw/click-app?featured_on=talkpython] github.com
+
+create\_window\_function(): [https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.create_window_function] docs.python.org
+
+blobopen(): [https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.blobopen] docs.python.org
+
+setlimit(): [https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.setlimit] docs.python.org
+
+Your first PR: [https://github.com/simonw/datasette/pull/2998?featured_on=talkpython] github.com
+
+ai: [https://simonwillison.net/tags/ai/?featured_on=talkpython] simonwillison.net
+
+an inflection point in November 2025: [https://simonwillison.net/tags/november-2025-inflection/?featured_on=talkpython] simonwillison.net
+
+The October inflection point for vibe game development: [https://simonwillison.net/2026/Oct/28/vibe-game-development/?featured_on=talkpython] simonwillison.net
+
+Battle Drones: [https://simonwillison.net/2026/Oct/20/battledrones/?featured_on=talkpython] simonwillison.net
+
+Qwen 3.8 27B on your laptop: [https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/?featured_on=talkpython] simonwillison.net
+
+LM Studio: [https://lmstudio.ai?featured_on=talkpython] lmstudio.ai
+
+llm-lmstudio: [https://github.com/llm-lmstudio/llm-lmstudio?featured_on=talkpython] github.com
+
+Weight-space programming: [https://rikiyat.github.io/blog/weight-space-programming/?featured_on=talkpython] rikiyat.github.io
+
+LLM Building Blocks: [https://training.talkpython.fm/courses/llm-building-blocks-for-python] training.talkpython.fm
+
+monthly briefing: [https://github.com/sponsors/simonw/?featured_on=talkpython] github.com
+
+Watch this episode on YouTube: [https://www.youtube.com/watch?v=wklLUXO6Nfg] youtube.com
+
+Episode #571 deep-dive: [https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11#takeaways-anchor] talkpython.fm/571
+
+Episode transcripts: [https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11#transcript-section] talkpython.fm
+
+Theme Song: Developer Rap
+
+🥁 Served in a Flask 🎸: [https://talkpython.fm/flasksong] talkpython.fm/flasksong
+
+---== Don't be a stranger ==---
+
+YouTube: [https://talkpython.fm/youtube] youtube.com/@talkpython
+
+Bluesky: [https://bsky.app/profile/talkpython.fm] @talkpython.fm
+
+Mastodon: [https://fosstodon.org/web/@talkpython] @talkpython@fosstodon.org
+
+X.com: [https://x.com/talkpython] @talkpython
+
+Michael on Bluesky: [https://bsky.app/profile/mkennedy.codes?featured_on=talkpython] @mkennedy.codes
+
+Michael on Mastodon: [https://fosstodon.org/web/@mkennedy] @mkennedy@fosstodon.org
+
+Michael on X.com: [https://x.com/mkennedy?featured_on=talkpython] @mkennedy

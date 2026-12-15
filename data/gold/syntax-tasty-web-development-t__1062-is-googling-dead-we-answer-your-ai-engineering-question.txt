@@ -1,0 +1,49 @@
+Title: 1062: Is Googling Dead? We Answer Your AI Engineering Questions
+
+Scott and CJ ask whether anyone still googles now that AI answers are the default (and whether Google should just name its AI Google). Plus what they do while agents run, keeping agents on the rails with deterministic linters and adversarial AI code review, chat agents vs. back-office web apps, and AI slop clones.
+
+Show Notes
+
+ [#t=00:00] 00:00 Welcome to Syntax!
+
+ [#t=00:25] 00:25 Is Googling Dead? Will Google Stop Being a Verb?
+
+ [#t=05:27] 05:27 What Evidence Should Agents Show Before Calling UI Edits Done?
+
+ [#t=10:14] 10:14 How Can Teams Enforce Design System Architecture With Agents?
+
+ [https://devvm.dev/] devvm
+
+ [#t=13:49] 13:49 Do You Walk Away or Watch While Your Agents Run?
+
+ [https://github.com/syntaxfm/dex] Dex
+
+ [#t=20:45] 20:45 What Does Code Review Look Like When AI Writes the Code?
+
+ [#t=28:19] 28:19 Should You Build a Web App or an Agent Assistant?
+
+ [#t=30:21] 30:21 Nobody Knows What an Email Client Is: Letting Agents Read Your Email
+
+ [#t=35:20] 35:20 Why Release an App When AI Slop Clones Appear Within a Week?
+
+ [#t=37:45] 37:45 Is Building in Public Still Worth It When Ideas Get Copied?
+
+ [#t=40:05] 40:05 What Expertise Makes Non-CS Developers Less Expendable in the AI Era?
+
+ [#t=46:05] 46:05 Sick Picks + Shameless Plugs
+
+Sick Picks
+
+Scott: [https://link.amazon/B00bGCsy4] Zevo Flying Insect Trap
+
+CJ: [https://link.amazon/B05S8i5XT] Bug Catcher, [https://sidepulse.io/sidepulse.html] SidePulse
+
+Hit us up on Socials!
+
+Syntax: [https://twitter.com/syntaxfm] X [https://www.instagram.com/syntax_fm/] Instagram [https://www.tiktok.com/@syntaxfm] Tiktok [https://www.linkedin.com/company/96077407/] LinkedIn [https://www.threads.net/@syntax_fm] Threads
+
+Wes: [https://twitter.com/wesbos] X [https://www.instagram.com/wesbos/] Instagram [https://www.tiktok.com/@wesbos] Tiktok [https://www.linkedin.com/in/wesbos/] LinkedIn [https://www.threads.net/@wesbos] Threads
+
+Scott: [https://twitter.com/stolinski] X [https://www.instagram.com/stolinski/] Instagram [https://www.tiktok.com/@stolinski] Tiktok [https://www.linkedin.com/in/stolinski/] LinkedIn [https://www.threads.net/@stolinski] Threads
+
+Randy: [https://twitter.com/randyrektor] X [https://www.instagram.com/randyrektor/] Instagram [https://www.youtube.com/@randyrektor] YouTube [https://www.threads.net/@randyrektor] Threads

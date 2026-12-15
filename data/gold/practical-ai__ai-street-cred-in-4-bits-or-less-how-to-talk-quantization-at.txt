@@ -1,0 +1,18 @@
+Title: AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party
+
+When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the heat when he asks. Frigate supplies the camera footage, Home Assistant connects the devices, and Chris gave the local AI a personality of its own. Nemotron is the house.
+
+How does a model with a 249 GB full-size release fit on his 128 GB DGX Spark? Chris walks through the math behind the 75.1 GB quantized version of NVIDIA’s Nemotron 3.5 Super VL. You’ll learn what you trade in precision when you store model weights in fewer bits, and how to tell what will fit in your own GPU’s memory before you hit download.
+
+On his everyday laptop, a smaller model sifts through two years of research for the books he's writing: [https://chrisbenson.com/books] The Art of Swarming and [https://chrisbenson.com/books] Humans in a Post-Human World. It can bring up an old note just as Chris starts following a related idea. He writes the books himself and turns to frontier models when he wants to explore a whole new line of research. Got an older laptop and a folder of notes you keep meaning to revisit? With llama.cpp, that laptop’s CPU may be all you need to try this yourself.
+
+Featuring: 
+Chris Benson – [https://chrisbenson.com/] Website, [https://www.linkedin.com/in/chrisbenson] LinkedIn, [https://bsky.app/profile/chrisbenson.bsky.social] Bluesky, [https://github.com/chrisbenson] GitHub, [https://x.com/chrisbenson] X
+Sponsors:
+ [https://nordlayer.com/ai-scout/] NordLayer AI Scout- provides visibility into AI activity, helps detect sensitive data exposure, and gives organizations control over the MCP servers their AI agents access. Learn more at [https://nordlayer.com/ai-scout/] https://nordlayer.com/ai-scout/practicalai/
+Granola: An AI-powered notepad that makes your meeting notes useful. It captures what happens in your meetings and turns it into clean, structured notes with decisions and action items pulled out and made easy to find.  You can try it totally free—head to [https://www.granola.ai/?via=practicalai&dub_id=tjZ9lvUGbenMyr6k] granola.ai/PRACTICALAI. 
+ARCA: Got hundreds of Claude Code, Codex or Cursor sessions sitting on your computer? Arca pays you for the ones you choose to share. Try it: [https://arca.market/?utm_source=practicalai&utm_medium=podcast&utm_campaign=relaunch] https://arca.market/?utm_source=practicalai&utm_medium=podcast&utm_campaign=relaunch
+Resources and Events:
+Register for [https://practicalai.fm/webinars] upcoming webinars here!
+Prior [https://www.youtube.com/playlist?list=PLRpRdFmBfdF6boDgAD3nNaLm8Yx4KN2Vt] Webinars from our partner Prediction Guard
+Chris’s new book The Art of Swarming will be published soon, written to be the seminal foundational book for the fledgling swarming industry, defining the principles and architecture that enable autonomous agentic UxS swarms with emergent distributed embodied intelligence.  You can find out more at his [https://chrisbenson.com/] website:  [https://chrisbenson.com/] https://chrisbenson.com

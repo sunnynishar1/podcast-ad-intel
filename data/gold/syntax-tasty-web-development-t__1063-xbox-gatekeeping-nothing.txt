@@ -1,0 +1,89 @@
+Title: 1063: XBOX Gatekeeping Nothing
+
+Scott, Wes, and CJ dig into the Xbox CLI letting indie devs ship to retail consoles, plus the post-quantum panic over a rumored P-256 break. They also cover Laravel for Rust and Go, Amazon Ergo, Rex, Solidcraft, TanStack Oracles, and a brand new Syntax.fm built on SvelteKit 3.
+
+Show Notes
+
+ [#t=00:00] 00:00 Welcome to Syntax Weekly: AI and Web Dev News!
+
+ [#t=00:44] 00:44 Post-Quantum Panic and AI Cryptography News
+
+ [https://x.com/AnthropicAI/status/2127538548119339339] Anthropic releases lattice cryptography papers
+
+ [https://cirg.org/statements/1/] Initial Assessment of Anthropic's Findings on Lattice Cryptography
+
+ [https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/] NSA Statement on Post-Quantum Cryptography
+
+ [https://www.anthropic.com/news/joint-statement-cryptography] Joint statement from Anthropic and OpenAI on recent advances in cryptography
+
+ [https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html] Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+
+ [https://blog.google/security/keeping-https-connections-safe-in-chrome/] Keeping HTTPS Connections Safe in Chrome
+
+ [https://blog.mozilla.org/en/mozilla/post-quantum-transition/] Accelerating Mozilla's post-quantum cryptography transition
+
+ [https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8] OpenSSH: Switch Default Key Type to ECDSA NISTP384
+
+ [https://tailscale.com/blog/pqc-key-exchange] Post-quantum key exchange in Tailscale v1.106
+
+ [https://blog.cloudflare.com/project-quantum-leap/] Cloudflare will be fully post-quantum in 2027
+
+ [https://letsencrypt.org/2026/12/03/crypto-algorithms.html] Let's Encrypt: Cryptographic Algorithm Plans and Recommendations
+
+ [https://groups.google.com/g/bitcoindev/c/5f2hUqD60ic] Bitcoin Dev Mailing List on Post-Quantum Signatures
+
+ [#t=21:15] 21:15 Rex: Terminal Multiplexer for Coding Agents
+
+ [https://www.superlogical.com/updates/rex-available-to-everyone] Rex is now available to everyone
+
+ [#t=25:37] 25:37 [https://anchored-auto-layout.netlify.app/] Anchored Auto Layout (CSS Anchor Positioning Library)
+
+ [#t=27:45] 27:45 Google's Modern Web Guidance Skill for Agents
+
+ [#t=28:53] 28:53 Xbox CLI: Indie Devs Can Ship on Retail Xboxes
+
+ [https://x.com/asha_shar/status/2128202307942908195] Asha Sharma announces Xbox dev tools
+
+ [#t=33:13] 33:13 Gemini Decision-1 Multimodal Model
+
+ [https://aistudio.google.com/docs/models/gemini-decision-1] Gemini Decision-1
+
+ [#t=37:37] 37:37 [https://laravel.com/blog/introducing-laravel-for-rust] Laravel Ported to Rust and Go
+
+ [https://laravel.com/rust] Laravel Rust
+
+ [https://laravel.com/blog/introducing-laravel-for-go] Introducing Laravel Go
+
+ [https://laravel.com/go] Laravel Go
+
+ [#t=43:04] 43:04 "Make This App 100x Faster" Delusional Prompting
+
+ [#t=46:14] 46:14 [https://solidcraft.io/] Solidcraft, Vibe-Coded 3D CAD, and 3D Printing
+
+ [https://bambulab.com/en/p2s] BambuLab P2S
+
+ [https://makerworld.com/en] Makerworld 3d Printing models
+
+ [https://gridfinity.xyz/] Gridfinity standard
+
+ [https://openscad.org/] OpenSCAD
+
+ [#t=56:00] 56:00 Launching the New [https://syntax.fm/] Syntax.fm Website (SvelteKit 3)
+
+ [#t=58:34] 58:34 AWS re:Invent Recap and Amazon Ergo (1.1T Open Weights Model)
+
+ [https://www.aboutamazon.com/amazon-ergo] Introducing Amazon Ergo
+
+ [#t=01:04:18] 01:04:18 RIP [https://adventofcode.com/] Advent of Code and Trying Advent of Puzzles
+
+ [#t=01:07:38] 01:07:38 [https://tanstack.com/blog/introducing-tanstack-oracles] TanStack Oracles and Bombadil Property-Based Testing
+
+Hit us up on Socials!
+
+Syntax: [https://twitter.com/syntaxfm] X [https://www.instagram.com/syntax_fm/] Instagram [https://www.tiktok.com/@syntaxfm] Tiktok [https://www.linkedin.com/company/96077407/] LinkedIn [https://www.threads.net/@syntax_fm] Threads
+
+Wes: [https://twitter.com/wesbos] X [https://www.instagram.com/wesbos/] Instagram [https://www.tiktok.com/@wesbos] Tiktok [https://www.linkedin.com/in/wesbos/] LinkedIn [https://www.threads.net/@wesbos] Threads
+
+Scott: [https://twitter.com/stolinski] X [https://www.instagram.com/stolinski/] Instagram [https://www.tiktok.com/@stolinski] Tiktok [https://www.linkedin.com/in/stolinski/] LinkedIn [https://www.threads.net/@stolinski] Threads
+
+Randy: [https://twitter.com/randyrektor] X [https://www.instagram.com/randyrektor/] Instagram [https://www.youtube.com/@randyrektor] YouTube [https://www.threads.net/@randyrektor] Threads
