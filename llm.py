@@ -1,0 +1,65 @@
+"""Shared LLM client setup.
+
+Every provider here speaks the OpenAI-compatible chat API, so one client class
+works for all of them; only base_url, key and model change. Pick one with
+--provider on the command line. Keys live in .env (never committed).
+"""
+import os
+
+from dotenv import load_dotenv
+from openai import OpenAI
+
+load_dotenv()
+
+PROVIDERS = {
+    "gemini": {
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+        "key_env": "GEMINI_API_KEY",
+        # gemini-flash-latest returned 503 (overloaded) on 2026-11-30; 2.5-flash is 404 (retired).
+        # Free-tier model availability changes often -- override with --model.
+        "model": "gemini-3-flash-preview",
+    },
+    "ollama": {
+        "base_url": "http://localhost:11434/v1",
+        "key_env": None,  # local server, no key needed
+        "model": "qwen2.5:3b",
+    },
+    "groq": {
+        "base_url": "https://api.groq.com/openai/v1",
+        "key_env": "GROQ_API_KEY",
+        "model": "openai/gpt-oss-20b",
+    },
+}
+
+# Paid-tier price in USD per 1M tokens: (input, output).
+# We run on free tiers, but logging "what this WOULD cost" is how you reason
+# about production cost. Fill from the provider's pricing page; None = unknown.
+PRICES_PER_1M_USD = {
+    "gemini": None,  # e.g. (0.30, 2.50) -- look up current Flash pricing
+    "ollama": (0.0, 0.0),  # local: you pay in electricity and time, not tokens
+    "groq": None,
+}
+USD_TO_INR = None  # fill with today's rate, e.g. 88.0
+
+
+def get_client(provider: str, model: str | None = None) -> tuple[OpenAI, str]:
+    """Return (client, model) for a provider name. `model` overrides the default.
+
+    SDK defaults are a 600s timeout with retries -- a 503 from an overloaded
+    model then looks like a silent hang. Fail fast instead. Local Ollama on CPU
+    can be slow on long inputs, so it gets more time.
+    """
+    cfg = PROVIDERS[provider]
+    key = os.environ[cfg["key_env"]] if cfg["key_env"] else "ollama"
+    timeout = 300 if provider == "ollama" else 60
+    client = OpenAI(base_url=cfg["base_url"], api_key=key, timeout=timeout, max_retries=2)
+    return client, model or cfg["model"]
+
+
+def cost_inr(provider: str, prompt_tokens: int, completion_tokens: int) -> float | None:
+    """Hypothetical paid-tier cost of one call in rupees, or None if prices unknown."""
+    price = PRICES_PER_1M_USD.get(provider)
+    if price is None or USD_TO_INR is None:
+        return None
+    usd = (prompt_tokens * price[0] + completion_tokens * price[1]) / 1_000_000
+    return usd * USD_TO_INR
