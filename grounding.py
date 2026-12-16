@@ -98,6 +98,20 @@ def check_sponsor(sponsor: Sponsor, text_drop: str, text_keep: str) -> tuple[boo
     return True, f"ok (quote {quote_score:.0f})"
 
 
+def raw_from_output(data: dict) -> SponsorList:
+    """Rebuild the model's RAW answer (before grounding) from a saved outputs/*.json.
+
+    New files store it as "raw_sponsors". Older files only have what grounding
+    kept ("sponsors") + name/quote of what it dropped, so rebuild from those.
+    """
+    if "raw_sponsors" in data:
+        return SponsorList(sponsors=data["raw_sponsors"])
+    raw = [Sponsor(**s) for s in data["sponsors"]]
+    raw += [Sponsor(name=d["name"], evidence_quote=d["quote"], ad_type="unknown")
+            for d in data["diag"].get("dropped", [])]
+    return SponsorList(sponsors=raw)
+
+
 def ground(result: SponsorList, text: str) -> tuple[SponsorList, list[dict]]:
     """Split extracted sponsors into kept (grounded) and dropped (with reasons)."""
     # normalize the long text ONCE (in both link styles), not once per sponsor

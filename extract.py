@@ -130,6 +130,7 @@ def main() -> None:
 
         # Fact-check: keep only sponsors whose quote and name are really in the text.
         total_found += len(result.sponsors)
+        raw_sponsors = result.model_dump()["sponsors"]  # saved too: grounding can be re-run later
         result, dropped = ground(result, text)
         total_dropped += len(dropped)
         diag["dropped"] = dropped  # saved in the JSON so we can review what was removed
@@ -142,7 +143,8 @@ def main() -> None:
             print(f"   - {s.name} | code={s.promo_code} | url={s.url} | {s.ad_type}")
             print(f"     \"{s.evidence_quote}\"")
         out_path.write_text(
-            json.dumps({"file": f.name, **result.model_dump(), "diag": diag}, indent=2),
+            json.dumps({"file": f.name, **result.model_dump(),
+                        "raw_sponsors": raw_sponsors, "diag": diag}, indent=2),
             encoding="utf-8",
         )
         print()

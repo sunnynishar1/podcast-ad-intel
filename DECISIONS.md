@@ -47,19 +47,6 @@ Format: decision → alternatives considered → why. Newest at the bottom.
 - **Lesson:** a filter can fail in both directions. Measure what it drops, on
   more than one model: a fix for one model's output style broke the other's.
 
-## 6. Results so far (2026-12-15)
-| Model | Episodes | Raw P / R / F1 | After grounding P / R / F1 | False alarms on no-sponsor eps |
-|---|---|---|---|---|
-| gemini-3-flash-preview | 24/52 (free-tier 429s) | 1.00 / 1.00 / 1.00 | 1.00 / 0.98 / 0.99 | 0 |
-| qwen2.5:3b (Ollama, local) | 52/52 | 0.78 / 0.89 / 0.83 | 0.83 / 0.74 / 0.78 | 5 / 19 |
-
-- Grounding is nearly free for the strong model and trades recall for
-  precision on the weak one. Remaining Ollama drops are mostly the model's
-  fault: empty quotes, or names that don't match their own quote
-  ("Helix Sleep premium mattresses", "Sondra" for Sondera).
-- For a sponsor database sold to brands, a false "X sponsors Y" claim is worse
-  than a miss → precision matters more → keep grounding on.
-
 ## 5. Eval re-runs grounding; failed calls are excluded, not scored as empty
 - **Decision:** `eval.py` rebuilds the raw answer (kept + dropped) from the
   saved JSON and re-applies the current `grounding.py`.
@@ -68,3 +55,59 @@ Format: decision → alternatives considered → why. Newest at the bottom.
   scoring it as "found nothing" would make an outage look like bad recall.
 - **Known limitation:** name matching treats "Shop" and "Shopify" as one brand
   (substring rule).
+
+## 6. Results so far (2026-12-16)
+| Model | Episodes | Raw P / R / F1 | After grounding P / R / F1 | False alarms on no-sponsor eps |
+|---|---|---|---|---|
+| gemini-3-flash-preview | 29/52 (free-tier 429s/timeouts) | 1.00 / 1.00 / 1.00 | 1.00 / 0.98 / 0.99 | 0 |
+| qwen2.5:3b (Ollama, local) | 52/52 | 0.79 / 0.90 / 0.84 | 0.84 / 0.75 / 0.79 | 5 / 19 |
+
+- Grounding is nearly free for the strong model and trades recall for
+  precision on the weak one. Remaining Ollama drops are mostly the model's
+  fault: empty quotes, or names that don't match their own quote
+  ("Helix Sleep premium mattresses", "Sondra" for Sondera).
+- For a sponsor database sold to brands, a false "X sponsors Y" claim is worse
+  than a miss → precision matters more → keep grounding on.
+- Ollama numbers rose ~0.01 after brand cleanup (entry 7): some "misses"
+  were the same brand spelled differently (DrinkAG1.com vs AG1).
+
+## 7. Brand cleanup (entity resolution) in one shared function
+- **Problem:** one company, many spellings: `AG1` / `DrinkAG1.com/Tim`,
+  `Our Place` / `FromOurPlace.com`, `Function` / `Function Health`, names with
+  a `[https://...]` marker stuck on. Each became its own brand row.
+- **Decision:** `brands.canonical_key(name)` → a match key: strip markers,
+  lowercase, keep letters/digits; if the name is a URL, take the domain and
+  strip a call-to-action prefix (drink/get/try/join/from/hello) only if ≥3
+  chars remain; a small alias table for the rest.
+- **Alternatives:** fuzzy-match every new name against all brands (slow, and
+  "Shop"/"Shopify" style false merges); ask an LLM (cost, not deterministic).
+- **Why one function for eval AND the database:** one source of truth. If eval
+  and the DB used different rules, the eval score would not describe the data
+  actually stored, and a fix would have to be made twice.
+- **Result:** 81 → 74 brands. Prefix stripping only for URLs, so "Gusto" never
+  becomes "usto".
+- **Known limitation:** some display names stay as URLs (`Shopify.com/Tim`)
+  when no clean spelling was ever seen; the key is still correct.
+
+## 8. Postgres schema and idempotent loads
+- **Decision:** 4 tables: `shows`, `episodes`, `brands`, `mentions`.
+  `mentions` holds one row per (episode, brand, provider), with
+  `UNIQUE(episode_id, brand_id, provider)` and foreign keys to the others.
+- **Alternatives:** one wide table with the brand name as text (duplicates
+  spellings, "top sponsors" needs string cleanup in every query); a JSON column.
+- **Why:**
+  - Separate `brands` table: the brand is stored once, by key; every mention
+    points to it, so `GROUP BY brand_id` is exact. `raw_name` keeps what the
+    model actually wrote, for debugging.
+  - `provider` column: Gemini and Ollama results live side by side and can be
+    compared in SQL.
+  - **Idempotent load:** `INSERT ... ON CONFLICT DO UPDATE ... RETURNING id`
+    (DO NOTHING returns no row, so the id would be lost). Re-running a load
+    gives the same tables: checked, 101 mentions both times.
+  - **Delete-then-insert per episode + provider, in one transaction:** if a
+    re-run finds fewer sponsors, the old rows are removed too; if the load
+    fails halfway, nothing is half-written.
+  - `%s` placeholders, never f-strings in SQL: prevents SQL injection.
+- **Seen in practice:** SERIAL ids have gaps (show id 47 with 26 shows):
+  every `ON CONFLICT` insert uses up a sequence number even when it only
+  updates. Normal; never rely on ids being gap-free.

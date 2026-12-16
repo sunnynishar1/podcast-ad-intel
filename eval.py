@@ -13,13 +13,12 @@ can be measured without calling the LLM again (saves free-tier quota).
 import argparse
 import csv
 import json
-import re
 from pathlib import Path
 
 from rapidfuzz import fuzz
 
-from grounding import ground
-from schemas import Sponsor, SponsorList
+from brands import canonical_key
+from grounding import ground, raw_from_output
 
 LABELS = Path("data/gold/labels.csv")
 GOLD_TEXT = Path("data/gold")
@@ -27,11 +26,8 @@ NAME_MATCH_SCORE = 85  # fuzzy score for "same brand, written a bit differently"
 
 
 def norm_name(name: str) -> str:
-    """'Coder.com' -> 'coder', 'Eight Sleep' -> 'eightsleep', 'Fly.io' -> 'fly'."""
-    name = name.strip().lower()
-    name = re.sub(r"^(https?://)?(www\.)?", "", name)               # drop http:// and www.
-    name = re.sub(r"\.(com|ai|io|md|org|co|fm)(/.*)?$", "", name)   # drop .com, .ai ... and any /path
-    return re.sub(r"[^a-z0-9]", "", name)                            # keep only letters and digits
+    """Same cleanup as the database (brands.py): 'DrinkAG1.com/Tim' -> 'ag1'."""
+    return canonical_key(name)
 
 
 def same_brand(a: str, b: str) -> bool:
@@ -106,15 +102,11 @@ def main() -> None:
             missing.append(stem)  # extract failed or was not run: don't count it as "found nothing"
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        # Rebuild the model's RAW answer: what extract.py kept + what it dropped.
-        raw = [Sponsor(name=s["name"], evidence_quote=s["evidence_quote"], ad_type="unknown")
-               for s in data["sponsors"]]
-        raw += [Sponsor(name=d["name"], evidence_quote=d["quote"], ad_type="unknown")
-                for d in data["diag"].get("dropped", [])]
+        raw = raw_from_output(data)  # the model's answer before grounding
         text = (GOLD_TEXT / f"{stem}.txt").read_text(encoding="utf-8")
-        kept, _ = ground(SponsorList(sponsors=raw), text)  # current grounding rules
+        kept, _ = ground(raw, text)  # current grounding rules
 
-        before = [s.name for s in raw]
+        before = [s.name for s in raw.sponsors]
         after = [s.name for s in kept.sponsors]
         if not gold_names:
             n_empty += 1
