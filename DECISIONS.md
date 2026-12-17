@@ -111,3 +111,55 @@ Format: decision → alternatives considered → why. Newest at the bottom.
 - **Seen in practice:** SERIAL ids have gaps (show id 47 with 26 shows):
   every `ON CONFLICT` insert uses up a sequence number even when it only
   updates. Normal; never rely on ids being gap-free.
+
+## 9. FastAPI layer (`api.py`)
+- **Decision:** 3 endpoints: `GET /sponsors/top`, `GET /shows/{slug}/sponsors`,
+  `POST /extract`. Plain `def` endpoints, Pydantic request/response models,
+  DB connection and LLM client injected with `Depends`.
+- **Alternatives:** Flask (no built-in validation or docs); `async def`
+  endpoints (wrong here: psycopg and the OpenAI client are blocking).
+- **Why:**
+  - `def`, not `async def`: a blocking call inside `async def` freezes the
+    event loop for every request; FastAPI runs `def` in a thread pool.
+  - Validation at the door: `limit` 1–100, provider must be gemini/ollama,
+    text 20–50,000 chars → bad input is a free 422 before any DB query or
+    paid LLM call. The 50k cap protects the context window, quota and time.
+  - Response models are a contract: only declared fields leave the server.
+  - Status codes say whose fault it is: 404 unknown show vs 200 `[]` for a
+    real show with no sponsors (missing ≠ zero); 502 when the LLM behind us
+    fails (not 500, which means our own bug).
+  - `/extract` defaults to local Ollama: callers may send private text and
+    free-tier Gemini may train on prompts. Safe by default, accuracy opt-in.
+  - Everything external comes in through `Depends`, so tests swap it with
+    `app.dependency_overrides` (no Postgres, no LLM). First version called
+    `get_client()` directly, which an override can't reach → now a dependency.
+- **Production next step:** a connection pool (`psycopg_pool`) instead of one
+  new connection per request.
+
+## 10. Batch jobs: Celery worker + Redis queue (`tasks.py`)
+- **Decision:** `POST /jobs` queues one Celery task per episode (grouped
+  under one job id) and returns 202 at once; a worker does extract → ground →
+  save JSON → `load_one` into Postgres. `GET /jobs/{id}` reports done/failed.
+- **Alternatives:** do the batch inside the request (times out, work lost if
+  the client disconnects); FastAPI `BackgroundTasks` (same process, no retry,
+  lost on restart); a cron script (no API, no status).
+- **Why:**
+  - LLM calls are slow (4–60 s) and flaky: on 2026-12-17 free-tier Gemini
+    gave 429s and timeouts all morning. The API must never wait on them.
+  - **Transient vs permanent errors:** 429 / timeout / 503 / connection
+    refused → retry with exponential backoff + jitter (10, 20, 40, 80, 160 s,
+    max 5). Schema failure or truncated output → fail at once (same input at
+    temperature 0 gives the same bad output; retrying only burns quota).
+  - **One retry layer:** the SDK's own retries are off in the worker
+    (`max_retries=0`), else 3 × 6 = 18 calls per episode, unpredictable time.
+  - **`acks_late=True` = at-least-once:** a task leaves the queue only after it
+    finishes, so a worker crash re-runs it instead of losing it. Safe because
+    `load_one` is idempotent (delete-then-insert + UPSERT, one transaction).
+  - One task per episode: a failure costs one episode, not the batch.
+  - `rate_limit="8/m"` replaces the manual `--delay` for free-tier RPM.
+  - Redis is both broker (to-do queue) and result backend (done list).
+  - The API takes no file paths from callers (only provider + numbers), so
+    no path traversal into `.env`.
+- **Tested:** Ollama off → retries at 12 s, 20 s, 41 s → Ollama started →
+  task succeeded on its own; mention count unchanged (99 → 99) on re-run.
+- **Windows:** worker needs `--pool=solo` (no fork). Docker/Linux on Day 6.

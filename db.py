@@ -131,6 +131,29 @@ def upsert_mention(cur: psycopg.Cursor, episode_id: int, brand_id: int,
     )
 
 
+def load_one(cur: psycopg.Cursor, provider: str, stem: str, text: str, data: dict) -> int:
+    """Save one episode's result. Returns the number of mentions written.
+    Used by `load` (all episodes) and by the Celery worker (one episode)."""
+    kept, _ = ground(raw_from_output(data), text)  # current grounding rules
+
+    show_id = upsert_show(cur, stem.split("__")[0])
+    title = text.splitlines()[0].removeprefix("Title:").strip()
+    episode_id = upsert_episode(cur, show_id, stem, title)
+
+    # Replace this episode's old answer from this model: if a re-run
+    # finds FEWER sponsors, the extra old rows must not linger.
+    cur.execute("DELETE FROM mentions WHERE episode_id = %s AND provider = %s",
+                (episode_id, provider))
+    n = 0
+    for s in kept.sponsors:
+        brand_id = upsert_brand(cur, s.name)
+        if brand_id is None:
+            continue
+        upsert_mention(cur, episode_id, brand_id, provider, s)
+        n += 1
+    return n
+
+
 def load(provider: str, data_dir: str) -> None:
     out_dir = Path("outputs") / provider
     n_episodes = n_mentions = 0
@@ -142,25 +165,9 @@ def load(provider: str, data_dir: str) -> None:
             out = out_dir / f"{f.stem}.json"
             if not out.exists():
                 continue  # extract failed or not run yet for this episode
-
             text = f.read_text(encoding="utf-8")
             data = json.loads(out.read_text(encoding="utf-8"))
-            kept, _ = ground(raw_from_output(data), text)  # current grounding rules
-
-            show_id = upsert_show(cur, f.stem.split("__")[0])
-            title = text.splitlines()[0].removeprefix("Title:").strip()
-            episode_id = upsert_episode(cur, show_id, f.stem, title)
-
-            # Replace this episode's old answer from this model: if a re-run
-            # finds FEWER sponsors, the extra old rows must not linger.
-            cur.execute("DELETE FROM mentions WHERE episode_id = %s AND provider = %s",
-                        (episode_id, provider))
-            for s in kept.sponsors:
-                brand_id = upsert_brand(cur, s.name)
-                if brand_id is None:
-                    continue
-                upsert_mention(cur, episode_id, brand_id, provider, s)
-                n_mentions += 1
+            n_mentions += load_one(cur, provider, f.stem, text, data)
             n_episodes += 1
 
     print(f"loaded {n_episodes} episodes, {n_mentions} mentions from {provider}")
