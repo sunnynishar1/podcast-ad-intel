@@ -163,3 +163,40 @@ Format: decision → alternatives considered → why. Newest at the bottom.
 - **Tested:** Ollama off → retries at 12 s, 20 s, 41 s → Ollama started →
   task succeeded on its own; mention count unchanged (99 → 99) on re-run.
 - **Windows:** worker needs `--pool=solo` (no fork). Docker/Linux on Day 6.
+
+## 11. RAG over episode text: `/ask` with checked citations
+- **Decision:** `vectorstore.py` chunks each episode (150 words, 30 overlap),
+  embeds locally with fastembed `BAAI/bge-small-en-v1.5` (384 dims), stores in
+  Qdrant (cosine, payload: show/stem/title/chunk/text). `rag.py`: top-k chunks →
+  LLM answers only from them, citing `[S#]` → citation check → sponsors of the
+  cited episodes looked up in Postgres. Exposed as `POST /ask`.
+- **Alternatives:** keyword search / SQL `LIKE` (misses "alignment" for "AI
+  safety"); pgvector (fine too; Qdrant chosen to learn a dedicated vector DB
+  with payload filters); hosted embeddings API (cost, quota, privacy).
+- **Why:**
+  - Chunks, not whole episodes: one vector per episode is an average of all
+    its topics, so a single topic gets diluted. Overlap keeps a sentence cut at
+    a border whole in one chunk ("He" keeps its "Sunny").
+  - Deterministic point ids (`uuid5(stem#chunk)`): re-indexing overwrites,
+    never duplicates (checked: 165 points after 2 runs). Same idea as UPSERT.
+  - **Two "I don't know" guards:** (1) best score < 0.60 → answer without
+    calling the LLM (cost, speed, no forced answer from irrelevant chunks);
+    measured unrelated 0.52–0.61 vs related 0.66–0.75. (2) the prompt rule.
+    "Football world cup" scored 0.607, passed guard 1, guard 2 caught it.
+  - **Citation check:** short ids `[S1]..[Sk]` are easy for a small model to
+    copy and to verify; a number we never sent = invented. First version was
+    too strict: Ollama wrote `[Source S1, S2, S3]` → correct answer flagged
+    ungrounded. Now any `S#` inside brackets counts (numbers still checked).
+    Same lesson as grounding v1: a checker fails in both directions.
+  - **Hybrid:** meaning from RAG, facts from SQL. The retrieved chunk often
+    doesn't contain the sponsor list, and DB sponsors are grounded + evaluated.
+- **Retrieval eval (`eval_rag.py`, retrieval only, no LLM):** 16 answerable
+  questions + 3 unanswerable, paraphrased (not title words), stems verified.
+  hit@1 0.94, hit@5 1.00, MRR 0.97; NONE 3/3 below the cutoff.
+  Caveats: tiny corpus (52 episodes, 165 chunks) and questions drafted by the
+  same person who built the system → optimistic; real test = more data.
+- **Known limitations:** (a) show notes only say what's written: Hoxhunt
+  appears only as a link, so "phishing training" can't find it → full
+  transcripts or hybrid keyword search; (b) **missing ≠ zero in the DB**:
+  `mentions` can't tell "extracted, 0 sponsors" from "never extracted" →
+  planned `extraction_runs(episode_id, provider, ran_at)` table.

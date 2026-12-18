@@ -16,9 +16,11 @@ import psycopg
 from celery import group
 from celery.result import GroupResult
 from fastapi import Depends, FastAPI, HTTPException, Query
+from openai import APIError
 from psycopg.rows import dict_row
 from pydantic import BaseModel, Field
 
+import rag
 from db import connect
 from extract import extract
 from grounding import ground
@@ -186,3 +188,39 @@ def job_status(job_id: str):
         failed=sum(r.failed() for r in results),
         finished=job.ready(),
     )
+
+
+# ---------- RAG: questions answered from the episode text, with citations ----------
+
+class AskRequest(BaseModel):
+    question: str = Field(min_length=5, max_length=500)
+    provider: Provider = "ollama"          # same privacy-safe default as /extract
+    k: int = Field(5, ge=1, le=10)         # how many chunks to retrieve
+    show: str | None = None                # optional: search one show only
+
+
+class Citation(BaseModel):
+    id: str
+    stem: str
+    title: str
+    chunk: int
+    score: float
+    sponsors: list[str]                    # from Postgres (exact), not from the LLM
+
+
+class AskResponse(BaseModel):
+    answer: str
+    citations: list[Citation]
+    invalid_citations: list[int]           # [S#] numbers the model made up
+    grounded: bool
+    best_score: float | None
+
+
+@app.post("/ask", response_model=AskResponse)
+def ask(req: AskRequest, make_client=Depends(get_llm_factory)):
+    """Retrieve the closest chunks, answer only from them, check citations."""
+    try:
+        return rag.answer(req.question, req.provider, req.k, req.show,
+                          client_factory=make_client)
+    except APIError as e:
+        raise HTTPException(status_code=502, detail=f"LLM call failed: {type(e).__name__}: {e}")
