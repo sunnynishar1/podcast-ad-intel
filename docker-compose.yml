@@ -1,0 +1,64 @@
+# The whole system with one command:   docker compose up -d --build
+# Then load data once (see README):     docker compose exec api python db.py load --provider gemini
+#                                       docker compose exec api python vectorstore.py index
+#
+# Only the API is published (port 8000). Postgres, Redis and Qdrant are reachable
+# only inside the compose network: nothing outside can connect to the databases.
+
+x-app: &app                      # shared settings for api + worker (YAML anchor)
+  build: .
+  env_file: .env                 # API keys (GEMINI_API_KEY...) stay out of this file
+  environment:                   # these win over .env: service names, not localhost
+    DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD:-devpass}@postgres:5432/podcasts
+    REDIS_URL: redis://redis:6379/0
+    QDRANT_URL: http://qdrant:6333
+    OLLAMA_BASE_URL: http://host.docker.internal:11434/v1   # Ollama on the laptop
+  extra_hosts:
+    - "host.docker.internal:host-gateway"                   # same name on Linux too
+  volumes:
+    - ./outputs:/app/outputs     # extraction JSONs land on the laptop (eval.py reads them)
+    - models:/models             # embedding model, downloaded once
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis:    { condition: service_healthy }
+    qdrant:   { condition: service_started }
+
+services:
+  api:
+    <<: *app
+    # db.py init is idempotent (CREATE TABLE IF NOT EXISTS): safe on every start.
+    command: sh -c "python db.py init && uvicorn api:app --host 0.0.0.0 --port 8000"
+    ports: ["8000:8000"]
+
+  worker:
+    <<: *app
+    # Linux container: the normal process pool works (no --pool=solo needed).
+    # concurrency=1 + the task's rate_limit keep us under free-tier limits.
+    command: celery -A tasks worker --loglevel=info --concurrency=1
+
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-devpass}   # local dev only
+      POSTGRES_DB: podcasts
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:                 # "started" isn't "ready": wait until it accepts queries
+      test: ["CMD-SHELL", "pg_isready -U postgres -d podcasts"]
+      interval: 3s
+      retries: 20
+
+  redis:
+    image: redis:7
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      retries: 20
+
+  qdrant:
+    image: qdrant/qdrant
+    volumes: [qdrantdata:/qdrant/storage]
+
+volumes:
+  pgdata:
+  qdrantdata:
+  models:

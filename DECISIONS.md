@@ -200,3 +200,32 @@ Format: decision → alternatives considered → why. Newest at the bottom.
   transcripts or hybrid keyword search; (b) **missing ≠ zero in the DB**:
   `mentions` can't tell "extracted, 0 sponsors" from "never extracted" →
   planned `extraction_runs(episode_id, provider, ran_at)` table.
+
+## 12. Docker compose for the whole system
+- **Decision:** one `Dockerfile` (python:3.11-slim) used by both `api` and
+  `worker` (same code, different command) + postgres, redis, qdrant in
+  `docker-compose.yml`. Start everything with `docker compose up -d --build`.
+- **Alternatives:** separate images per service (duplicate dependencies);
+  running each piece by hand (5 terminals, works only on my laptop).
+- **Why:**
+  - Only the API port (8000) is published. Databases are reachable only inside
+    the compose network: smaller attack surface, and no clash with other local
+    containers on 5432/6379.
+  - Services find each other by name (`postgres`, `redis`, `qdrant`), set in
+    `environment:`, which overrides the `localhost` values in `.env`. Secrets
+    still come from `.env` via `env_file`, never baked into the image
+    (`.dockerignore` excludes `.env`).
+  - Healthchecks + `depends_on: service_healthy`: "container started" is not
+    "database ready"; the API waits until Postgres accepts queries.
+  - `db.py init` runs on every API start: safe because it's idempotent.
+  - Dependencies copied before code: editing a `.py` file reuses the cached
+    pip layer, rebuilds take seconds.
+  - Runs as a non-root user inside the container.
+  - Ollama stays on the host (`host.docker.internal`): the model needs the
+    laptop's RAM/GPU; `OLLAMA_BASE_URL` makes it configurable.
+  - On Linux the worker uses Celery's normal process pool (`--pool=solo` was
+    only a Windows workaround).
+- **Tested 2026-12-22:** all 5 services up; data loaded inside containers
+  (gemini 29 episodes / 52 mentions, ollama 52 / 101, 165 chunks); from the
+  laptop: `/sponsors/top`, `/shows/.../sponsors`, `/ask` "I don't know", and
+  `/ask` answered by Ollama running on the host.

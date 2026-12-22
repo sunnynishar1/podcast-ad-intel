@@ -20,7 +20,9 @@ PROVIDERS = {
         "model": "gemini-3-flash-preview",
     },
     "ollama": {
-        "base_url": "http://localhost:11434/v1",
+        # Inside Docker, "localhost" is the container itself; compose sets this
+        # to http://host.docker.internal:11434/v1 (Ollama running on the laptop).
+        "base_url": os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434/v1"),
         "key_env": None,  # local server, no key needed
         "model": "qwen2.5:3b",
     },
