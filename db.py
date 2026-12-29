@@ -52,6 +52,15 @@ CREATE TABLE IF NOT EXISTS mentions (
     loaded_at      TIMESTAMPTZ NOT NULL DEFAULT now(),
     UNIQUE (episode_id, brand_id, provider)    -- one row per brand per episode per model
 );
+
+-- One row per episode per model whose answer is saved, even an answer with 0
+-- sponsors. No row = that model hasn't processed the episode: unknown, NOT zero.
+CREATE TABLE IF NOT EXISTS extractions (
+    episode_id INT  NOT NULL REFERENCES episodes(id),
+    provider   TEXT NOT NULL,
+    loaded_at  TIMESTAMPTZ NOT NULL DEFAULT now(),
+    PRIMARY KEY (episode_id, provider)         -- re-loading updates the row, never adds one
+);
 """
 
 
@@ -62,14 +71,14 @@ def connect() -> psycopg.Connection:
 def init() -> None:
     with connect() as conn:
         conn.execute(SCHEMA)
-    print("tables ready: shows, episodes, brands, mentions")
+    print("tables ready: shows, episodes, brands, mentions, extractions")
 
 
 def reset() -> None:
     """LOCAL DEV ONLY: empty all tables (e.g. after changing brand cleanup rules).
     Safe here because every row can be rebuilt from outputs/ with `load`."""
     with connect() as conn:
-        conn.execute("TRUNCATE mentions, brands, episodes, shows RESTART IDENTITY")
+        conn.execute("TRUNCATE extractions, mentions, brands, episodes, shows RESTART IDENTITY")
     print("all tables emptied")
 
 
@@ -131,14 +140,20 @@ def upsert_mention(cur: psycopg.Cursor, episode_id: int, brand_id: int,
     )
 
 
+def register_episode(cur: psycopg.Cursor, stem: str, text: str) -> int:
+    """Make sure the show and episode rows exist; return the episode id.
+    Every episode gets registered, processed or not: you can only see what's
+    MISSING if you have the full list."""
+    show_id = upsert_show(cur, stem.split("__")[0])
+    title = text.splitlines()[0].removeprefix("Title:").strip()
+    return upsert_episode(cur, show_id, stem, title)
+
+
 def load_one(cur: psycopg.Cursor, provider: str, stem: str, text: str, data: dict) -> int:
     """Save one episode's result. Returns the number of mentions written.
     Used by `load` (all episodes) and by the Celery worker (one episode)."""
     kept, _ = ground(raw_from_output(data), text)  # current grounding rules
-
-    show_id = upsert_show(cur, stem.split("__")[0])
-    title = text.splitlines()[0].removeprefix("Title:").strip()
-    episode_id = upsert_episode(cur, show_id, stem, title)
+    episode_id = register_episode(cur, stem, text)
 
     # Replace this episode's old answer from this model: if a re-run
     # finds FEWER sponsors, the extra old rows must not linger.
@@ -151,26 +166,39 @@ def load_one(cur: psycopg.Cursor, provider: str, stem: str, text: str, data: dic
             continue
         upsert_mention(cur, episode_id, brand_id, provider, s)
         n += 1
+
+    # Mark "this model has processed this episode", even when n == 0.
+    # Same transaction as the mentions above: the mark is never saved without them.
+    cur.execute(
+        """INSERT INTO extractions (episode_id, provider) VALUES (%s, %s)
+           ON CONFLICT (episode_id, provider) DO UPDATE SET loaded_at = now()""",
+        (episode_id, provider),
+    )
     return n
 
 
 def load(provider: str, data_dir: str) -> None:
     out_dir = Path("outputs") / provider
-    n_episodes = n_mentions = 0
+    n_episodes = n_mentions = n_missing = 0
 
     # One transaction for the whole load: if anything fails, NOTHING is saved
     # (no half-loaded state). `with connect()` commits at the end, or rolls back.
     with connect() as conn, conn.cursor() as cur:
         for f in sorted(Path(data_dir).glob("*.txt")):
+            text = f.read_text(encoding="utf-8")
             out = out_dir / f"{f.stem}.json"
             if not out.exists():
-                continue  # extract failed or not run yet for this episode
-            text = f.read_text(encoding="utf-8")
+                # Not extracted by this model yet (or extraction failed).
+                # Register the episode anyway, so it counts as "not processed".
+                register_episode(cur, f.stem, text)
+                n_missing += 1
+                continue
             data = json.loads(out.read_text(encoding="utf-8"))
             n_mentions += load_one(cur, provider, f.stem, text, data)
             n_episodes += 1
 
-    print(f"loaded {n_episodes} episodes, {n_mentions} mentions from {provider}")
+    print(f"loaded {n_episodes} episodes, {n_mentions} mentions from {provider}; "
+          f"{n_missing} episodes not processed by {provider} yet")
 
 
 def main() -> None:

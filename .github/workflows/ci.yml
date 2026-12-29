@@ -1,0 +1,35 @@
+# Runs the test suite on every push and pull request.
+# A throwaway Postgres service lets tests/test_db_integration.py prove the
+# idempotent-load claims against a real database; everything else is faked.
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: test          # throwaway CI database, not a secret
+          POSTGRES_DB: podcasts_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d podcasts_test"
+          --health-interval 3s
+          --health-retries 20
+
+    env:
+      REDIS_URL: redis://localhost:6379/0  # imported by tasks.py; never connected to in tests
+      TEST_DATABASE_URL: postgresql://postgres:test@localhost:5432/podcasts_test
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt -r requirements-dev.txt
+      - run: pytest -q

@@ -90,7 +90,8 @@ Format: decision → alternatives considered → why. Newest at the bottom.
   when no clean spelling was ever seen; the key is still correct.
 
 ## 8. Postgres schema and idempotent loads
-- **Decision:** 4 tables: `shows`, `episodes`, `brands`, `mentions`.
+- **Decision:** 4 tables: `shows`, `episodes`, `brands`, `mentions`
+  (a 5th, `extractions`, came later: #14).
   `mentions` holds one row per (episode, brand, provider), with
   `UNIQUE(episode_id, brand_id, provider)` and foreign keys to the others.
 - **Alternatives:** one wide table with the brand name as text (duplicates
@@ -125,9 +126,9 @@ Format: decision → alternatives considered → why. Newest at the bottom.
     text 20–50,000 chars → bad input is a free 422 before any DB query or
     paid LLM call. The 50k cap protects the context window, quota and time.
   - Response models are a contract: only declared fields leave the server.
-  - Status codes say whose fault it is: 404 unknown show vs 200 `[]` for a
-    real show with no sponsors (missing ≠ zero); 502 when the LLM behind us
-    fails (not 500, which means our own bug).
+  - Status codes say whose fault it is: 404 unknown show vs 200 for a real
+    show (with `processed` counts since #14: missing ≠ zero); 502 when the LLM
+    behind us fails (not 500, which means our own bug).
   - `/extract` defaults to local Ollama: callers may send private text and
     free-tier Gemini may train on prompts. Safe by default, accuracy opt-in.
   - Everything external comes in through `Depends`, so tests swap it with
@@ -199,7 +200,7 @@ Format: decision → alternatives considered → why. Newest at the bottom.
   appears only as a link, so "phishing training" can't find it → full
   transcripts or hybrid keyword search; (b) **missing ≠ zero in the DB**:
   `mentions` can't tell "extracted, 0 sponsors" from "never extracted" →
-  planned `extraction_runs(episode_id, provider, ran_at)` table.
+  fixed by the `extractions` table (#14).
 
 ## 12. Docker compose for the whole system
 - **Decision:** one `Dockerfile` (python:3.11-slim) used by both `api` and
@@ -229,3 +230,62 @@ Format: decision → alternatives considered → why. Newest at the bottom.
   (gemini 29 episodes / 52 mentions, ollama 52 / 101, 165 chunks); from the
   laptop: `/sponsors/top`, `/shows/.../sponsors`, `/ask` "I don't know", and
   `/ask` answered by Ollama running on the host.
+
+## 13. No hidden SDK retries; Gemini timeout 120 s
+- **Decision:** every LLM client is built with `max_retries=0` (`llm.py`),
+  Gemini timeout 60 → 120 s. Retrying happens once, in the caller: re-run with
+  `--skip-existing` (CLI), Celery backoff (worker, #10), the HTTP client after a
+  502 (API).
+- **Alternatives:** keep the SDK's default 2 retries (hidden cost); fewer SDK
+  retries (still hidden); paid tier (not needed for 52 episodes).
+- **Seen 2026-12-29:** free-tier Gemini allows **20 requests per day per model**
+  (429 `GenerateRequestsPerDayPerProjectPerModel-FreeTier`; resets at midnight
+  Pacific = 13:30 IST). Run right after the reset: only 5 of 20 episodes
+  succeeded. Timeouts took 181 s = 3 × 60 s: the SDK silently tried each failed
+  call 3 times, and every try counted against the 20. About 8 episodes used
+  the whole day.
+- **Why:**
+  - Every SDK retry is a real, billed (or counted) request. The "one retry
+    layer" rule from #10 was applied only in the worker; the CLI still had
+    the SDK's hidden retries.
+  - Timeout below real latency wastes requests: some successful answers took
+    65 s, so a 60 s cut-off threw them away and asked again.
+- **Status (2026-12-29):** 37 / 52 done. The remaining 15 = 15 requests, under
+  the daily 20 now that nothing is retried silently.
+
+## 14. `extractions` table: "not processed" ≠ "no sponsors"
+- **Decision:** `extractions(episode_id, provider, loaded_at)`, primary key
+  `(episode_id, provider)`: one row per episode per model whose answer is
+  saved, **even an answer with 0 sponsors**. `load_one` writes it in the same
+  transaction as the mentions. `db.py load` also registers episodes that have
+  no output yet.
+- **Problem seen:** with Gemini at 37 / 52, `/ask` cited the Ron Johnson
+  episode (4 real sponsors, not processed by Gemini yet) with `sponsors: []`:
+  a false "no sponsors" claim. In `mentions`, 33 episodes had no Gemini rows:
+  18 really had no sponsors, 15 were never processed. No way to tell them apart.
+- **Alternatives:** a status column per model on `episodes` (one new column per
+  provider); a fake "no sponsor" brand row in `mentions` (pollutes every count);
+  checking `outputs/` files (the API would read the filesystem; DB and files
+  can disagree); an append-only history of runs (every re-load adds rows, so
+  loads stop being idempotent, and history isn't needed for "processed or not").
+- **Why:**
+  - Three states per episode: a sponsor list; `[]` = processed, none found;
+    `null` = not processed yet. Per show: `episodes` + `processed` counts,
+    because partial coverage is normal while a batch is still running.
+  - Same transaction as the mentions: the "processed" mark can never be saved
+    without them (a crash in between would otherwise claim "0 sponsors").
+  - Every episode is registered, processed or not: you can only count what's
+    missing if you have the full list (the denominator).
+  - `LEFT JOIN mentions ... ON ... AND m.provider = x.provider`: the provider
+    check must sit in `ON`. In `WHERE` it drops the NULL rows of processed
+    episodes with no sponsors, and the LEFT JOIN becomes an inner join. Checked
+    by breaking the query on purpose: the integration test failed
+    (`{'show__ep2': None} != {'show__ep2': []}`).
+  - Existing data: re-run `db.py load` per provider. Loads are idempotent, so
+    the backfill is just a normal load.
+- **API change:** `/shows/{slug}/sponsors` returns `{episodes, processed,
+  sponsors}` instead of a bare list; `/ask` citations have `sponsors: null`
+  when the episode isn't processed.
+- **Known limitation:** a failed extraction also counts as "not processed"
+  (same as never tried). The error itself is in the CLI output or the Celery
+  result, not in the DB.

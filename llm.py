@@ -48,13 +48,21 @@ def get_client(provider: str, model: str | None = None) -> tuple[OpenAI, str]:
     """Return (client, model) for a provider name. `model` overrides the default.
 
     SDK defaults are a 600s timeout with retries -- a 503 from an overloaded
-    model then looks like a silent hang. Fail fast instead. Local Ollama on CPU
-    can be slow on long inputs, so it gets more time.
+    model then looks like a silent hang. Use a bounded timeout instead. Local
+    Ollama on CPU can be slow on long inputs, so it gets more time.
+
+    max_retries=0: every SDK retry is a real request, and the Gemini free tier
+    allows only 20 requests/day. On 2026-12-29 hidden retries (3 tries per
+    timeout/503) burned the whole day's quota on ~8 episodes. Retrying is the
+    caller's job, done ONCE: `--skip-existing` re-runs for the CLI, Celery
+    backoff for the worker, the HTTP client for the API (DECISIONS.md #10, #13).
     """
     cfg = PROVIDERS[provider]
     key = os.environ[cfg["key_env"]] if cfg["key_env"] else "ollama"
-    timeout = 300 if provider == "ollama" else 60
-    client = OpenAI(base_url=cfg["base_url"], api_key=key, timeout=timeout, max_retries=2)
+    # Gemini answers took up to 65 s on 2026-12-29; a 60 s cut-off turned slow
+    # successes into wasted requests.
+    timeout = 300 if provider == "ollama" else 120
+    client = OpenAI(base_url=cfg["base_url"], api_key=key, timeout=timeout, max_retries=0)
     return client, model or cfg["model"]
 
 

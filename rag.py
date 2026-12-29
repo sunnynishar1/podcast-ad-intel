@@ -54,23 +54,33 @@ def check_citations(answer: str, n_sources: int) -> tuple[list[int], list[int]]:
     return valid, invalid
 
 
-def sponsors_for(stems: list[str], provider: str = "gemini") -> dict[str, list[str]]:
-    """Hybrid step: exact sponsor facts come from SQL, not from the LLM."""
+def sponsors_for(stems: list[str], provider: str = "gemini") -> dict[str, list[str] | None]:
+    """Hybrid step: exact sponsor facts come from SQL, not from the LLM.
+    Per episode: its sponsors ([] = processed, none found), or None = this
+    model hasn't processed it yet (unknown, NOT "no sponsors")."""
     if not stems:
         return {}
     with connect() as conn:
+        # FROM extractions = only episodes this model processed. LEFT JOIN keeps
+        # a processed episode that has no mentions (its name comes back NULL).
+        # The provider match is in ON, not WHERE: in WHERE it would drop those
+        # NULL rows and quietly turn the LEFT JOIN into an inner join.
         rows = conn.execute(
             """SELECT e.stem, b.name
-               FROM mentions m
-               JOIN episodes e ON e.id = m.episode_id
-               JOIN brands b   ON b.id = m.brand_id
-               WHERE e.stem = ANY(%s) AND m.provider = %s
+               FROM extractions x
+               JOIN episodes e      ON e.id = x.episode_id
+               LEFT JOIN mentions m ON m.episode_id = x.episode_id AND m.provider = x.provider
+               LEFT JOIN brands b   ON b.id = m.brand_id
+               WHERE e.stem = ANY(%s) AND x.provider = %s
                ORDER BY e.stem, b.name""",
             (stems, provider),
         ).fetchall()
-    out: dict[str, list[str]] = {s: [] for s in stems}
+    out: dict[str, list[str] | None] = {s: None for s in stems}  # start: not processed
     for stem, name in rows:
-        out[stem].append(name)
+        if out[stem] is None:
+            out[stem] = []             # a row came back = processed
+        if name is not None:           # NULL name = processed, no sponsors
+            out[stem].append(name)
     return out
 
 
@@ -100,7 +110,7 @@ def answer(question: str, provider: str = "ollama", k: int = 5,
     sponsors = sponsors_for(stems)
     citations = [
         {"id": f"S{n}", "stem": h["stem"], "title": h["title"], "chunk": h["chunk"],
-         "score": h["score"], "sponsors": sponsors.get(h["stem"], [])}
+         "score": h["score"], "sponsors": sponsors.get(h["stem"])}  # None = unknown, not []
         for n, h in zip(valid, cited_hits)
     ]
     return {"answer": text, "citations": citations, "invalid_citations": invalid,
@@ -119,7 +129,8 @@ def main() -> None:
     print(f"grounded={r['grounded']}  best_score={r['best_score']}  "
           f"invalid_citations={r['invalid_citations']}")
     for c in r["citations"]:
-        print(f"  {c['id']} {c['stem']} (chunk {c['chunk']}, {c['score']})  sponsors={c['sponsors']}")
+        sponsors = "not processed yet" if c["sponsors"] is None else c["sponsors"]
+        print(f"  {c['id']} {c['stem']} (chunk {c['chunk']}, {c['score']})  sponsors={sponsors}")
 
 
 if __name__ == "__main__":

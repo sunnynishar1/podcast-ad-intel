@@ -40,6 +40,12 @@ class SponsorCount(BaseModel):
     episodes: int
 
 
+class ShowSponsors(BaseModel):
+    episodes: int                  # this show's episodes in the DB
+    processed: int                 # of those, how many this model has processed
+    sponsors: list[SponsorCount]   # found in the processed episodes
+
+
 class ExtractRequest(BaseModel):
     text: str = Field(min_length=20, max_length=50_000)  # reject empty / huge input
     # Default is local Ollama: users may send private text, and free-tier
@@ -118,17 +124,28 @@ def top_sponsors(
     ).fetchall()
 
 
-@app.get("/shows/{slug}/sponsors", response_model=list[SponsorCount])
+@app.get("/shows/{slug}/sponsors", response_model=ShowSponsors)
 def show_sponsors(
     slug: str,
     provider: Provider = "gemini",
     conn: psycopg.Connection = Depends(get_db),
 ):
-    """Sponsors of one show. Unknown show -> 404; known show, no sponsors -> []."""
+    """Sponsors of one show. Unknown show -> 404. `processed` says how much of
+    the show this model has covered: sponsors [] with processed == episodes means
+    "no sponsors"; processed == 0 means "not processed yet" (unknown, not zero)."""
     show = conn.execute("SELECT id FROM shows WHERE slug = %s", (slug,)).fetchone()
     if show is None:
         raise HTTPException(status_code=404, detail=f"unknown show: {slug}")
-    return conn.execute(
+    # count(*) counts every episode row. count(x.episode_id) skips NULLs, and the
+    # LEFT JOIN leaves NULL exactly where this model has no extractions row.
+    coverage = conn.execute(
+        """SELECT count(*) AS episodes, count(x.episode_id) AS processed
+           FROM episodes e
+           LEFT JOIN extractions x ON x.episode_id = e.id AND x.provider = %s
+           WHERE e.show_id = %s""",
+        (provider, show["id"]),
+    ).fetchone()
+    sponsors = conn.execute(
         """SELECT b.name, count(*) AS episodes
            FROM mentions m
            JOIN episodes e ON e.id = m.episode_id
@@ -138,6 +155,8 @@ def show_sponsors(
            ORDER BY episodes DESC, b.name""",
         (show["id"], provider),
     ).fetchall()
+    return ShowSponsors(episodes=coverage["episodes"], processed=coverage["processed"],
+                        sponsors=sponsors)
 
 
 @app.post("/extract", response_model=ExtractResponse)
@@ -205,7 +224,8 @@ class Citation(BaseModel):
     title: str
     chunk: int
     score: float
-    sponsors: list[str]                    # from Postgres (exact), not from the LLM
+    sponsors: list[str] | None             # from Postgres (exact), not from the LLM;
+                                           # None = episode not processed yet (unknown, not [])
 
 
 class AskResponse(BaseModel):

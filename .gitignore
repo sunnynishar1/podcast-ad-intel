@@ -5,3 +5,7 @@ __pycache__/
 data/private/
 outputs/
 data/raw/
+
+# Local notes: kept on the laptop, never in the repo
+CLAUDE.md
+notes.md

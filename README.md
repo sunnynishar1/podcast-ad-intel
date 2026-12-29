@@ -17,7 +17,7 @@ flowchart LR
     RSS[RSS show notes] --> X[extract.py<br/>LLM + JSON schema]
     X --> G[grounding.py<br/>quote must be in text]
     G --> E[eval.py<br/>P / R / F1 vs gold set]
-    G --> PG[(Postgres<br/>shows · episodes · brands · mentions)]
+    G --> PG[(Postgres<br/>shows · episodes · brands<br/>mentions · extractions)]
     API[FastAPI] -->|POST /jobs| Q[(Redis queue)] --> W[Celery worker<br/>retry + backoff] --> G
     API -->|GET /sponsors, /shows| PG
     TXT[episode text] --> V[vectorstore.py<br/>chunk + embed] --> QD[(Qdrant)]
@@ -50,7 +50,7 @@ below the "I don't know" cutoff. Optimistic: the corpus is small (165 chunks).
 | Extraction | `extract.py`, `schemas.py`, `llm.py` | Structured outputs + Pydantic; one OpenAI-compatible client for Gemini / Ollama / Groq |
 | Fact-check | `grounding.py` | Fuzzy match (rapidfuzz) of the evidence quote against the text; drops invented sponsors |
 | Evaluation | `eval.py`, `data/gold/` | Hand-labeled gold set with written labeling rules; P / R / F1 before and after grounding |
-| Storage | `db.py`, `brands.py` | Normalized schema; brand entity resolution; idempotent UPSERT + delete-then-insert in one transaction |
+| Storage | `db.py`, `brands.py` | Normalized schema; brand entity resolution; idempotent UPSERT + delete-then-insert in one transaction; `extractions` table so "not processed yet" never reads as "no sponsors" |
 | API | `api.py` | FastAPI, validation at the door (422), dependency injection for DB and LLM (testable with fakes) |
 | Batch jobs | `tasks.py` | Celery + Redis; retry transient errors with exponential backoff + jitter, fail fast on permanent ones; `acks_late` + idempotent tasks |
 | RAG | `vectorstore.py`, `rag.py`, `eval_rag.py` | Local embeddings (fastembed) + Qdrant; two "I don't know" guards; citation check; sponsors from SQL, not the LLM |
@@ -88,18 +88,18 @@ then `python extract.py --provider ollama --data data/gold`, `python eval.py --p
 | Method | Path | Returns |
 |---|---|---|
 | GET | `/sponsors/top?provider=&limit=` | Brands sponsoring the most episodes |
-| GET | `/shows/{slug}/sponsors` | One show's sponsors (404 if the show is unknown, `[]` if it has none) |
+| GET | `/shows/{slug}/sponsors` | `{episodes, processed, sponsors}`: one show's sponsors and how many of its episodes the model has processed (404 if the show is unknown; `processed: 0` = not processed yet, not "no sponsors") |
 | POST | `/extract` | Grounded sponsors for posted text (defaults to local Ollama: private text never leaves the machine) |
 | POST | `/jobs` → GET `/jobs/{id}` | Queue a batch extraction (202), then poll progress |
-| POST | `/ask` | Answer with `[S#]` citations, citation check, and sponsors of cited episodes |
+| POST | `/ask` | Answer with `[S#]` citations, citation check, and sponsors of cited episodes (`null` = episode not processed yet) |
 
 ## Known limitations
 
 - **Show notes only:** RAG can only find what the text says. A sponsor that
   appears only as a link (`hoxhunt.com/securitynow`) can't be found by topic.
   Full transcripts or hybrid keyword search would fix this.
-- **"No sponsors" vs "not processed yet"** look the same in `mentions`. Planned:
-  an `extraction_runs(episode_id, provider, ran_at)` table.
+- A **failed** extraction counts as "not processed", same as one never tried;
+  the error itself is in the CLI output or the Celery result, not in the DB.
 - Brand matching treats a name contained in another (`Shop` / `Shopify`) as one brand.
 - One DB connection per request; production would use a pool (`psycopg_pool`).
 
