@@ -1,0 +1,11 @@
+{
+  "file": "software-engineering-daily__iroh-and-rethinking-the-networking-stack.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 497,
+    "output_tokens": 5,
+    "latency_s": 2.76,
+    "dropped": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "file": "freakonomics-radio__698-is-happiness-the-wrong-goal.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 551,
+    "output_tokens": 5,
+    "latency_s": 13.59,
+    "dropped": []
+  }
+}

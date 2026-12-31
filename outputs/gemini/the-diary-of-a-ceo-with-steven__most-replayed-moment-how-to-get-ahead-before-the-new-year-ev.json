@@ -1,0 +1,28 @@
+{
+  "file": "the-diary-of-a-ceo-with-steven__most-replayed-moment-how-to-get-ahead-before-the-new-year-ev.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Get 50% off your first month at [https://x.ai/doac] https://x.ai/doac",
+      "name": "x.ai",
+      "promo_code": null,
+      "url": "https://x.ai/doac",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Get 50% off your first month at [https://x.ai/doac] https://x.ai/doac",
+      "name": "x.ai",
+      "promo_code": null,
+      "url": "https://x.ai/doac",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 455,
+    "output_tokens": 100,
+    "latency_s": 1.06,
+    "dropped": []
+  }
+}

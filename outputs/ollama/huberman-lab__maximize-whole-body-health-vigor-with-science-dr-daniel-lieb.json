@@ -1,0 +1,37 @@
+{
+  "file": "huberman-lab__maximize-whole-body-health-vigor-with-science-dr-daniel-lieb.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1124,
+    "output_tokens": 231,
+    "latency_s": 63.81,
+    "dropped": [
+      {
+        "name": "Joovv",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      },
+      {
+        "name": "Lingo",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      },
+      {
+        "name": "Our Place",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      },
+      {
+        "name": "AG1",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      },
+      {
+        "name": "Function",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      }
+    ]
+  }
+}

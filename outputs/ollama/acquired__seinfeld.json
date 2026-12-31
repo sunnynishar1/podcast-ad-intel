@@ -1,0 +1,32 @@
+{
+  "file": "acquired__seinfeld.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1498,
+    "output_tokens": 167,
+    "latency_s": 59.22,
+    "dropped": [
+      {
+        "name": "Sierra",
+        "quote": "[https://link.acquired.fm/sierra] Sierra",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "Anthropic",
+        "quote": "[https://link.acquired.fm/claude] Anthropic",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "Sentry",
+        "quote": "[https://link.acquired.fm/sentry] Sentry",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "WorkOS",
+        "quote": "[https://link.acquired.fm/auth-md] WorkOS",
+        "reason": "quote too short (2 words)"
+      }
+    ]
+  }
+}

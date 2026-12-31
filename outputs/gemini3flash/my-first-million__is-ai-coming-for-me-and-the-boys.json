@@ -1,0 +1,84 @@
+{
+  "file": "my-first-million__is-ai-coming-for-me-and-the-boys.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Brought to you by HubSpot Media",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/hwgv",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Visit https://www.somewhere.com/mfm to hire worldwide talent like Shaan and get $500 off",
+      "name": "Somewhere",
+      "promo_code": null,
+      "url": "https://www.somewhere.com/mfm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Mercury - Shaan uses Mercury across all of his companies. you can too: http://mercury.com/",
+      "name": "Mercury",
+      "promo_code": null,
+      "url": "http://mercury.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "I run all my newsletters on Beehiiv and you should too",
+      "name": "Beehiiv",
+      "promo_code": null,
+      "url": "beehiiv.com/mfm-challenge",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "The best Replit ad we\u2019ve ever seen",
+      "name": "Replit",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Brought to you by HubSpot Media",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/hwgv",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Visit https://www.somewhere.com/mfm to hire worldwide talent like Shaan and get $500 off",
+      "name": "Somewhere",
+      "promo_code": null,
+      "url": "https://www.somewhere.com/mfm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Mercury - Shaan uses Mercury across all of his companies. you can too: http://mercury.com/",
+      "name": "Mercury",
+      "promo_code": null,
+      "url": "http://mercury.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "I run all my newsletters on Beehiiv and you should too",
+      "name": "Beehiiv",
+      "promo_code": null,
+      "url": "beehiiv.com/mfm-challenge",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "The best Replit ad we\u2019ve ever seen",
+      "name": "Replit",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 849,
+    "output_tokens": 377,
+    "latency_s": 193.29,
+    "dropped": []
+  }
+}

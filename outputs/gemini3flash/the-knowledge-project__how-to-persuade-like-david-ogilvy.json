@@ -1,0 +1,28 @@
+{
+  "file": "the-knowledge-project__how-to-persuade-like-david-ogilvy.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "See how Stripe can power what\u2019s next for your business at stripe.com",
+      "name": "Stripe",
+      "promo_code": null,
+      "url": "https://stripe.com/",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "See how Stripe can power what\u2019s next for your business at stripe.com",
+      "name": "Stripe",
+      "promo_code": null,
+      "url": "https://stripe.com/",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 940,
+    "output_tokens": 52,
+    "latency_s": 3.8,
+    "dropped": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "file": "global-news-podcast__g20-summit-overshadowed-by-putin-video-call.txt",
+  "sponsors": [],
+  "raw_sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 463,
+    "output_tokens": 6,
+    "latency_s": 2.79,
+    "dropped": []
+  }
+}

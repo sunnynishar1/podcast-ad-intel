@@ -1,0 +1,11 @@
+{
+  "file": "freakonomics-radio__699-is-a-chatbot-as-good-as-a-therapist.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 848,
+    "output_tokens": 5,
+    "latency_s": 7.11,
+    "dropped": []
+  }
+}

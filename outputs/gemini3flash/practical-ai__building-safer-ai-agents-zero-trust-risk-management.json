@@ -1,0 +1,56 @@
+{
+  "file": "practical-ai__building-safer-ai-agents-zero-trust-risk-management.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Framer: Learn how you can get more out of your site from a Framer specialist",
+      "name": "Framer",
+      "promo_code": null,
+      "url": "https://framer.com/practicalai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "SerpAPI: Start free with 250 searches a month, and as a Practical AI listener",
+      "name": "SerpAPI",
+      "promo_code": null,
+      "url": "https://serpapi.com/practicalai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Perplexity: Head to https://pplx.ai/practical to try Computer today.",
+      "name": "Perplexity",
+      "promo_code": null,
+      "url": "https://pplx.ai/practical",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Framer: Learn how you can get more out of your site from a Framer specialist",
+      "name": "Framer",
+      "promo_code": null,
+      "url": "https://framer.com/practicalai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "SerpAPI: Start free with 250 searches a month, and as a Practical AI listener",
+      "name": "SerpAPI",
+      "promo_code": null,
+      "url": "https://serpapi.com/practicalai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Perplexity: Head to https://pplx.ai/practical to try Computer today.",
+      "name": "Perplexity",
+      "promo_code": null,
+      "url": "https://pplx.ai/practical",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 669,
+    "output_tokens": 247,
+    "latency_s": 7.21,
+    "dropped": []
+  }
+}

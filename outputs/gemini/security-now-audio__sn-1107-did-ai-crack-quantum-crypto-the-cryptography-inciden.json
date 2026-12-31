@@ -1,0 +1,70 @@
+{
+  "file": "security-now-audio__sn-1107-did-ai-crack-quantum-crypto-the-cryptography-inciden.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "bitwarden.com/twit",
+      "name": "Bitwarden",
+      "promo_code": null,
+      "url": "http://bitwarden.com/twit",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "hoxhunt.com/securitynow",
+      "name": "Hoxhunt",
+      "promo_code": null,
+      "url": "http://hoxhunt.com/securitynow",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "threatlocker.com/twit",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "http://threatlocker.com/twit",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "originhq.com/securitynow",
+      "name": "Origin",
+      "promo_code": null,
+      "url": "http://originhq.com/securitynow",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "bitwarden.com/twit",
+      "name": "Bitwarden",
+      "promo_code": null,
+      "url": "http://bitwarden.com/twit",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "hoxhunt.com/securitynow",
+      "name": "Hoxhunt",
+      "promo_code": null,
+      "url": "http://hoxhunt.com/securitynow",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "threatlocker.com/twit",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "http://threatlocker.com/twit",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "originhq.com/securitynow",
+      "name": "Origin",
+      "promo_code": null,
+      "url": "http://originhq.com/securitynow",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 755,
+    "output_tokens": 285,
+    "latency_s": 1.34,
+    "dropped": []
+  }
+}

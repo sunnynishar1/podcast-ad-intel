@@ -3,7 +3,12 @@
 __pycache__/
 *.pyc
 data/private/
-outputs/
+# Saved model answers: only the three gold-set runs are committed, so the eval
+# and `db.py load` work on a fresh clone without new API calls.
+outputs/*
+!outputs/gemini/
+!outputs/gemini3flash/
+!outputs/ollama/
 data/raw/
 
 # Local notes: kept on the laptop, never in the repo

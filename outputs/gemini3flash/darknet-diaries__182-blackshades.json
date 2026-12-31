@@ -1,0 +1,33 @@
+{
+  "file": "darknet-diaries__182-blackshades.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Support for this show comes from [https://drata.com/darknetdiaries] Drata.",
+      "name": "Drata",
+      "promo_code": null,
+      "url": "https://drata.com/darknetdiaries",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from [https://ramp.com/darknet] Ramp.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/darknet",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from [https://threatlocker.com/Darknet] ThreatLocker.",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "https://threatlocker.com/Darknet",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 487,
+    "output_tokens": 170,
+    "latency_s": 3.86,
+    "dropped": []
+  }
+}

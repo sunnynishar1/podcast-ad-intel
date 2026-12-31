@@ -1,0 +1,32 @@
+{
+  "file": "security-now-audio__sn-1107-did-ai-crack-quantum-crypto-the-cryptography-inciden.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 684,
+    "output_tokens": 167,
+    "latency_s": 42.15,
+    "dropped": [
+      {
+        "name": "bitwarden.com/twit",
+        "quote": "[http://bitwarden.com/twit]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "hoxhunt.com/securitynow",
+        "quote": "[http://hoxhunt.com/securitynow]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "threatlocker.com/twit",
+        "quote": "[http://threatlocker.com/twit]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "originhq.com/securitynow",
+        "quote": "[http://originhq.com/securitynow]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

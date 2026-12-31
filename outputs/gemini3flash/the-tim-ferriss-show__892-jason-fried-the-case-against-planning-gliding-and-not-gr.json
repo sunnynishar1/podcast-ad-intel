@@ -1,0 +1,70 @@
+{
+  "file": "the-tim-ferriss-show__892-jason-fried-the-case-against-planning-gliding-and-not-gr.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Helix Sleep premium mattresses: HelixSleep.com/Tim",
+      "name": "Helix Sleep",
+      "promo_code": null,
+      "url": "https://helixsleep.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fin powerful AI Agent for all your customer service: Fin.Ai/Tim",
+      "name": "Fin",
+      "promo_code": null,
+      "url": "https://fin.ai/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Gusto simple and easy payroll, HR, and benefits platform used by 500,000+ businesses: Gusto.com/Tim",
+      "name": "Gusto",
+      "promo_code": null,
+      "url": "https://gusto.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "AG1 all-in-one nutritional supplement: DrinkAG1.com/Tim",
+      "name": "AG1",
+      "promo_code": null,
+      "url": "https://drinkag1.com/tim",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Helix Sleep premium mattresses: HelixSleep.com/Tim",
+      "name": "Helix Sleep",
+      "promo_code": null,
+      "url": "https://helixsleep.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fin powerful AI Agent for all your customer service: Fin.Ai/Tim",
+      "name": "Fin",
+      "promo_code": null,
+      "url": "https://fin.ai/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Gusto simple and easy payroll, HR, and benefits platform used by 500,000+ businesses: Gusto.com/Tim",
+      "name": "Gusto",
+      "promo_code": null,
+      "url": "https://gusto.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "AG1 all-in-one nutritional supplement: DrinkAG1.com/Tim",
+      "name": "AG1",
+      "promo_code": null,
+      "url": "https://drinkag1.com/tim",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1779,
+    "output_tokens": 318,
+    "latency_s": 6.44,
+    "dropped": []
+  }
+}

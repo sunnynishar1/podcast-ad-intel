@@ -1,0 +1,56 @@
+{
+  "file": "twenty-thousand-hertz__looney-tunes-legend-the-many-voices-of-eric-bauza.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Shop incredible speakers and soundbars from Sonos at [https://sonos.com/] sonos.com.",
+      "name": "Sonos",
+      "promo_code": null,
+      "url": "https://sonos.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "To unlock an exclusive offer on Glean's enterprise AI, visit [https://glean.com/20k] glean.com/20k.",
+      "name": "Glean",
+      "promo_code": null,
+      "url": "https://glean.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Save up to 30% on Blueland cleaning essentials at [https://blueland.com/20k] blueland.com/20k.",
+      "name": "Blueland",
+      "promo_code": null,
+      "url": "https://blueland.com/20k",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Shop incredible speakers and soundbars from Sonos at [https://sonos.com/] sonos.com.",
+      "name": "Sonos",
+      "promo_code": null,
+      "url": "https://sonos.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "To unlock an exclusive offer on Glean's enterprise AI, visit [https://glean.com/20k] glean.com/20k.",
+      "name": "Glean",
+      "promo_code": null,
+      "url": "https://glean.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Save up to 30% on Blueland cleaning essentials at [https://blueland.com/20k] blueland.com/20k.",
+      "name": "Blueland",
+      "promo_code": null,
+      "url": "https://blueland.com/20k",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 635,
+    "output_tokens": 282,
+    "latency_s": 7.21,
+    "dropped": []
+  }
+}

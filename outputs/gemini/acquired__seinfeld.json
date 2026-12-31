@@ -1,0 +1,70 @@
+{
+  "file": "acquired__seinfeld.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "https://link.acquired.fm/sierra Sierra",
+      "name": "Sierra",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sierra",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "https://link.acquired.fm/claude Anthropic",
+      "name": "Anthropic",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/claude",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "https://link.acquired.fm/sentry Sentry",
+      "name": "Sentry",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sentry",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "https://link.acquired.fm/auth-md WorkOS",
+      "name": "WorkOS",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/auth-md",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "https://link.acquired.fm/sierra Sierra",
+      "name": "Sierra",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sierra",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "https://link.acquired.fm/claude Anthropic",
+      "name": "Anthropic",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/claude",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "https://link.acquired.fm/sentry Sentry",
+      "name": "Sentry",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sentry",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "https://link.acquired.fm/auth-md WorkOS",
+      "name": "WorkOS",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/auth-md",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1549,
+    "output_tokens": 301,
+    "latency_s": 1.4,
+    "dropped": []
+  }
+}

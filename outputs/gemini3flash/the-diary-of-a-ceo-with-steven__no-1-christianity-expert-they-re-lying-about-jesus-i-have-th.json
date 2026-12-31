@@ -1,0 +1,70 @@
+{
+  "file": "the-diary-of-a-ceo-with-steven__no-1-christianity-expert-they-re-lying-about-jesus-i-have-th.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Shopify - [https://shopify.com/bartlett] https://shopify.com/bartlett",
+      "name": "Shopify",
+      "promo_code": null,
+      "url": "https://shopify.com/bartlett",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "LinkedIn Marketing - [https://www.linkedin.com/DIARY] https://www.linkedin.com/DIARY",
+      "name": "LinkedIn Marketing",
+      "promo_code": null,
+      "url": "https://www.linkedin.com/DIARY",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Progressive Insurance - [https://progressive.com/purpose] https://progressive.com/purpose",
+      "name": "Progressive Insurance",
+      "promo_code": null,
+      "url": "https://progressive.com/purpose",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Wayfair - Visit [http://Wayfair.com] http://Wayfair.com to start your home refresh",
+      "name": "Wayfair",
+      "promo_code": null,
+      "url": "http://Wayfair.com",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Shopify - [https://shopify.com/bartlett] https://shopify.com/bartlett",
+      "name": "Shopify",
+      "promo_code": null,
+      "url": "https://shopify.com/bartlett",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "LinkedIn Marketing - [https://www.linkedin.com/DIARY] https://www.linkedin.com/DIARY",
+      "name": "LinkedIn Marketing",
+      "promo_code": null,
+      "url": "https://www.linkedin.com/DIARY",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Progressive Insurance - [https://progressive.com/purpose] https://progressive.com/purpose",
+      "name": "Progressive Insurance",
+      "promo_code": null,
+      "url": "https://progressive.com/purpose",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Wayfair - Visit [http://Wayfair.com] http://Wayfair.com to start your home refresh",
+      "name": "Wayfair",
+      "promo_code": null,
+      "url": "http://Wayfair.com",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1660,
+    "output_tokens": 226,
+    "latency_s": 8.85,
+    "dropped": []
+  }
+}

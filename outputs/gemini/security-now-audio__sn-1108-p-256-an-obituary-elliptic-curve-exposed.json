@@ -1,0 +1,70 @@
+{
+  "file": "security-now-audio__sn-1108-p-256-an-obituary-elliptic-curve-exposed.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "hoxhunt.com/securitynow",
+      "name": "Hoxhunt",
+      "promo_code": null,
+      "url": "http://hoxhunt.com/securitynow",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "guardsquare.com",
+      "name": "Guardsquare",
+      "promo_code": null,
+      "url": "http://guardsquare.com",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "trustedtech.team/twit",
+      "name": "Trusted Tech Team",
+      "promo_code": null,
+      "url": "http://trustedtech.team/twit",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "threatlocker.com/twit",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "http://threatlocker.com/twit",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "hoxhunt.com/securitynow",
+      "name": "Hoxhunt",
+      "promo_code": null,
+      "url": "http://hoxhunt.com/securitynow",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "guardsquare.com",
+      "name": "Guardsquare",
+      "promo_code": null,
+      "url": "http://guardsquare.com",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "trustedtech.team/twit",
+      "name": "Trusted Tech Team",
+      "promo_code": null,
+      "url": "http://trustedtech.team/twit",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "threatlocker.com/twit",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "http://threatlocker.com/twit",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 592,
+    "output_tokens": 277,
+    "latency_s": 1.29,
+    "dropped": []
+  }
+}

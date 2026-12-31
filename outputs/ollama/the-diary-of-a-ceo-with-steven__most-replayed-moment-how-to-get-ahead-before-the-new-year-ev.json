@@ -1,0 +1,17 @@
+{
+  "file": "the-diary-of-a-ceo-with-steven__most-replayed-moment-how-to-get-ahead-before-the-new-year-ev.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 436,
+    "output_tokens": 45,
+    "latency_s": 25.3,
+    "dropped": [
+      {
+        "name": "x.ai",
+        "quote": "[https://x.ai/doac]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

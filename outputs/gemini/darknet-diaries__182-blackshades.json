@@ -1,0 +1,50 @@
+{
+  "file": "darknet-diaries__182-blackshades.txt",
+  "sponsors": [],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Support for this show comes from drata.com/darknetdiaries Drata.",
+      "name": "Drata",
+      "promo_code": null,
+      "url": "https://drata.com/darknetdiaries",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from ramp.com/darknet Ramp.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/darknet",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from threatlocker.com/Darknet ThreatLocker.",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "https://threatlocker.com/Darknet",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 487,
+    "output_tokens": 238,
+    "latency_s": 16.71,
+    "dropped": [
+      {
+        "name": "Drata",
+        "quote": "Support for this show comes from drata.com/darknetdiaries Drata.",
+        "reason": "quote not in text (score 88)"
+      },
+      {
+        "name": "Ramp",
+        "quote": "Support for this show comes from ramp.com/darknet Ramp.",
+        "reason": "quote not in text (score 85)"
+      },
+      {
+        "name": "ThreatLocker",
+        "quote": "Support for this show comes from threatlocker.com/Darknet ThreatLocker.",
+        "reason": "quote not in text (score 89)"
+      }
+    ]
+  }
+}

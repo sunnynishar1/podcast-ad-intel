@@ -1,0 +1,22 @@
+{
+  "file": "lenny-s-podcast-product-career__inside-tech-s-fastest-growing-role-why-everyone-is-hiring-fo.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1275,
+    "output_tokens": 96,
+    "latency_s": 50.14,
+    "dropped": [
+      {
+        "name": "WorkOS",
+        "quote": "[https://workos.com/lenny]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "DX",
+        "quote": "[https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

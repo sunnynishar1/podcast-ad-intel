@@ -1,0 +1,27 @@
+{
+  "file": "talk-python-to-me__572-stario-real-time-hypermedia-apps-in-python.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1377,
+    "output_tokens": 123,
+    "latency_s": 62.95,
+    "dropped": [
+      {
+        "name": "Encore",
+        "quote": "[https://talkpython.fm/encore]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Talk Python Courses",
+        "quote": "[https://talkpython.fm/training]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Surfshark VPN",
+        "quote": "[https://talkpython.fm/surfshark]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

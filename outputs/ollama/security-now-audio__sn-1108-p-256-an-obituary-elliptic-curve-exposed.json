@@ -1,0 +1,32 @@
+{
+  "file": "security-now-audio__sn-1108-p-256-an-obituary-elliptic-curve-exposed.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 549,
+    "output_tokens": 161,
+    "latency_s": 35.32,
+    "dropped": [
+      {
+        "name": "hoxhunt.com/securitynow",
+        "quote": "[http://hoxhunt.com/securitynow]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "guardsquare.com",
+        "quote": "[http://guardsquare.com]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "trustedtech.team/twit",
+        "quote": "[http://trustedtech.team/twit]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "threatlocker.com/twit",
+        "quote": "[http://threatlocker.com/twit]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

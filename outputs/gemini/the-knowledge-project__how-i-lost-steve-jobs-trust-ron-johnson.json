@@ -1,0 +1,70 @@
+{
+  "file": "the-knowledge-project__how-i-lost-steve-jobs-trust-ron-johnson.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "+Applovin: Launch your first AppLovin campaign and grow your business: https://applovin.com/shane",
+      "name": "Applovin",
+      "promo_code": null,
+      "url": "https://applovin.com/shane",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "+Matic: the robot vacuum that does it all\u2014grab yourself a year of free bags here: https://maticrobots.com/shaneparrish",
+      "name": "Matic",
+      "promo_code": null,
+      "url": "https://maticrobots.com/shaneparrish",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "+HeyGen is a message-first AI video platform that helps people and AI agents turn ideas into professional video in minutes. Try for free at https://www.heygen.com/tkp",
+      "name": "HeyGen",
+      "promo_code": null,
+      "url": "https://www.heygen.com/tkp",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "+LMNT: My go-to zero sugar electrolytes \u2014 get a free LMNT Sample Pack here: https://DrinkLMNT.com/TKP",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://DrinkLMNT.com/TKP",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "+Applovin: Launch your first AppLovin campaign and grow your business: https://applovin.com/shane",
+      "name": "Applovin",
+      "promo_code": null,
+      "url": "https://applovin.com/shane",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "+Matic: the robot vacuum that does it all\u2014grab yourself a year of free bags here: https://maticrobots.com/shaneparrish",
+      "name": "Matic",
+      "promo_code": null,
+      "url": "https://maticrobots.com/shaneparrish",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "+HeyGen is a message-first AI video platform that helps people and AI agents turn ideas into professional video in minutes. Try for free at https://www.heygen.com/tkp",
+      "name": "HeyGen",
+      "promo_code": null,
+      "url": "https://www.heygen.com/tkp",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "+LMNT: My go-to zero sugar electrolytes \u2014 get a free LMNT Sample Pack here: https://DrinkLMNT.com/TKP",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://DrinkLMNT.com/TKP",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1440,
+    "output_tokens": 380,
+    "latency_s": 2.07,
+    "dropped": []
+  }
+}

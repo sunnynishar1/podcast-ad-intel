@@ -1,0 +1,26 @@
+{
+  "file": "lenny-s-podcast-product-career__inside-tech-s-fastest-growing-role-why-everyone-is-hiring-fo.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "WorkOS\u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more",
+      "name": "WorkOS",
+      "promo_code": null,
+      "url": "https://workos.com/lenny",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "DX\u2014Engineering intelligence for the AI era",
+      "name": "DX",
+      "promo_code": null,
+      "url": "https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1380,
+    "output_tokens": 181,
+    "latency_s": 4.03,
+    "dropped": []
+  }
+}

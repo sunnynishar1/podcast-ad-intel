@@ -1,0 +1,45 @@
+{
+  "file": "lex-fridman-podcast__505-gta-6-crime-jewel-heists-prison-corrupt-cops-mafia-miami.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Higgsfield AI: AI-based video generation, filmmaking, and creative studio. Go to https://higgsfield.ai",
+      "name": "Higgsfield AI",
+      "promo_code": null,
+      "url": "https://higgsfield.ai",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1223,
+    "output_tokens": 484,
+    "latency_s": 7.97,
+    "dropped": [
+      {
+        "name": "Fin",
+        "quote": "Fin: AI agent for customer service. Go to https://fin.ai/lex",
+        "reason": "quote not in text (score 88)"
+      },
+      {
+        "name": "Shop",
+        "quote": "Shop: Turns any AI agent into your personal shopper. Go to https://shop.md/lex",
+        "reason": "quote not in text (score 90)"
+      },
+      {
+        "name": "GiveDirectly",
+        "quote": "GiveDirectly: Direct donations to people living in extreme poverty. Go to https://givedirectly.org/lex",
+        "reason": "quote not in text (score 85)"
+      },
+      {
+        "name": "LMNT",
+        "quote": "LMNT: Zero-sugar electrolyte drink mix. Go to https://drinkLMNT.com/lex",
+        "reason": "quote not in text (score 89)"
+      },
+      {
+        "name": "Perplexity",
+        "quote": "Perplexity: AI-powered answer engine. Go to https://perplexity.ai/",
+        "reason": "quote not in text (score 86)"
+      }
+    ]
+  }
+}

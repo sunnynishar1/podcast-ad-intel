@@ -1,0 +1,70 @@
+{
+  "file": "my-first-million__we-brought-a-business-idea-machine-on-the-podcast.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "My First Million is a HubSpot Original Podcast // Brought to you by HubSpot Media",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/fklm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Visit https://www.somewhere.com/mfm to hire worldwide talent like Shaan and get $500 off",
+      "name": "Somewhere.com",
+      "promo_code": null,
+      "url": "https://www.somewhere.com/mfm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Mercury - Shaan uses Mercury across all of his companies. you can too: http://mercury.com/",
+      "name": "Mercury",
+      "promo_code": null,
+      "url": "http://mercury.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "I run all my newsletters on Beehiiv and you should too",
+      "name": "Beehiiv",
+      "promo_code": null,
+      "url": "beehiiv.com/mfm-challenge",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "My First Million is a HubSpot Original Podcast // Brought to you by HubSpot Media",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/fklm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Visit https://www.somewhere.com/mfm to hire worldwide talent like Shaan and get $500 off",
+      "name": "Somewhere.com",
+      "promo_code": null,
+      "url": "https://www.somewhere.com/mfm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Mercury - Shaan uses Mercury across all of his companies. you can too: http://mercury.com/",
+      "name": "Mercury",
+      "promo_code": null,
+      "url": "http://mercury.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "I run all my newsletters on Beehiiv and you should too",
+      "name": "Beehiiv",
+      "promo_code": null,
+      "url": "beehiiv.com/mfm-challenge",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 839,
+    "output_tokens": 328,
+    "latency_s": 190.17,
+    "dropped": []
+  }
+}

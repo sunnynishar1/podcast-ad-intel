@@ -1,0 +1,12 @@
+{
+  "file": "hard-fork__the-chips-at-the-center-of-everything.txt",
+  "sponsors": [],
+  "raw_sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 715,
+    "output_tokens": 10,
+    "latency_s": 0.64,
+    "dropped": []
+  }
+}

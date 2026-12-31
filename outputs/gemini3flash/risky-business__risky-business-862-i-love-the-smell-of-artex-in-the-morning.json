@@ -1,0 +1,28 @@
+{
+  "file": "risky-business__risky-business-862-i-love-the-smell-of-artex-in-the-morning.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "This week\u2019s show is brought to you by PortSwigger.",
+      "name": "PortSwigger",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "This week\u2019s show is brought to you by PortSwigger.",
+      "name": "PortSwigger",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1795,
+    "output_tokens": 77,
+    "latency_s": 11.89,
+    "dropped": []
+  }
+}

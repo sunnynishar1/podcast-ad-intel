@@ -1,0 +1,35 @@
+{
+  "file": "acquired__lego.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Many thanks to our fantastic Fall '26 Season partners: [https://link.acquired.fm/sierra] Sierra",
+      "name": "Sierra",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sierra",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1408,
+    "output_tokens": 316,
+    "latency_s": 7.23,
+    "dropped": [
+      {
+        "name": "WorkOS",
+        "quote": "[https://link.acquired.fm/workos] WorkOS",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "Sentry",
+        "quote": "[https://link.acquired.fm/sentry] Sentry",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "Anthropic",
+        "quote": "[https://link.acquired.fm/claude] Anthropic",
+        "reason": "quote too short (2 words)"
+      }
+    ]
+  }
+}

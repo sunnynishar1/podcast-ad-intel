@@ -1,0 +1,84 @@
+{
+  "file": "my-first-million__is-ai-coming-for-me-and-the-boys.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "50+ AI App Ideas Making Millions: [https://clickhubspot.com/hwgv] https://clickhubspot.com/hwgv",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/hwgv",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "The best Replit ad we\u2019ve ever seen",
+      "name": "Replit",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "\u2022 Mercury - Shaan uses Mercury across all of his companies. you can too: [http://mercury.com/] http://mercury.com/",
+      "name": "Mercury",
+      "promo_code": null,
+      "url": "http://mercury.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "\u2022 I run all my newsletters on Beehiiv and you should too",
+      "name": "Beehiiv",
+      "promo_code": null,
+      "url": "beehiiv.com/mfm-challenge",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "My First Million is a HubSpot Original Podcast",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "50+ AI App Ideas Making Millions: [https://clickhubspot.com/hwgv] https://clickhubspot.com/hwgv",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/hwgv",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "The best Replit ad we\u2019ve ever seen",
+      "name": "Replit",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "\u2022 Mercury - Shaan uses Mercury across all of his companies. you can too: [http://mercury.com/] http://mercury.com/",
+      "name": "Mercury",
+      "promo_code": null,
+      "url": "http://mercury.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "\u2022 I run all my newsletters on Beehiiv and you should too",
+      "name": "Beehiiv",
+      "promo_code": null,
+      "url": "beehiiv.com/mfm-challenge",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "My First Million is a HubSpot Original Podcast",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 849,
+    "output_tokens": 383,
+    "latency_s": 1.19,
+    "dropped": []
+  }
+}

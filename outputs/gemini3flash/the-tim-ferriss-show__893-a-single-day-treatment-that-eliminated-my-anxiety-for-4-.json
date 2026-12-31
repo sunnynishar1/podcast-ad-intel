@@ -1,0 +1,70 @@
+{
+  "file": "the-tim-ferriss-show__893-a-single-day-treatment-that-eliminated-my-anxiety-for-4-.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Our Place\u2019s Titanium Always Pan\u00ae Pro using nonstick technology that\u2019s coating-free",
+      "name": "Our Place",
+      "promo_code": null,
+      "url": "https://fromourplace.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Shopify global commerce platform, providing tools to start, grow, market, and manage a retail business",
+      "name": "Shopify",
+      "promo_code": null,
+      "url": "https://shopify.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "AG1 all-in-one nutritional supplement: [https://drinkag1.com/tim] DrinkAG1.com/Tim",
+      "name": "AG1",
+      "promo_code": null,
+      "url": "https://drinkag1.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Wealthfront automated investing: [https://wealthfront.com/Tim] Wealthfront.com/Tim",
+      "name": "Wealthfront",
+      "promo_code": null,
+      "url": "https://wealthfront.com/Tim",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Our Place\u2019s Titanium Always Pan\u00ae Pro using nonstick technology that\u2019s coating-free",
+      "name": "Our Place",
+      "promo_code": null,
+      "url": "https://fromourplace.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Shopify global commerce platform, providing tools to start, grow, market, and manage a retail business",
+      "name": "Shopify",
+      "promo_code": null,
+      "url": "https://shopify.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "AG1 all-in-one nutritional supplement: [https://drinkag1.com/tim] DrinkAG1.com/Tim",
+      "name": "AG1",
+      "promo_code": null,
+      "url": "https://drinkag1.com/tim",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Wealthfront automated investing: [https://wealthfront.com/Tim] Wealthfront.com/Tim",
+      "name": "Wealthfront",
+      "promo_code": null,
+      "url": "https://wealthfront.com/Tim",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2194,
+    "output_tokens": 334,
+    "latency_s": 7.83,
+    "dropped": []
+  }
+}

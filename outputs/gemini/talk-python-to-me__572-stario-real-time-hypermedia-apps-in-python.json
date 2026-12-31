@@ -1,0 +1,56 @@
+{
+  "file": "talk-python-to-me__572-stario-real-time-hypermedia-apps-in-python.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Surfshark VPN",
+      "name": "Surfshark",
+      "promo_code": null,
+      "url": "https://talkpython.fm/surfshark",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Encore",
+      "name": "Encore",
+      "promo_code": null,
+      "url": "https://talkpython.fm/encore",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Talk Python Courses",
+      "name": "Talk Python",
+      "promo_code": null,
+      "url": "https://talkpython.fm/training",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Surfshark VPN",
+      "name": "Surfshark",
+      "promo_code": null,
+      "url": "https://talkpython.fm/surfshark",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Encore",
+      "name": "Encore",
+      "promo_code": null,
+      "url": "https://talkpython.fm/encore",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Talk Python Courses",
+      "name": "Talk Python",
+      "promo_code": null,
+      "url": "https://talkpython.fm/training",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1572,
+    "output_tokens": 196,
+    "latency_s": 1.51,
+    "dropped": []
+  }
+}

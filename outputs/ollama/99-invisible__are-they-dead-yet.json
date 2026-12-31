@@ -1,0 +1,55 @@
+{
+  "file": "99-invisible__are-they-dead-yet.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Subscribe to SiriusXM Podcasts+",
+      "name": "SiriusXM Podcasts+",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "See [https://pcm.adswizz.com] pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "name": "AdsWizz",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Subscribe to SiriusXM Podcasts+",
+      "name": "SiriusXM Podcasts+",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "Start a free trial now on Apple Podcasts or by visiting [http://siriusxm.com/podcastsplus.] siriusxm.com/podcastsplus.",
+      "name": "SiriusXM Podcasts+",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "See [https://pcm.adswizz.com] pcm.adswizz.com for information about our collection and use of personal data for advertising.",
+      "name": "AdsWizz",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 225,
+    "output_tokens": 178,
+    "latency_s": 18.78,
+    "dropped": [
+      {
+        "name": "SiriusXM Podcasts+",
+        "quote": "Start a free trial now on Apple Podcasts or by visiting [http://siriusxm.com/podcastsplus.] siriusxm.com/podcastsplus.",
+        "reason": "name not in quote"
+      }
+    ]
+  }
+}

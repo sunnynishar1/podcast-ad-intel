@@ -1,0 +1,41 @@
+{
+  "file": "99-invisible__100-objects-28-original-johnny-appleseed-tree.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "[https://pcm.adswizz.com]",
+      "name": "AdsWizz",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "[http://siriusxm.com/podcastsplus]",
+      "name": "SiriusXM Podcasts+",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "[https://pcm.adswizz.com]",
+      "name": "AdsWizz",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 357,
+    "output_tokens": 93,
+    "latency_s": 19.87,
+    "dropped": [
+      {
+        "name": "SiriusXM Podcasts+",
+        "quote": "[http://siriusxm.com/podcastsplus]",
+        "reason": "name not in quote"
+      }
+    ]
+  }
+}

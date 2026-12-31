@@ -1,5 +1,7 @@
 # podcast-ad-intel
 
+[![CI](https://github.com/sunnynishar1/podcast-ad-intel/actions/workflows/ci.yml/badge.svg)](https://github.com/sunnynishar1/podcast-ad-intel/actions/workflows/ci.yml)
+
 Extracts **paid sponsors** (brand, promo code, URL, evidence quote) from podcast
 episode text with an LLM, **fact-checks every answer against the source text**,
 measures accuracy on a hand-labeled gold set, stores results in Postgres, runs
@@ -27,17 +29,33 @@ flowchart LR
 
 ## Results
 
-**Sponsor extraction** on 52 hand-labeled episodes from 26 shows (5 shows with no sponsors):
+**Sponsor extraction** on 52 hand-labeled episodes from 26 shows (5 shows with
+no sponsors); every model scored on all 52:
 
-| Model | Episodes scored | Raw P / R / F1 | After grounding P / R / F1 | False alarms on no-sponsor episodes |
+| Model | Runs on | Raw P / R / F1 | After grounding P / R / F1 | False alarms on no-sponsor episodes |
 |---|---|---|---|---|
-| gemini-3-flash-preview | 29 / 52 | 1.00 / 1.00 / 1.00 | 1.00 / 0.98 / 0.99 | 0 / 15 |
-| qwen2.5:3b (local, Ollama) | 52 / 52 | 0.79 / 0.90 / 0.84 | 0.84 / 0.75 / 0.79 | 5 / 19 |
+| gemini-3-flash-preview | Google free tier (20 requests/day) | 0.95 / 0.99 / 0.97 | 0.95 / 0.98 / **0.97** | 1 / 19 |
+| gemini-3.5-flash-lite (provider `gemini`, the default) | Google free tier (500 requests/day) | 0.90 / 0.94 / 0.92 | 0.89 / 0.88 / 0.88 | 2 / 19 |
+| qwen2.5:3b | laptop CPU, Ollama | 0.79 / 0.90 / 0.84 | 0.84 / 0.75 / 0.79 | 5 / 19 |
 
-Grounding is almost free for the strong model and trades recall for precision on
-the weak one. For a sponsor database, a false "X sponsors Y" claim is worse than
-a miss, so grounding stays on. (Gemini: 23 episodes not scored because of
-free-tier 429s; missing outputs are excluded, not counted as "no sponsors".)
+What the grounding check removed:
+
+| Model | Invented sponsors removed | Real sponsors removed |
+|---|---|---|
+| gemini-3-flash-preview | 0 | 1 |
+| gemini-3.5-flash-lite | 0 | 7 |
+| qwen2.5:3b | 12 | 18 |
+
+Grounding earns its keep on the small model, which invents sponsors. On the
+strong models it only removes real sponsors whose quotes were copied sloppily.
+It stays on because for a sponsor database a false "X sponsors Y" claim is worse
+than a miss (DECISIONS #16).
+
+Gemini 3 Flash is the most accurate, but it is used for the eval only: 20
+requests a day, and its latency has a long tail: most episodes took seconds,
+but 5 of its last 14 took ~3.5 minutes (one, streamed, spent ~63,000 hidden
+"thinking" tokens before its first word). The API and the worker use
+Flash-Lite (DECISIONS #15).
 
 **Retrieval** (RAG) on 16 paraphrased questions + 3 with no answer in the data:
 hit@1 **0.94**, hit@5 **1.00**, MRR **0.97**; all 3 unanswerable questions fall
@@ -102,6 +120,14 @@ then `python extract.py --provider ollama --data data/gold`, `python eval.py --p
   the error itself is in the CLI output or the Celery result, not in the DB.
 - Brand matching treats a name contained in another (`Shop` / `Shopify`) as one brand.
 - One DB connection per request; production would use a pool (`psycopg_pool`).
+- 52 episodes is a small eval set: a few sponsors either way move a score by
+  about 0.01–0.02.
+
+## How it was built
+
+With an AI coding assistant (Claude Code) as a pair programmer. The gold set,
+the eval, the tests and [DECISIONS.md](DECISIONS.md) are there so every number
+and design choice in this README can be checked.
 
 ## Data
 

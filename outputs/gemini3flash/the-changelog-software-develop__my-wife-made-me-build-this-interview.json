@@ -1,0 +1,84 @@
+{
+  "file": "the-changelog-software-develop__my-wife-made-me-build-this-interview.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "ClickHouse Observability \u2013 Fully managed observability for SREs and their agents.",
+      "name": "ClickHouse Observability",
+      "promo_code": null,
+      "url": "https://clickhouse.com/observability",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Coder.com \u2013 Secure environments where devs and agents work in parallel.",
+      "name": "Coder.com",
+      "promo_code": null,
+      "url": "https://coder.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fingerprint \u2013 Detect threats, AI agents, and bots with device intelligence.",
+      "name": "Fingerprint",
+      "promo_code": null,
+      "url": "https://fingerprint.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Parallel \u2013 Web infrastructure for AI to search, extract, monitor, and reason over the world\u2019s information.",
+      "name": "Parallel",
+      "promo_code": null,
+      "url": "https://parallel.ai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fly.io \u2013 The home of Changelog.com \u2014 Computers for agents, from sandboxes to production.",
+      "name": "Fly.io",
+      "promo_code": null,
+      "url": "https://fly.io/",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "ClickHouse Observability \u2013 Fully managed observability for SREs and their agents.",
+      "name": "ClickHouse Observability",
+      "promo_code": null,
+      "url": "https://clickhouse.com/observability",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Coder.com \u2013 Secure environments where devs and agents work in parallel.",
+      "name": "Coder.com",
+      "promo_code": null,
+      "url": "https://coder.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fingerprint \u2013 Detect threats, AI agents, and bots with device intelligence.",
+      "name": "Fingerprint",
+      "promo_code": null,
+      "url": "https://fingerprint.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Parallel \u2013 Web infrastructure for AI to search, extract, monitor, and reason over the world\u2019s information.",
+      "name": "Parallel",
+      "promo_code": null,
+      "url": "https://parallel.ai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fly.io \u2013 The home of Changelog.com \u2014 Computers for agents, from sandboxes to production.",
+      "name": "Fly.io",
+      "promo_code": null,
+      "url": "https://fly.io/",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 934,
+    "output_tokens": 255,
+    "latency_s": 192.25,
+    "dropped": []
+  }
+}

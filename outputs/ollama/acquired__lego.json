@@ -1,0 +1,32 @@
+{
+  "file": "acquired__lego.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1365,
+    "output_tokens": 167,
+    "latency_s": 44.7,
+    "dropped": [
+      {
+        "name": "Sierra",
+        "quote": "[https://link.acquired.fm/sierra] Sierra",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "WorkOS",
+        "quote": "[https://link.acquired.fm/workos] WorkOS",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "Sentry",
+        "quote": "[https://link.acquired.fm/sentry] Sentry",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "Anthropic",
+        "quote": "[https://link.acquired.fm/claude] Anthropic",
+        "reason": "quote too short (2 words)"
+      }
+    ]
+  }
+}

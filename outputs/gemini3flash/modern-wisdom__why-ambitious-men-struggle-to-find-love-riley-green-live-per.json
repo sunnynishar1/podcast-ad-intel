@@ -1,0 +1,84 @@
+{
+  "file": "modern-wisdom__why-ambitious-men-struggle-to-find-love-riley-green-live-per.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Get 35% off your first subscription to the best supplements from Momentous",
+      "name": "Momentous",
+      "promo_code": null,
+      "url": "https://livemomentous.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get 160+ lab tests for just $365 and save an extra $25 at [https://functionhealth.com/modernwisdom]",
+      "name": "Function Health",
+      "promo_code": null,
+      "url": "https://functionhealth.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get a Free Sample Pack of LMNT\u2019s most popular flavours with your first purchase",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinklmnt.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get up to $50 off the RP Hypertrophy App at [https://rpstrength.com/modernwisdom]",
+      "name": "RP Hypertrophy App",
+      "promo_code": null,
+      "url": "https://rpstrength.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get ChatGPT to explore ideas, solve problems, and learn faster",
+      "name": "ChatGPT",
+      "promo_code": null,
+      "url": "https://chatgpt.com",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Get 35% off your first subscription to the best supplements from Momentous",
+      "name": "Momentous",
+      "promo_code": null,
+      "url": "https://livemomentous.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get 160+ lab tests for just $365 and save an extra $25 at [https://functionhealth.com/modernwisdom]",
+      "name": "Function Health",
+      "promo_code": null,
+      "url": "https://functionhealth.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get a Free Sample Pack of LMNT\u2019s most popular flavours with your first purchase",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinklmnt.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get up to $50 off the RP Hypertrophy App at [https://rpstrength.com/modernwisdom]",
+      "name": "RP Hypertrophy App",
+      "promo_code": null,
+      "url": "https://rpstrength.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get ChatGPT to explore ideas, solve problems, and learn faster",
+      "name": "ChatGPT",
+      "promo_code": null,
+      "url": "https://chatgpt.com",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1059,
+    "output_tokens": 411,
+    "latency_s": 69.92,
+    "dropped": []
+  }
+}

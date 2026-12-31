@@ -1,0 +1,72 @@
+{
+  "file": "twenty-thousand-hertz__a-charlie-brown-christmas-how-vince-guaraldi-made-the-music-.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "[https://defactosound.com/] Defacto Sound.",
+      "name": "Defacto Sound",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "Support the show and get ad-free episodes at \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 [https://20k.org/plus] 20k.org/plus\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060.",
+      "name": "20k.org",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "Visit [https://www.quo.com/20k] \u2060\u2060\u2060\u2060\u2060\u2060quo.com/20k\u2060\u2060\u2060\u2060\u2060\u2060 for 20% of your first 6 months of business phone software.",
+      "name": "Quo",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "Automate your business expenses with Ramp and get $250 off at [https://ramp.com/20k] ramp.com/20k/20k.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "Get three months of free payroll with Gusto at [https://gusto.com/20k] gusto.com/20k/20k.",
+      "name": "Gusto",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "To unlock an exclusive offer on Glean's enterprise AI, visit [https://glean.com/20k] glean.com/20k/20k.",
+      "name": "Glean",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    },
+    {
+      "evidence_quote": "Unlock your finances with Monarch, and get 50% off of your first year at [https://monarch.com/podcast] monarch.com/podcast/20k with promo code 20k.",
+      "name": "Monarch",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 872,
+    "output_tokens": 707,
+    "latency_s": 124.52,
+    "dropped": [
+      {
+        "name": "YouTube",
+        "quote": "Subscribe on [https://www.youtube.com/@dallastaylor.mp3] YouTube\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 to see our video series.",
+        "reason": "quote not in text (score 81)"
+      },
+      {
+        "name": "Social Media Platforms",
+        "quote": "Follow Dallas on [https://www.instagram.com/dallastaylor.mp3] Instagram\u2060\u2060\u2060\u2060\u2060\u2060\u2060, [https://www.tiktok.com/@dallastaylor.mp3] TikTok\u2060\u2060\u2060\u2060\u2060\u2060, [https://www.facebook.com/dallastaylorsound] Facebook\u2060\u2060, and [https://www.linkedin.com/in/dallastaylor/] LinkedIn.",
+        "reason": "name not in text (score 50)"
+      }
+    ]
+  }
+}

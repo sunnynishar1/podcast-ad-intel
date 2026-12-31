@@ -1,0 +1,37 @@
+{
+  "file": "the-changelog-software-develop__my-wife-made-me-build-this-interview.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 884,
+    "output_tokens": 180,
+    "latency_s": 58.98,
+    "dropped": [
+      {
+        "name": "ClickHouse Observability",
+        "quote": "[https://clickhouse.com/observability]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Coder.com",
+        "quote": "[https://coder.com/]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Fingerprint",
+        "quote": "[https://fingerprint.com/]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Parallel",
+        "quote": "[https://parallel.ai]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Fly.io",
+        "quote": "[https://fly.io/]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

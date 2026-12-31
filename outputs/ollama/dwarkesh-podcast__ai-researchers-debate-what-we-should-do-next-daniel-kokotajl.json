@@ -1,0 +1,33 @@
+{
+  "file": "dwarkesh-podcast__ai-researchers-debate-what-we-should-do-next-daniel-kokotajl.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "There was another important crux about how well we should expect future AIs (that swamp humans in population size and cognitive power) to treat us, and how relevant it is that current AIs, by and large, seem to be pretty nice.",
+      "name": "[https://workos.com/authkit] WorkOS",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Jane Street and NVIDIA are co-hosting an event at NeurIPS on the evening of December 9th. There will be food, drinks, music, games and a live demo from NVIDIA walking through how to build a full quantitative trading system with their Nemotron family of open-source models.",
+      "name": "[https://janestreet.com/dwarkesh] Jane Street",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Antithesis helps you discover the unintended consequences of a change before they reach production. Antithesis runs your code, including any proposed changes, inside a simulated computer where it wreaks havoc on your full system, stress-testing it with the sort of bad luck that typically only surfaces in production.",
+      "name": "[https://antithesis.com/dwarkesh] Antithesis",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1080,
+    "output_tokens": 291,
+    "latency_s": 67.57,
+    "dropped": []
+  }
+}

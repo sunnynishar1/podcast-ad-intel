@@ -1,0 +1,42 @@
+{
+  "file": "my-first-million__we-brought-a-business-idea-machine-on-the-podcast.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "30+ Business Ideas Found on TikTok: [https://clickhubspot.com/fklm]",
+      "name": "Hubspot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/fklm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "My First Million is a HubSpot Original Podcast",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "30+ Business Ideas Found on TikTok: [https://clickhubspot.com/fklm]",
+      "name": "Hubspot",
+      "promo_code": null,
+      "url": "https://clickhubspot.com/fklm",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "My First Million is a HubSpot Original Podcast",
+      "name": "HubSpot",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 839,
+    "output_tokens": 153,
+    "latency_s": 1.25,
+    "dropped": []
+  }
+}

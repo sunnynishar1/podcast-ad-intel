@@ -1,0 +1,56 @@
+{
+  "file": "talk-python-to-me__571-hello-python-3-15-now-we-can-use-3-11.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Talk Python Membership",
+      "name": "Talk Python Membership",
+      "promo_code": null,
+      "url": "https://talkpython.fm/talk-python-membership-inner-circle",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Talk Python Membership",
+      "name": "Talk Python Membership",
+      "promo_code": null,
+      "url": "https://talkpython.fm/talk-python-membership-continue-conversation",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Talk Python Courses",
+      "name": "Talk Python Courses",
+      "promo_code": null,
+      "url": "https://talkpython.fm/training",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Talk Python Membership",
+      "name": "Talk Python Membership",
+      "promo_code": null,
+      "url": "https://talkpython.fm/talk-python-membership-inner-circle",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Talk Python Membership",
+      "name": "Talk Python Membership",
+      "promo_code": null,
+      "url": "https://talkpython.fm/talk-python-membership-continue-conversation",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Talk Python Courses",
+      "name": "Talk Python Courses",
+      "promo_code": null,
+      "url": "https://talkpython.fm/training",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2007,
+    "output_tokens": 215,
+    "latency_s": 4.99,
+    "dropped": []
+  }
+}

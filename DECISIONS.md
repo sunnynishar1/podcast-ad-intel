@@ -56,7 +56,7 @@ Format: decision → alternatives considered → why. Newest at the bottom.
 - **Known limitation:** name matching treats "Shop" and "Shopify" as one brand
   (substring rule).
 
-## 6. Results so far (2026-12-16)
+## 6. Results so far (2026-12-16) — final results in #16
 | Model | Episodes | Raw P / R / F1 | After grounding P / R / F1 | False alarms on no-sponsor eps |
 |---|---|---|---|---|
 | gemini-3-flash-preview | 29/52 (free-tier 429s/timeouts) | 1.00 / 1.00 / 1.00 | 1.00 / 0.98 / 0.99 | 0 |
@@ -251,7 +251,7 @@ Format: decision → alternatives considered → why. Newest at the bottom.
   - Timeout below real latency wastes requests: some successful answers took
     65 s, so a 60 s cut-off threw them away and asked again.
 - **Status (2026-12-29):** 37 / 52 done. The remaining 15 = 15 requests, under
-  the daily 20 now that nothing is retried silently.
+  the daily 20 now that nothing is retried silently. (How it ended: #15.)
 
 ## 14. `extractions` table: "not processed" ≠ "no sponsors"
 - **Decision:** `extractions(episode_id, provider, loaded_at)`, primary key
@@ -289,3 +289,55 @@ Format: decision → alternatives considered → why. Newest at the bottom.
 - **Known limitation:** a failed extraction also counts as "not processed"
   (same as never tried). The error itself is in the CLI output or the Celery
   result, not in the DB.
+
+## 15. Default Gemini model: 3.5 Flash-Lite; Gemini 3 Flash for the eval only
+- **Decision:** provider `gemini` = `gemini-3.5-flash-lite`; the API, the worker
+  and the DB use it. The stronger `gemini-3-flash-preview` is its own provider,
+  `gemini3flash`, used only in the eval, with its own `outputs/gemini3flash/`
+  and a 300 s timeout.
+- **Alternatives:** Gemini 3 Flash for everything; a paid tier; cap Gemini 3
+  Flash's thinking budget so it answers faster.
+- **Seen 2026-12-30:**
+  - Free-tier limits (AI Studio rate-limit page): Gemini 3 Flash 20 requests
+    per day; 3.5 Flash-Lite 500 per day, 15 per minute.
+  - Gemini 3 Flash timed out at 120 s on the same 2 short episodes in every
+    attempt, while same-size episodes took ~5 s. Streaming one showed why:
+    ~63,000 hidden thinking tokens (normal: ~800), first visible token at
+    183 s, then a correct answer. With a 300 s timeout, 5 of the last 14
+    episodes took ~210 s each; all succeeded.
+  - Flash-Lite: 12 of 52 got 503 (server busy) on the first pass; re-run with
+    `--skip-existing` until 52 / 52.
+- **Why:**
+  - 20 requests a day can't serve an API or a batch queue; 500 can.
+  - Reasoning models have heavy-tailed latency: the typical answer takes
+    seconds, the tail takes minutes, and the hidden thinking tokens are billed
+    as output on paid tiers. Set timeouts from the tail, not the average, and
+    keep a faster fallback model for the live path.
+  - A separate provider name keeps the eval honest: one score never mixes two
+    models (`--skip-existing` would otherwise mix them silently).
+  - Thinking was not capped: the first 37 episodes ran without a cap, so a cap
+    for the rest would mix two setups in one score.
+
+## 16. Final results (2026-12-31): what grounding is worth
+| Model | Episodes | Raw P / R / F1 | After grounding P / R / F1 | False alarms on no-sponsor eps | Grounding removed (invented / real) |
+|---|---|---|---|---|---|
+| gemini-3-flash-preview | 52/52 | 0.95 / 0.99 / 0.97 | 0.95 / 0.98 / 0.97 | 1 / 19 | 0 / 1 |
+| gemini-3.5-flash-lite | 52/52 | 0.90 / 0.94 / 0.92 | 0.89 / 0.88 / 0.88 | 2 / 19 | 0 / 7 |
+| qwen2.5:3b (local) | 52/52 | 0.79 / 0.90 / 0.84 | 0.84 / 0.75 / 0.79 | 5 / 19 | 12 / 18 |
+
+- **Finding:** grounding only catches inventions on the small model. On the
+  strong models it removed 0 invented sponsors, only real ones.
+- **Flash-Lite's 7 lost sponsors:** the model found the sponsor but copied the
+  quote sloppily: stitched from two places ("Support for this show comes from
+  drata.com/darknetdiaries Drata.", fuzzy score 85–89, under the 90 cutoff),
+  or cut off before the brand name.
+- **Decision:** keep grounding on: a false "X sponsors Y" claim is worse than
+  a miss. Not built yet: for strong models, keep low-score sponsors with a
+  "needs review" flag instead of dropping them.
+- **Remaining false alarms** are mostly labeling-rule cases: the show's own
+  products (Talk Python on Python Bytes, HubSpot on My First Million, which
+  is in the HubSpot network) and one spelling mismatch (x.ai vs xAI counts as
+  a miss plus a false alarm). Not fixed by tuning the prompt on these 52
+  episodes: that would overfit the eval set.
+- **Saved outputs are committed** (`outputs/<provider>/`, gold episodes only),
+  so the eval and `db.py load` work on a fresh clone without new API calls.

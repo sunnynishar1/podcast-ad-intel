@@ -1,0 +1,47 @@
+{
+  "file": "huberman-lab__maximize-whole-body-health-vigor-with-science-dr-daniel-lieb.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "AG1: [https://drinkag1.com/huberman] https://drinkag1.com/huberman",
+      "name": "AG1",
+      "promo_code": null,
+      "url": "https://drinkag1.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Function: [https://functionhealth.com/huberman] https://functionhealth.com/huberman",
+      "name": "Function",
+      "promo_code": null,
+      "url": "https://functionhealth.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Joovv: [https://joovv.com/huberman] https://joovv.com/huberman",
+      "name": "Joovv",
+      "promo_code": null,
+      "url": "https://joovv.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Lingo: [https://hellolingo.com/huberman] https://hellolingo.com/huberman",
+      "name": "Lingo",
+      "promo_code": null,
+      "url": "https://hellolingo.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Our Place: [https://fromourplace.com/huberman] https://fromourplace.com/huberman",
+      "name": "Our Place",
+      "promo_code": null,
+      "url": "https://fromourplace.com/huberman",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1109,
+    "output_tokens": 435,
+    "latency_s": 5.99,
+    "dropped": []
+  }
+}

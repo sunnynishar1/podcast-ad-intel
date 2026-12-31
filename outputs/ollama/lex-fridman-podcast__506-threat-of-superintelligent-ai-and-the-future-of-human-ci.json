@@ -1,0 +1,42 @@
+{
+  "file": "lex-fridman-podcast__506-threat-of-superintelligent-ai-and-the-future-of-human-ci.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1267,
+    "output_tokens": 223,
+    "latency_s": 67.79,
+    "dropped": [
+      {
+        "name": "Crosby",
+        "quote": "[https://crosby.ai/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Fin",
+        "quote": "[https://fin.ai/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "LMNT",
+        "quote": "[https://drinklmnt.com/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Wispr Flow",
+        "quote": "[https://wisprflow.ai/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Shop",
+        "quote": "[https://shop.md/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Perplexity",
+        "quote": "[https://perplexity.ai/]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

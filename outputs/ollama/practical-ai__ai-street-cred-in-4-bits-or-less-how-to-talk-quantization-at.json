@@ -1,0 +1,30 @@
+{
+  "file": "practical-ai__ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "[https://nordlayer.com/ai-scout/] NordLayer AI Scout- provides visibility into AI activity, helps detect sensitive data exposure, and gives organizations control over the MCP servers their AI agents access.",
+      "name": "NordLayer AI Scout",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 901,
+    "output_tokens": 193,
+    "latency_s": 49.23,
+    "dropped": [
+      {
+        "name": "Granola",
+        "quote": "[https://www.granola.ai/?via=practicalai&dub_id=tjZ9lvUGbenMyr6k] Granola",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "ArCA",
+        "quote": "[https://arca.market/?utm_source=practicalai&utm_medium=podcast&utm_campaign=relaunch] ArCA",
+        "reason": "quote too short (2 words)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "file": "acquired__seinfeld.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Many thanks to our fantastic Fall '26 Season partners: [https://link.acquired.fm/sierra] Sierra",
+      "name": "Sierra",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sierra",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Many thanks to our fantastic Fall '26 Season partners: [https://link.acquired.fm/sentry] Sentry",
+      "name": "Sentry",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sentry",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1549,
+    "output_tokens": 249,
+    "latency_s": 9.09,
+    "dropped": [
+      {
+        "name": "Anthropic",
+        "quote": "Many thanks to our fantastic Fall '26 Season partners: [https://link.acquired.fm/claude] Anthropic",
+        "reason": "quote not in text (score 88)"
+      },
+      {
+        "name": "WorkOS",
+        "quote": "Many thanks to our fantastic Fall '26 Season partners: [https://link.acquired.fm/auth-md] WorkOS",
+        "reason": "quote not in text (score 89)"
+      }
+    ]
+  }
+}

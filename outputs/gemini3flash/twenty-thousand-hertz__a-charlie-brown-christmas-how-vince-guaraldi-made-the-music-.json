@@ -1,0 +1,84 @@
+{
+  "file": "twenty-thousand-hertz__a-charlie-brown-christmas-how-vince-guaraldi-made-the-music-.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Visit [https://www.quo.com/20k] quo.com/20k for 20% of your first 6 months of business phone software.",
+      "name": "Quo",
+      "promo_code": null,
+      "url": "https://www.quo.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Automate your business expenses with Ramp and get $250 off at [https://ramp.com/20k] ramp.com/20k.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get three months of free payroll with Gusto at [https://gusto.com/20k] gusto.com/20k.",
+      "name": "Gusto",
+      "promo_code": null,
+      "url": "https://gusto.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "To unlock an exclusive offer on Glean's enterprise AI, visit [https://glean.com/20k] glean.com/20k.",
+      "name": "Glean",
+      "promo_code": null,
+      "url": "https://glean.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Monarch, and get 50% off of your first year at [https://monarch.com/podcast] monarch.com/podcast",
+      "name": "Monarch",
+      "promo_code": "20k",
+      "url": "https://monarch.com/podcast",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Visit [https://www.quo.com/20k] quo.com/20k for 20% of your first 6 months of business phone software.",
+      "name": "Quo",
+      "promo_code": null,
+      "url": "https://www.quo.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Automate your business expenses with Ramp and get $250 off at [https://ramp.com/20k] ramp.com/20k.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get three months of free payroll with Gusto at [https://gusto.com/20k] gusto.com/20k.",
+      "name": "Gusto",
+      "promo_code": null,
+      "url": "https://gusto.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "To unlock an exclusive offer on Glean's enterprise AI, visit [https://glean.com/20k] glean.com/20k.",
+      "name": "Glean",
+      "promo_code": null,
+      "url": "https://glean.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Monarch, and get 50% off of your first year at [https://monarch.com/podcast] monarch.com/podcast",
+      "name": "Monarch",
+      "promo_code": "20k",
+      "url": "https://monarch.com/podcast",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 828,
+    "output_tokens": 346,
+    "latency_s": 178.86,
+    "dropped": []
+  }
+}

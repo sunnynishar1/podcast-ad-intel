@@ -1,0 +1,42 @@
+{
+  "file": "python-bytes__508-it-s-not-theft.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Our [https://training.talkpython.fm/?featured_on=pythonbytes] courses at Talk Python",
+      "name": "Talk Python",
+      "promo_code": null,
+      "url": "https://training.talkpython.fm/?featured_on=pythonbytes",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Consulting from [https://sixfeetup.com/?featured_on=pythonbytes] Six Feet Up",
+      "name": "Six Feet Up",
+      "promo_code": null,
+      "url": "https://sixfeetup.com/?featured_on=pythonbytes",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Our [https://training.talkpython.fm/?featured_on=pythonbytes] courses at Talk Python",
+      "name": "Talk Python",
+      "promo_code": null,
+      "url": "https://training.talkpython.fm/?featured_on=pythonbytes",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Consulting from [https://sixfeetup.com/?featured_on=pythonbytes] Six Feet Up",
+      "name": "Six Feet Up",
+      "promo_code": null,
+      "url": "https://sixfeetup.com/?featured_on=pythonbytes",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2336,
+    "output_tokens": 187,
+    "latency_s": 65.48,
+    "dropped": []
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "file": "lex-fridman-podcast__506-threat-of-superintelligent-ai-and-the-future-of-human-ci.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Crosby: AI law firm for commercial contracts.",
+      "name": "Crosby",
+      "promo_code": null,
+      "url": "https://crosby.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fin: AI agent for customer service.",
+      "name": "Fin",
+      "promo_code": null,
+      "url": "https://fin.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "LMNT: Zero-sugar electrolyte drink mix.",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinklmnt.com/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Wispr Flow: AI-powered voice dictation app.",
+      "name": "Wispr Flow",
+      "promo_code": null,
+      "url": "https://wisprflow.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Shop: Turns any AI agent into your personal shopper.",
+      "name": "Shop",
+      "promo_code": null,
+      "url": "https://shop.md/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Perplexity: AI-powered answer engine.",
+      "name": "Perplexity",
+      "promo_code": null,
+      "url": "https://perplexity.ai/",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Crosby: AI law firm for commercial contracts.",
+      "name": "Crosby",
+      "promo_code": null,
+      "url": "https://crosby.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fin: AI agent for customer service.",
+      "name": "Fin",
+      "promo_code": null,
+      "url": "https://fin.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "LMNT: Zero-sugar electrolyte drink mix.",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinklmnt.com/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Wispr Flow: AI-powered voice dictation app.",
+      "name": "Wispr Flow",
+      "promo_code": null,
+      "url": "https://wisprflow.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Shop: Turns any AI agent into your personal shopper.",
+      "name": "Shop",
+      "promo_code": null,
+      "url": "https://shop.md/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Perplexity: AI-powered answer engine.",
+      "name": "Perplexity",
+      "promo_code": null,
+      "url": "https://perplexity.ai/",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1327,
+    "output_tokens": 263,
+    "latency_s": 11.8,
+    "dropped": []
+  }
+}

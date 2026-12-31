@@ -1,0 +1,12 @@
+{
+  "file": "global-news-podcast__woman-drugged-and-raped-by-husband-speaks-to-bbc.txt",
+  "sponsors": [],
+  "raw_sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 423,
+    "output_tokens": 5,
+    "latency_s": 2.8,
+    "dropped": []
+  }
+}

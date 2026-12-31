@@ -1,0 +1,84 @@
+{
+  "file": "the-changelog-software-develop__my-wife-made-me-build-this-interview.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "ClickHouse Observability \u2013 Fully managed observability for SREs",
+      "name": "ClickHouse Observability",
+      "promo_code": null,
+      "url": "https://clickhouse.com/observability",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Coder.com \u2013 Secure environments where devs",
+      "name": "Coder.com",
+      "promo_code": null,
+      "url": "https://coder.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fingerprint \u2013 Detect threats, AI agents",
+      "name": "Fingerprint",
+      "promo_code": null,
+      "url": "https://fingerprint.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Parallel \u2013 Web infrastructure for AI",
+      "name": "Parallel",
+      "promo_code": null,
+      "url": "https://parallel.ai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fly.io \u2013 The home of Changelog.com",
+      "name": "Fly.io",
+      "promo_code": null,
+      "url": "https://fly.io/",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "ClickHouse Observability \u2013 Fully managed observability for SREs",
+      "name": "ClickHouse Observability",
+      "promo_code": null,
+      "url": "https://clickhouse.com/observability",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Coder.com \u2013 Secure environments where devs",
+      "name": "Coder.com",
+      "promo_code": null,
+      "url": "https://coder.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fingerprint \u2013 Detect threats, AI agents",
+      "name": "Fingerprint",
+      "promo_code": null,
+      "url": "https://fingerprint.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Parallel \u2013 Web infrastructure for AI",
+      "name": "Parallel",
+      "promo_code": null,
+      "url": "https://parallel.ai",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fly.io \u2013 The home of Changelog.com",
+      "name": "Fly.io",
+      "promo_code": null,
+      "url": "https://fly.io/",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 934,
+    "output_tokens": 341,
+    "latency_s": 1.08,
+    "dropped": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "file": "huberman-lab__essentials-the-science-of-meditation-effective-meditation-pr.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 708,
+    "output_tokens": 123,
+    "latency_s": 35.26,
+    "dropped": [
+      {
+        "name": "AG1",
+        "quote": "[https://drinkag1.com/huberman]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Eight Sleep",
+        "quote": "[https://eightsleep.com/huberman]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Waking Up",
+        "quote": "[https://wakingup.com/huberman]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

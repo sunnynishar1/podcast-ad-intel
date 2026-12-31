@@ -1,0 +1,40 @@
+{
+  "file": "syntax-tasty-web-development-t__1062-is-googling-dead-we-answer-your-ai-engineering-question.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Nobody Knows What an Email Client Is: Letting Agents Read Your Email",
+      "name": "devvm",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Is Building in Public Still Worth It When Ideas Get Copied?",
+      "name": "SidePulse",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Sick Picks + Shameless Plugs",
+      "name": "Zevo Flying Insect Trap",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Sick Picks + Shameless Plugs",
+      "name": "Bug Catcher",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 858,
+    "output_tokens": 181,
+    "latency_s": 48.2,
+    "dropped": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "practical-ai__building-safer-ai-agents-zero-trust-risk-management.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "[https://framer.com/practicalai] for 30% off a Framer Pro annual plan",
+      "name": "Framer",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 652,
+    "output_tokens": 139,
+    "latency_s": 36.42,
+    "dropped": [
+      {
+        "name": "SerpAPI",
+        "quote": "[https://serpapi.com/practicalai]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Perplexity",
+        "quote": "[https://pplx.ai/practical]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

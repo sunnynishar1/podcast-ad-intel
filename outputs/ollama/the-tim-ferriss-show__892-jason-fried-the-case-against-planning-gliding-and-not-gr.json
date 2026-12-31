@@ -1,0 +1,32 @@
+{
+  "file": "the-tim-ferriss-show__892-jason-fried-the-case-against-planning-gliding-and-not-gr.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1659,
+    "output_tokens": 189,
+    "latency_s": 85.39,
+    "dropped": [
+      {
+        "name": "Helix Sleep premium mattresses",
+        "quote": "[https://helixsleep.com/tim]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Fin powerful AI Agent for all your customer service",
+        "quote": "[https://fin.ai/tim]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Gusto simple and easy payroll, HR, and benefits platform used by 500,000+ businesses",
+        "quote": "[https://gusto.com/tim]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "AG1 all-in-one nutritional supplement",
+        "quote": "[https://drinkag1.com/tim]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

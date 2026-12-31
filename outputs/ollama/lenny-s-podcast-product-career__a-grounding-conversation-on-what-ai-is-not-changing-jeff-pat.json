@@ -1,0 +1,22 @@
+{
+  "file": "lenny-s-podcast-product-career__a-grounding-conversation-on-what-ai-is-not-changing-jeff-pat.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1763,
+    "output_tokens": 96,
+    "latency_s": 70.2,
+    "dropped": [
+      {
+        "name": "WorkOS",
+        "quote": "[https://workos.com/lenny]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "DX",
+        "quote": "[https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

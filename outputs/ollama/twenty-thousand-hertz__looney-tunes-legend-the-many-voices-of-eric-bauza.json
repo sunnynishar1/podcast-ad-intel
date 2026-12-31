@@ -1,0 +1,33 @@
+{
+  "file": "twenty-thousand-hertz__looney-tunes-legend-the-many-voices-of-eric-bauza.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "[https://defactosound.com/] Defacto Sound.",
+      "name": "Defacto Sound",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Shop incredible speakers and soundbars from Sonos at [https://sonos.com/]",
+      "name": "Sonos",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Save up to 30% on Blueland cleaning essentials at [https://blueland.com/20k]",
+      "name": "Blueland",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 688,
+    "output_tokens": 152,
+    "latency_s": 42.4,
+    "dropped": []
+  }
+}

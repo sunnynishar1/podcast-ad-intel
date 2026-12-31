@@ -1,0 +1,56 @@
+{
+  "file": "darknet-diaries__183-s1ren.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Support for this show comes from Ramp.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/darknet",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from ThreatLocker.",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "https://threatlocker.com/Darknet",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from Tracebit.",
+      "name": "Tracebit",
+      "promo_code": null,
+      "url": "https://tracebit.com/darknet",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Support for this show comes from Ramp.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/darknet",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from ThreatLocker.",
+      "name": "ThreatLocker",
+      "promo_code": null,
+      "url": "https://threatlocker.com/Darknet",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Support for this show comes from Tracebit.",
+      "name": "Tracebit",
+      "promo_code": null,
+      "url": "https://tracebit.com/darknet",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 558,
+    "output_tokens": 214,
+    "latency_s": 1.31,
+    "dropped": []
+  }
+}

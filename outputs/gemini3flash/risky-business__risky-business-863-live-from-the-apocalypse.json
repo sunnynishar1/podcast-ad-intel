@@ -1,0 +1,28 @@
+{
+  "file": "risky-business__risky-business-863-live-from-the-apocalypse.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "This week\u2019s show is brought to you by Sondera.",
+      "name": "Sondera",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "This week\u2019s show is brought to you by Sondera.",
+      "name": "Sondera",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2916,
+    "output_tokens": 76,
+    "latency_s": 12.9,
+    "dropped": []
+  }
+}

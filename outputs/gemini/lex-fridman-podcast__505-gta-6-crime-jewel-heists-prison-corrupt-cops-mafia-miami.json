@@ -1,0 +1,98 @@
+{
+  "file": "lex-fridman-podcast__505-gta-6-crime-jewel-heists-prison-corrupt-cops-mafia-miami.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Fin: AI agent for customer service.",
+      "name": "Fin",
+      "promo_code": null,
+      "url": "https://fin.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Shop: Turns any AI agent into your personal shopper.",
+      "name": "Shop",
+      "promo_code": null,
+      "url": "https://shop.md/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "GiveDirectly: Direct donations to people living in extreme poverty.",
+      "name": "GiveDirectly",
+      "promo_code": null,
+      "url": "https://givedirectly.org/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "LMNT: Zero-sugar electrolyte drink mix.",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinkLMNT.com/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Perplexity: AI-powered answer engine.",
+      "name": "Perplexity",
+      "promo_code": null,
+      "url": "https://perplexity.ai/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Higgsfield AI: AI-based video generation, filmmaking, and creative studio.",
+      "name": "Higgsfield AI",
+      "promo_code": null,
+      "url": "https://higgsfield.ai",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Fin: AI agent for customer service.",
+      "name": "Fin",
+      "promo_code": null,
+      "url": "https://fin.ai/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Shop: Turns any AI agent into your personal shopper.",
+      "name": "Shop",
+      "promo_code": null,
+      "url": "https://shop.md/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "GiveDirectly: Direct donations to people living in extreme poverty.",
+      "name": "GiveDirectly",
+      "promo_code": null,
+      "url": "https://givedirectly.org/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "LMNT: Zero-sugar electrolyte drink mix.",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinkLMNT.com/lex",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Perplexity: AI-powered answer engine.",
+      "name": "Perplexity",
+      "promo_code": null,
+      "url": "https://perplexity.ai/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Higgsfield AI: AI-based video generation, filmmaking, and creative studio.",
+      "name": "Higgsfield AI",
+      "promo_code": null,
+      "url": "https://higgsfield.ai",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1223,
+    "output_tokens": 421,
+    "latency_s": 1.66,
+    "dropped": []
+  }
+}

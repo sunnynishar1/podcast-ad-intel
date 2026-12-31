@@ -1,0 +1,22 @@
+{
+  "file": "python-bytes__508-it-s-not-theft.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2191,
+    "output_tokens": 98,
+    "latency_s": 110.15,
+    "dropped": [
+      {
+        "name": "Talk Python",
+        "quote": "[https://training.talkpython.fm/?featured_on=pythonbytes]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Six Feet Up",
+        "quote": "[https://sixfeetup.com/?featured_on=pythonbytes]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

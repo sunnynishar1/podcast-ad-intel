@@ -1,0 +1,32 @@
+{
+  "file": "modern-wisdom__why-ambitious-men-struggle-to-find-love-riley-green-live-per.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1053,
+    "output_tokens": 165,
+    "latency_s": 50.94,
+    "dropped": [
+      {
+        "name": "Momentous",
+        "quote": "[https://livemomentous.com/modernwisdom]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Function Health",
+        "quote": "[https://functionhealth.com/modernwisdom]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "LMNT",
+        "quote": "[https://drinklmnt.com/modernwisdom]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "RP Hypertrophy App",
+        "quote": "[https://rpstrength.com/modernwisdom]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

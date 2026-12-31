@@ -1,0 +1,26 @@
+{
+  "file": "smashing-security-cybersecurit__did-a-router-maker-just-burgle-its-own-customers.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Vanta - Expand the scope of your security program with market-leading compliance automation",
+      "name": "Vanta",
+      "promo_code": null,
+      "url": "https://www.vanta.com/smashing",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "CoreView - Free! Tenant Observer for Microsoft 365: know what\u2019s happening in your tenant",
+      "name": "CoreView",
+      "promo_code": null,
+      "url": "https://www.smashingsecurity.com/coreview",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1338,
+    "output_tokens": 174,
+    "latency_s": 5.65,
+    "dropped": []
+  }
+}

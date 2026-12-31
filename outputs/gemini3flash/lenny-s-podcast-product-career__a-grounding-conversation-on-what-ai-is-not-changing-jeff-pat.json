@@ -1,0 +1,26 @@
+{
+  "file": "lenny-s-podcast-product-career__a-grounding-conversation-on-what-ai-is-not-changing-jeff-pat.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "WorkOS\u2014Make your app enterprise-ready, with SSO, SCIM, RBAC, and more",
+      "name": "WorkOS",
+      "promo_code": null,
+      "url": "https://workos.com/lenny",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "DX\u2014Engineering intelligence for the AI era",
+      "name": "DX",
+      "promo_code": null,
+      "url": "https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1899,
+    "output_tokens": 181,
+    "latency_s": 4.64,
+    "dropped": []
+  }
+}

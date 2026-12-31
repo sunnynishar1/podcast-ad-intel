@@ -1,0 +1,11 @@
+{
+  "file": "software-engineering-daily__sed-news-nvidia-s-ceo-reversal-anthropic-s-ipo-and-git-at-ag.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 504,
+    "output_tokens": 8,
+    "latency_s": 14.9,
+    "dropped": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "risky-business__risky-business-863-live-from-the-apocalypse.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2625,
+    "output_tokens": 51,
+    "latency_s": 117.79,
+    "dropped": [
+      {
+        "name": "Sondra",
+        "quote": "This week\u2019s show is brought to you by Sondera.",
+        "reason": "name not in text (score 83)"
+      }
+    ]
+  }
+}

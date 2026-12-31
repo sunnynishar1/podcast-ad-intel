@@ -1,0 +1,19 @@
+{
+  "file": "risky-business__risky-business-862-i-love-the-smell-of-artex-in-the-morning.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "[https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt] Making HTTP header injection critical with one prompt",
+      "name": "PortSwigger",
+      "promo_code": null,
+      "url": null,
+      "ad_type": "host_read"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1652,
+    "output_tokens": 72,
+    "latency_s": 91.59,
+    "dropped": []
+  }
+}

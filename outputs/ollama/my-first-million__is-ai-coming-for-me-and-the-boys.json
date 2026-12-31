@@ -1,0 +1,32 @@
+{
+  "file": "my-first-million__is-ai-coming-for-me-and-the-boys.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 804,
+    "output_tokens": 188,
+    "latency_s": 43.41,
+    "dropped": [
+      {
+        "name": "Andon Labs",
+        "quote": "[https://andonlabs.com/evals/mmm-bench?utm_source=chatgpt.com] https://andonlabs.com/evals/mmm-bench",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "Hampton",
+        "quote": "[http://joinhampton.com/mfm] http://joinhampton.com",
+        "reason": "quote too short (2 words)"
+      },
+      {
+        "name": "somewhere.com",
+        "quote": "[https://www.somewhere.com/mfm]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Mercury",
+        "quote": "[http://mercury.com/]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

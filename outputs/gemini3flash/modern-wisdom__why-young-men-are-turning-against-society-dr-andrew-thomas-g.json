@@ -1,0 +1,84 @@
+{
+  "file": "modern-wisdom__why-young-men-are-turning-against-society-dr-andrew-thomas-g.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Get up to $350 off the Eight Sleep Pod 6",
+      "name": "Eight Sleep",
+      "promo_code": null,
+      "url": "https://eightsleep.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get a Free Sample Pack of LMNT\u2019s most popular flavours",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinklmnt.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "save an extra $25 at [https://functionhealth.com/modernwisdom]",
+      "name": "Function Health",
+      "promo_code": null,
+      "url": "https://functionhealth.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Non-Alcoholic Brew at [https://athleticbrewing.com/modernwisdom]",
+      "name": "Athletic Brewing",
+      "promo_code": null,
+      "url": "https://athleticbrewing.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get ChatGPT to explore ideas, solve problems, and learn faster",
+      "name": "ChatGPT",
+      "promo_code": null,
+      "url": "https://chatgpt.com",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Get up to $350 off the Eight Sleep Pod 6",
+      "name": "Eight Sleep",
+      "promo_code": null,
+      "url": "https://eightsleep.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get a Free Sample Pack of LMNT\u2019s most popular flavours",
+      "name": "LMNT",
+      "promo_code": null,
+      "url": "https://drinklmnt.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "save an extra $25 at [https://functionhealth.com/modernwisdom]",
+      "name": "Function Health",
+      "promo_code": null,
+      "url": "https://functionhealth.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Non-Alcoholic Brew at [https://athleticbrewing.com/modernwisdom]",
+      "name": "Athletic Brewing",
+      "promo_code": null,
+      "url": "https://athleticbrewing.com/modernwisdom",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get ChatGPT to explore ideas, solve problems, and learn faster",
+      "name": "ChatGPT",
+      "promo_code": null,
+      "url": "https://chatgpt.com",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1191,
+    "output_tokens": 252,
+    "latency_s": 191.4,
+    "dropped": []
+  }
+}

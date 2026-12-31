@@ -1,0 +1,11 @@
+{
+  "file": "in-our-time__margaret-cavendish.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 645,
+    "output_tokens": 5,
+    "latency_s": 2.56,
+    "dropped": []
+  }
+}

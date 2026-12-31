@@ -1,0 +1,32 @@
+{
+  "file": "the-tim-ferriss-show__893-a-single-day-treatment-that-eliminated-my-anxiety-for-4-.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2101,
+    "output_tokens": 168,
+    "latency_s": 95.82,
+    "dropped": [
+      {
+        "name": "FromOurPlace.com/Tim",
+        "quote": "[https://fromourplace.com/tim]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Shopify.com/Tim",
+        "quote": "[https://shopify.com/tim]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "DrinkAG1.com/Tim",
+        "quote": "[https://drinkag1.com/tim]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Wealthfront.com/Tim",
+        "quote": "[https://wealthfront.com/Tim]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

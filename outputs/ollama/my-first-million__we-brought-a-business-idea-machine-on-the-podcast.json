@@ -1,0 +1,11 @@
+{
+  "file": "my-first-million__we-brought-a-business-idea-machine-on-the-podcast.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 801,
+    "output_tokens": 8,
+    "latency_s": 23.52,
+    "dropped": []
+  }
+}

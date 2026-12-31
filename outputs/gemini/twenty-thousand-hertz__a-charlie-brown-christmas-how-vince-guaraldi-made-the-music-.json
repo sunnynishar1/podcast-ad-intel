@@ -1,0 +1,83 @@
+{
+  "file": "twenty-thousand-hertz__a-charlie-brown-christmas-how-vince-guaraldi-made-the-music-.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Automate your business expenses with Ramp and get $250 off at ramp.com/20k.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get three months of free payroll with Gusto at gusto.com/20k.",
+      "name": "Gusto",
+      "promo_code": null,
+      "url": "https://gusto.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "To unlock an exclusive offer on Glean's enterprise AI, visit glean.com/20k",
+      "name": "Glean",
+      "promo_code": null,
+      "url": "https://glean.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Unlock your finances with Monarch, and get 50% off of your first year at monarch.com/podcast with promo code 20k.",
+      "name": "Monarch",
+      "promo_code": "20k",
+      "url": "https://monarch.com/podcast",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Visit quo.com/20k for 20% of your first 6 months",
+      "name": "quo",
+      "promo_code": null,
+      "url": "https://www.quo.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Automate your business expenses with Ramp and get $250 off at ramp.com/20k.",
+      "name": "Ramp",
+      "promo_code": null,
+      "url": "https://ramp.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Get three months of free payroll with Gusto at gusto.com/20k.",
+      "name": "Gusto",
+      "promo_code": null,
+      "url": "https://gusto.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "To unlock an exclusive offer on Glean's enterprise AI, visit glean.com/20k",
+      "name": "Glean",
+      "promo_code": null,
+      "url": "https://glean.com/20k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Unlock your finances with Monarch, and get 50% off of your first year at monarch.com/podcast with promo code 20k.",
+      "name": "Monarch",
+      "promo_code": "20k",
+      "url": "https://monarch.com/podcast",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 828,
+    "output_tokens": 424,
+    "latency_s": 1.49,
+    "dropped": [
+      {
+        "name": "quo",
+        "quote": "Visit quo.com/20k for 20% of your first 6 months",
+        "reason": "quote not in text (score 88)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "file": "lex-fridman-podcast__505-gta-6-crime-jewel-heists-prison-corrupt-cops-mafia-miami.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1167,
+    "output_tokens": 223,
+    "latency_s": 63.11,
+    "dropped": [
+      {
+        "name": "Fin",
+        "quote": "[https://fin.ai/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Shop",
+        "quote": "[https://shop.md/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "GiveDirectly",
+        "quote": "[https://givedirectly.org/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "LMNT",
+        "quote": "[https://drinkLMNT.com/lex]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Perplexity",
+        "quote": "[https://perplexity.ai/]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Higgsfield AI",
+        "quote": "[https://higgsfield.ai]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

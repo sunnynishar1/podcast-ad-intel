@@ -1,0 +1,27 @@
+{
+  "file": "darknet-diaries__183-s1ren.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 537,
+    "output_tokens": 120,
+    "latency_s": 28.5,
+    "dropped": [
+      {
+        "name": "Ramp",
+        "quote": "[https://ramp.com/darknet]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "ThreatLocker",
+        "quote": "[https://threatlocker.com/Darknet]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Tracebit",
+        "quote": "[https://tracebit.com/darknet]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

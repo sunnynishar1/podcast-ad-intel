@@ -1,0 +1,22 @@
+{
+  "file": "smashing-security-cybersecurit__did-a-router-maker-just-burgle-its-own-customers.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1205,
+    "output_tokens": 84,
+    "latency_s": 54.55,
+    "dropped": [
+      {
+        "name": "Vanta",
+        "quote": "[https://www.vanta.com/smashing]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "CoreView",
+        "quote": "[https://www.smashingsecurity.com/coreview]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

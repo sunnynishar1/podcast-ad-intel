@@ -1,0 +1,56 @@
+{
+  "file": "huberman-lab__essentials-the-science-of-meditation-effective-meditation-pr.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Eight Sleep: https://eightsleep.com/huberman",
+      "name": "Eight Sleep",
+      "promo_code": null,
+      "url": "https://eightsleep.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Waking Up: https://wakingup.com/huberman",
+      "name": "Waking Up",
+      "promo_code": null,
+      "url": "https://wakingup.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "AG1: https://drinkag1.com/huberman",
+      "name": "AG1",
+      "promo_code": null,
+      "url": "https://drinkag1.com/huberman",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Eight Sleep: https://eightsleep.com/huberman",
+      "name": "Eight Sleep",
+      "promo_code": null,
+      "url": "https://eightsleep.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Waking Up: https://wakingup.com/huberman",
+      "name": "Waking Up",
+      "promo_code": null,
+      "url": "https://wakingup.com/huberman",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "AG1: https://drinkag1.com/huberman",
+      "name": "AG1",
+      "promo_code": null,
+      "url": "https://drinkag1.com/huberman",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 726,
+    "output_tokens": 234,
+    "latency_s": 12.49,
+    "dropped": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "file": "in-our-time__archive-the-restoration.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 446,
+    "output_tokens": 6,
+    "latency_s": 12.24,
+    "dropped": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "file": "darknet-diaries__182-blackshades.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 472,
+    "output_tokens": 122,
+    "latency_s": 27.08,
+    "dropped": [
+      {
+        "name": "Drata",
+        "quote": "[https://drata.com/darknetdiaries]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "Ramp",
+        "quote": "[https://ramp.com/darknet]",
+        "reason": "quote too short (1 words)"
+      },
+      {
+        "name": "ThreatLocker",
+        "quote": "[https://threatlocker.com/Darknet]",
+        "reason": "quote too short (1 words)"
+      }
+    ]
+  }
+}

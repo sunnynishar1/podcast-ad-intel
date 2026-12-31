@@ -1,0 +1,56 @@
+{
+  "file": "practical-ai__ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "NordLayer AI Scout- provides visibility into AI activity, helps detect sensitive data exposure",
+      "name": "NordLayer AI Scout",
+      "promo_code": null,
+      "url": "https://nordlayer.com/ai-scout/practicalai/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Granola: An AI-powered notepad that makes your meeting notes useful.",
+      "name": "Granola",
+      "promo_code": null,
+      "url": "https://www.granola.ai/?via=practicalai&dub_id=tjZ9lvUGbenMyr6k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "ARCA: Got hundreds of Claude Code, Codex or Cursor sessions sitting on your computer?",
+      "name": "ARCA",
+      "promo_code": null,
+      "url": "https://arca.market/?utm_source=practicalai&utm_medium=podcast&utm_campaign=relaunch",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "NordLayer AI Scout- provides visibility into AI activity, helps detect sensitive data exposure",
+      "name": "NordLayer AI Scout",
+      "promo_code": null,
+      "url": "https://nordlayer.com/ai-scout/practicalai/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Granola: An AI-powered notepad that makes your meeting notes useful.",
+      "name": "Granola",
+      "promo_code": null,
+      "url": "https://www.granola.ai/?via=practicalai&dub_id=tjZ9lvUGbenMyr6k",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "ARCA: Got hundreds of Claude Code, Codex or Cursor sessions sitting on your computer?",
+      "name": "ARCA",
+      "promo_code": null,
+      "url": "https://arca.market/?utm_source=practicalai&utm_medium=podcast&utm_campaign=relaunch",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 931,
+    "output_tokens": 199,
+    "latency_s": 195.95,
+    "dropped": []
+  }
+}

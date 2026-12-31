@@ -1,0 +1,84 @@
+{
+  "file": "the-changelog-software-develop__warp-bets-on-the-software-factory-interview.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "ClickHouse Observability \u2013 Fully managed observability for SREs and their agents.",
+      "name": "ClickHouse Observability",
+      "promo_code": null,
+      "url": "https://clickhouse.com/observability",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Deepgram \u2013 Speech-to-text, text-to-speech, and voice agent APIs for developers building voice AI applications.",
+      "name": "Deepgram",
+      "promo_code": null,
+      "url": "https://deepgram.com",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fingerprint \u2013 Detect threats, AI agents, and bots with device intelligence.",
+      "name": "Fingerprint",
+      "promo_code": null,
+      "url": "https://fingerprint.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Coder.com \u2013 Secure environments where devs and agents work in parallel.",
+      "name": "Coder.com",
+      "promo_code": null,
+      "url": "https://coder.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fly.io \u2013 The home of Changelog.com \u2014 Computers for agents, from sandboxes to production.",
+      "name": "Fly.io",
+      "promo_code": null,
+      "url": "https://fly.io/",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "ClickHouse Observability \u2013 Fully managed observability for SREs and their agents.",
+      "name": "ClickHouse Observability",
+      "promo_code": null,
+      "url": "https://clickhouse.com/observability",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Deepgram \u2013 Speech-to-text, text-to-speech, and voice agent APIs for developers building voice AI applications.",
+      "name": "Deepgram",
+      "promo_code": null,
+      "url": "https://deepgram.com",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fingerprint \u2013 Detect threats, AI agents, and bots with device intelligence.",
+      "name": "Fingerprint",
+      "promo_code": null,
+      "url": "https://fingerprint.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Coder.com \u2013 Secure environments where devs and agents work in parallel.",
+      "name": "Coder.com",
+      "promo_code": null,
+      "url": "https://coder.com/",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Fly.io \u2013 The home of Changelog.com \u2014 Computers for agents, from sandboxes to production.",
+      "name": "Fly.io",
+      "promo_code": null,
+      "url": "https://fly.io/",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 994,
+    "output_tokens": 386,
+    "latency_s": 7.09,
+    "dropped": []
+  }
+}

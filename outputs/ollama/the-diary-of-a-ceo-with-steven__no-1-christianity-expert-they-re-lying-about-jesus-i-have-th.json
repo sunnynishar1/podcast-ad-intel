@@ -1,0 +1,32 @@
+{
+  "file": "the-diary-of-a-ceo-with-steven__no-1-christianity-expert-they-re-lying-about-jesus-i-have-th.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1616,
+    "output_tokens": 128,
+    "latency_s": 100.74,
+    "dropped": [
+      {
+        "name": "Shopify",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      },
+      {
+        "name": "LinkedIn Marketing",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      },
+      {
+        "name": "Progressive Insurance",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      },
+      {
+        "name": "Wayfair",
+        "quote": "",
+        "reason": "quote too short (0 words)"
+      }
+    ]
+  }
+}

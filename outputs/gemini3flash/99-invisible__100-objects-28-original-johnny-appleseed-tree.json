@@ -1,0 +1,11 @@
+{
+  "file": "99-invisible__100-objects-28-original-johnny-appleseed-tree.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 365,
+    "output_tokens": 5,
+    "latency_s": 3.67,
+    "dropped": []
+  }
+}

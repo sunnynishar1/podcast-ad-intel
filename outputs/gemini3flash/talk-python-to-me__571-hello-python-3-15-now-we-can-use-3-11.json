@@ -1,0 +1,12 @@
+{
+  "file": "talk-python-to-me__571-hello-python-3-15-now-we-can-use-3-11.txt",
+  "sponsors": [],
+  "raw_sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 2007,
+    "output_tokens": 6,
+    "latency_s": 43.67,
+    "dropped": []
+  }
+}

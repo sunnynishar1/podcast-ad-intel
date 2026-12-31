@@ -1,0 +1,27 @@
+{
+  "file": "darknet-diaries__183-s1ren.txt",
+  "sponsors": [],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 558,
+    "output_tokens": 134,
+    "latency_s": 3.64,
+    "dropped": [
+      {
+        "name": "Ramp",
+        "quote": "Support for this show comes from Ramp.",
+        "reason": "quote not in text (score 89)"
+      },
+      {
+        "name": "ThreatLocker",
+        "quote": "Support for this show comes from ThreatLocker.",
+        "reason": "quote not in text (score 80)"
+      },
+      {
+        "name": "Tracebit",
+        "quote": "Support for this show comes from Tracebit.",
+        "reason": "quote not in text (score 83)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "file": "dwarkesh-podcast__ai-researchers-debate-what-we-should-do-next-daniel-kokotajl.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "WorkOS is building features to ensure that agents can use your product safely.",
+      "name": "WorkOS",
+      "promo_code": null,
+      "url": "https://workos.com/authkit",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Jane Street and NVIDIA are co-hosting an event at NeurIPS",
+      "name": "Jane Street",
+      "promo_code": null,
+      "url": "https://janestreet.com/dwarkesh",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Jane Street and NVIDIA are co-hosting an event at NeurIPS",
+      "name": "NVIDIA",
+      "promo_code": null,
+      "url": "https://janestreet.com/dwarkesh",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Antithesis helps you discover the unintended consequences of a change before they reach production.",
+      "name": "Antithesis",
+      "promo_code": null,
+      "url": "https://antithesis.com/dwarkesh",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1103,
+    "output_tokens": 311,
+    "latency_s": 7.26,
+    "dropped": []
+  }
+}

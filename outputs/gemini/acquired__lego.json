@@ -1,0 +1,70 @@
+{
+  "file": "acquired__lego.txt",
+  "sponsors": [
+    {
+      "evidence_quote": "Sierra",
+      "name": "Sierra",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sierra",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "WorkOS",
+      "name": "WorkOS",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/workos",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Sentry",
+      "name": "Sentry",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sentry",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Anthropic",
+      "name": "Anthropic",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/claude",
+      "ad_type": "unknown"
+    }
+  ],
+  "raw_sponsors": [
+    {
+      "evidence_quote": "Sierra",
+      "name": "Sierra",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sierra",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "WorkOS",
+      "name": "WorkOS",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/workos",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Sentry",
+      "name": "Sentry",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/sentry",
+      "ad_type": "unknown"
+    },
+    {
+      "evidence_quote": "Anthropic",
+      "name": "Anthropic",
+      "promo_code": null,
+      "url": "https://link.acquired.fm/claude",
+      "ad_type": "unknown"
+    }
+  ],
+  "diag": {
+    "finish_reason": "stop",
+    "prompt_tokens": 1408,
+    "output_tokens": 259,
+    "latency_s": 7.62,
+    "dropped": []
+  }
+}
